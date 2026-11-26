@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# Büyük veri dosyalarını git'e koyma
+data/*.csv
+data/*.parquet
