@@ -17,10 +17,10 @@ My self-study path: Python → data science → machine learning → LLMs → Cl
 | Folder | Contents |
 | --- | --- |
 | `01-python/real-python/` | Real Python: Python Basics, Intermediate, Advanced, Data Science Core Skills |
-| `02-linux-and-git/kodekloud/` | Linux Basics, Shell Scripts, Git |
+| `02-kodekloud/` | All KodeKloud courses in study order: Linux, Shell, Git, Claude Code, Docker, Prompt Engineering, Loop Engineering, MCP, AI Agents, Kubernetes |
 | `03-machine-learning/hands-on-ml/` | Géron, *Hands-On Machine Learning with Scikit-Learn and PyTorch* |
 | `04-llm/` | LLM foundations and Raschka, *Build a Large Language Model (From Scratch)* |
-| `05-claude/` | Anthropic Academy, KodeKloud and Real Python Claude courses, Claude Code lab |
+| `05-claude/` | Anthropic Academy and Real Python Claude courses, Claude Code lab |
 | `06-projects/` | EDA project and portfolio project |
 | `data/`, `notes/` | Datasets and free-form notes |
 

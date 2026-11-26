@@ -7,7 +7,7 @@ Marks: `[ ]` not started · `[~]` in progress · `[x]` done · `[-]` skipped (pa
 
 Lesson-level detail lives in each folder's `README.md`. Mark items here at course/path/chapter level.
 
-## Stage 1: Python fundamentals + Linux/Git side lane
+## Stage 1: Python fundamentals + Linux/shell/Git side lane
 
 ### Main lane: Real Python — Python paths (`01-python/real-python/`)
 
@@ -32,19 +32,20 @@ Intermediate Python
 ### Side lane (run in parallel)
 
 - [ ] Claude 101 — Anthropic Academy · `05-claude/anthropic-academy/01-claude-101/`
-- [ ] Learning Linux Basics Course & Labs — KodeKloud · `02-linux-and-git/kodekloud/01-linux-basics/`
-- [ ] Shell Scripts for Beginners — KodeKloud · `02-linux-and-git/kodekloud/02-shell-scripts-for-beginners/`
-- [ ] GIT for Beginners — KodeKloud · `02-linux-and-git/kodekloud/03-git-for-beginners/`
+- [ ] Learning Linux Basics Course & Labs — KodeKloud · `02-kodekloud/01-linux-basics/`
+- [ ] Shell Scripts for Beginners — KodeKloud · `02-kodekloud/02-shell-scripts-for-beginners/`
+- [ ] GIT for Beginners — KodeKloud · `02-kodekloud/03-git-for-beginners/`
 
-## Stage 2: Python for data + Claude Code basics
+## Stage 2: Python for data + Claude Code basics + Docker
 
 - [ ] Data Science With Python Core Skills — 21 lessons · `01-python/real-python/data-science/01-data-science-core-skills/`
 - [ ] Claude Code 101 — Anthropic Academy · `05-claude/anthropic-academy/02-claude-code-101/`
-- [ ] Claude Code For Beginners: Introduction → Working with Claude Code (modules 1–3) — KodeKloud · `05-claude/kodekloud/01-claude-code-for-beginners/`
+- [ ] Claude Code For Beginners: Introduction → Working with Claude Code (modules 1–3) — KodeKloud · `02-kodekloud/04-claude-code-for-beginners/`
 - [ ] How to Write a CLAUDE.md File — Real Python · `05-claude/real-python/01-how-to-write-a-claude-md-file/`
 - [ ] Lab: CLAUDE.md and permission modes · `05-claude/claude-code-lab/01-claude-md/`, `02-permissions-and-plan-mode/`
-- [ ] Claude Code For Beginners: Code Review (module 4) — KodeKloud
-- [ ] Mini project: end-to-end EDA · `06-projects/01-eda-project/`
+- [ ] Claude Code For Beginners: Code Review (module 4) — KodeKloud · `02-kodekloud/04-claude-code-for-beginners/`
+- [ ] Docker Training Course for the Absolute Beginner — KodeKloud · `02-kodekloud/05-docker-for-the-absolute-beginner/`
+- [ ] Mini project: end-to-end EDA (with a `Dockerfile`) · `06-projects/01-eda-project/`
 
 ## Stage 3: Classical ML (Géron Chapters 1–9) + skills and subagents
 
@@ -69,12 +70,12 @@ Book: `03-machine-learning/hands-on-ml/`
 - [ ] Appendix A: Autodiff
 - [ ] Chapter 11: Training Deep Neural Networks
 - [ ] Karpathy — Intro to Large Language Models · `04-llm/01-foundations/01-karpathy-intro-to-llms/`
-- [ ] Prompt Engineering 101 — KodeKloud · `04-llm/01-foundations/02-kodekloud-prompt-engineering-101/`
-- [ ] Prompt Engineering: A Practical Example — Real Python · `04-llm/01-foundations/03-real-python-prompt-engineering/`
+- [ ] Prompt Engineering 101 — KodeKloud · `02-kodekloud/06-prompt-engineering-101/`
+- [ ] Prompt Engineering: A Practical Example — Real Python · `04-llm/01-foundations/02-real-python-prompt-engineering/`
 - [ ] Chapter 12: Deep Computer Vision Using CNNs
 - [ ] Chapter 13: Processing Sequences Using RNNs and CNNs
-- [ ] Claude Code For Beginners: Security Auditing + Advanced Features (modules 5–6) — KodeKloud
-- [ ] Loop Engineering — KodeKloud · `05-claude/kodekloud/03-loop-engineering/`
+- [ ] Claude Code For Beginners: Security Auditing + Advanced Features (modules 5–6) — KodeKloud · `02-kodekloud/04-claude-code-for-beginners/`
+- [ ] Loop Engineering — KodeKloud · `02-kodekloud/07-loop-engineering/`
 - [ ] Lab: hooks · `05-claude/claude-code-lab/05-hooks/`
 - [ ] Claude Code in Action — Anthropic Academy · `05-claude/anthropic-academy/05-claude-code-in-action/`
 
@@ -90,7 +91,7 @@ Book: `04-llm/02-llms-from-scratch/`
 - [ ] Building with the Claude API — Anthropic Academy · `05-claude/anthropic-academy/06-building-with-the-claude-api/`
 - [ ] Chapter 4: Implementing a GPT Model from Scratch
 - [ ] Introduction to Model Context Protocol — Anthropic Academy · `05-claude/anthropic-academy/07-introduction-to-model-context-protocol/`
-- [ ] MCP For Beginners — KodeKloud · `05-claude/kodekloud/02-mcp-for-beginners/` + Lab `06-mcp/`
+- [ ] MCP For Beginners — KodeKloud · `02-kodekloud/08-mcp-for-beginners/` + Lab `06-mcp/`
 - [ ] Chapter 5: Pretraining on Unlabeled Data
 - [ ] Appendix D: Adding Bells and Whistles to the Training Loop
 - [ ] Chapter 6: Finetuning for Text Classification
@@ -106,8 +107,9 @@ Book: `04-llm/02-llms-from-scratch/`
 - [ ] Chapter 16: Vision and Multimodal Transformers
 - [ ] Chapter 17: Speeding Up Transformers
 - [ ] Appendix B (Géron): Mixed Precision and Quantization
-- [ ] AI Agents Fundamentals — KodeKloud · `05-claude/kodekloud/04-ai-agents-fundamentals/`
+- [ ] AI Agents Fundamentals — KodeKloud · `02-kodekloud/09-ai-agents-fundamentals/`
 - [ ] Lab: plugins and headless · `05-claude/claude-code-lab/07-plugins/`, `08-headless-and-automation/`
+- [ ] Kubernetes for the Absolute Beginners — KodeKloud (optional) · `02-kodekloud/10-kubernetes-for-the-absolute-beginners/`
 - [ ] Portfolio project (with evals) · `06-projects/02-portfolio-llm-assistant/`
 - [ ] Chapter 18: Autoencoders, GANs, and Diffusion Models
 - [ ] Chapter 19: Reinforcement Learning

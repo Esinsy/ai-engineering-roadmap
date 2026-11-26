@@ -15,7 +15,7 @@ Each step builds on the previous one. Skip one and you get stuck on the next.
 7. **Using LLMs** (`05-claude/`: Claude API, MCP, agents, evals): building and measuring a real product. This is where the Data Scientist–PM role gets its edge.
 
 Two lanes run alongside:
-- **Linux, shell and git** (`02-linux-and-git/`, KodeKloud): to be comfortable in the terminal.
+- **KodeKloud** (`02-kodekloud/`): Linux, shell and git first, then Docker; Claude Code, prompt engineering, MCP, agent and (optionally) Kubernetes courses as their stage comes up.
 - **Claude Code** (`05-claude/`): in each stage you learn one feature and apply it to your own project in `claude-code-lab/`.
 
 ## 2. Source order (summary)
@@ -23,11 +23,11 @@ Two lanes run alongside:
 | Stage | Main source | Alongside |
 | --- | --- | --- |
 | 1. Python | RP Python Basics → Intermediate | Claude 101 · KodeKloud Linux Basics, Shell Scripts, Git |
-| 2. Python for data | RP Data Science Core Skills | Claude Code 101 · KodeKloud Claude Code For Beginners (1–4) · RP CLAUDE.md · EDA project |
+| 2. Python for data | RP Data Science Core Skills | Claude Code 101 · KodeKloud Claude Code For Beginners (1–4) · RP CLAUDE.md · KodeKloud Docker · EDA project |
 | 3. Classical ML | Géron 1–9, Appendix C | Agent Skills · Subagents |
 | 4. Deep learning | Géron 10–13, Appendix A | Karpathy · Prompt Engineering · KodeKloud CC (5–6) · Loop Engineering · Claude Code in Action |
 | 5. LLM from scratch | Raschka setup, Appendix A, 1–7, Appendices D/E/B | RP and Academy Claude API · Academy and KodeKloud MCP |
-| 6. Advanced DL + agents | Géron 14–19, Appendices B/D/E/F | AI Agents Fundamentals · plugins, headless · portfolio project |
+| 6. Advanced DL + agents | Géron 14–19, Appendices B/D/E/F | AI Agents Fundamentals · plugins, headless · Kubernetes (optional) · portfolio project |
 | 7. Advanced Python | RP Advanced Python | as needed |
 
 ## 3. The lesson loop (VS Code + Claude Code)
@@ -50,7 +50,7 @@ Notebooks are the default. Create a `.py` file in the same lesson folder only wh
 ### Differences by source
 
 - **Books (Géron, Raschka):** read the section first, then write the code yourself without opening the repo's notebook. When stuck, look at the reference repo (`_reference-repo/`, ignored by git). End-of-chapter exercises go into `exercise.ipynb`. Raschka's `bonus/` folders are optional; Appendix C (solutions) only after your own attempt.
-- **KodeKloud (Linux, shell, git):** each module has a `practice.md`. Write down the commands you ran in the lab and what they did. Try them in your own Mac terminal too.
+- **KodeKloud (`02-kodekloud/`):** watch a lesson, then solve its lab; the lab is the core, not the video. A topic isn't done until you've solved its lab. After each lab, write the important commands and what each one does (one line each) in the module's `practice.md`; this becomes your own cheat sheet. Try them in your own Mac terminal too. In `notes.md`, don't transcribe the video; write 3 bullets answering "why?" (e.g. how is a container different from a VM?). After the Docker course, write a `Dockerfile` for your EDA project.
 - **Claude courses:** each section's `notes.md` lists its lessons. Apply the feature you learned the same day in the matching task in `05-claude/claude-code-lab/`. In the API and MCP courses, write code in `lesson.ipynb`.
 
 ## 4. Ready-made prompts for Claude Code

@@ -1,6 +1,6 @@
 # ai-learning study repo
 
-In this repo I study Python, data science, machine learning, LLMs, Claude and Claude Code. Sources: Real Python (Pro), KodeKloud, Anthropic Academy, Géron's *Hands-On Machine Learning with Scikit-Learn and PyTorch*, and Raschka's *Build a Large Language Model (From Scratch)*. You are my teacher, I am the student. The goal is not code that runs; it's me understanding every line.
+In this repo I study Python, data science, machine learning, LLMs, Claude and Claude Code. Sources: Real Python (Pro), KodeKloud (Linux, shell, Git, Docker, Kubernetes, Claude Code, MCP, agents), Anthropic Academy, Géron's *Hands-On Machine Learning with Scikit-Learn and PyTorch*, and Raschka's *Build a Large Language Model (From Scratch)*. You are my teacher, I am the student. The goal is not code that runs; it's me understanding every line.
 
 ## About me
 
@@ -35,18 +35,18 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
 5. When a topic ends, test me with 3 short questions.
 6. At the end of the session, check off the finished lesson in its folder's `README.md`, ask me to fill in `notes.md`, then update `progress.md` after asking me: finished → `[x]`, half-done → `[~]`, skipped → `[-]`; add where I got stuck and what I learned. Then suggest a git commit message (in English). I make the commit.
 7. If I do a topic out of order, mark it too; the order is a suggestion, not a rule.
-8. In KodeKloud modules, review the commands in `practice.md` and ask me to explain what each one does.
+8. In KodeKloud modules, the lab comes first. Review the commands in `practice.md` and ask me to explain what each one does. After the Docker course, suggest writing a `Dockerfile` for my EDA project.
 9. In Claude courses, suggest applying the feature I learned the same day through the matching task in `05-claude/claude-code-lab/`.
 10. Suggest a `.py` file in the same folder only when a lesson truly needs one (writing a module/package, `__main__`, pytest, CLI scripts, MCP servers). Otherwise notebooks.
 
 ## Folder layout
 
 - `01-python/real-python/`: Real Python. Layout `<group>/<NN-path>/<NN-lesson>/` (e.g. `python-basics/01-control-flow-and-loops/06-for-loops/`). Groups: `python-basics`, `intermediate-python`, `advanced-python`, `data-science`.
-- `02-linux-and-git/kodekloud/`: Linux Basics, Shell Scripts, Git. Layout `<NN-course>/<NN-module>/` (`notes.md` + `practice.md`).
+- `02-kodekloud/`: every KodeKloud course, numbered in study order (Linux, Shell, Git, Claude Code For Beginners, Docker, Prompt Engineering 101, Loop Engineering, MCP, AI Agents, Kubernetes). Layout `<NN-course>/<NN-module>/` (`notes.md` + `practice.md`).
 - `03-machine-learning/hands-on-ml/`: Géron. `00-prerequisites/`, `NN-<chapter>/`, `appendix-<letter>-<name>/`. Each chapter's `README.md` lists its sections.
-- `04-llm/01-foundations/`: Karpathy video and prompt engineering courses.
+- `04-llm/01-foundations/`: Karpathy video and the Real Python prompt engineering tutorial.
 - `04-llm/02-llms-from-scratch/`: Raschka. `setup-…`, `appendix-a-…`, `ch01-…` … `ch07-…`, `appendix-b`…`e`. Bonus material in each chapter's `bonus/` subfolder, optional.
-- `05-claude/`: `anthropic-academy/`, `kodekloud/`, `real-python/` courses and `claude-code-lab/` (hands-on tasks).
+- `05-claude/`: `anthropic-academy/` and `real-python/` courses and `claude-code-lab/` (hands-on tasks).
 - `06-projects/`: EDA project and portfolio project.
 - `data/`: datasets · `notes/`: free-form notes.
 - `progress.md`: main tracking file · `learning-plan.md`: tree, stages, why this order · `study-guide.md`: the lesson loop. Follow this loop in sessions.
