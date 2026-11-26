@@ -1,38 +1,32 @@
-# Python çalışma ortamı
+# ai-learning
 
-## Bir kerelik kurulum
+Python → veri bilimi → makine öğrenmesi → LLM'ler → Claude ve Claude Code. Konu konu, kaynakların kendi sırasıyla.
 
-1. **Klasör hazır:** `~/Desktop/DE_2026/python-learning`
-2. **VS Code'da aç:** VS Code → File → Open Folder → `python-learning`.
-3. **Claude Code eklentisini kur:** VS Code'da Extensions paneline "Claude Code" yaz ve Anthropic'in eklentisini kur. Takılırsan resmî kurulum adımları code.claude.com/docs adresinde.
-4. **İlk iş olarak kurulumu Claude Code'a yaptır.** Claude Code'u açıp şunu yaz:
+## Başlangıç
 
-   > CLAUDE.md ve README.md dosyalarını oku. Sonra benimle birlikte Python ortamını kur: `.venv` adında bir sanal ortam oluştur, requirements.txt'deki paketleri yükle, git'i başlat. Her komutu çalıştırmadan önce ne işe yaradığını bana açıkla.
-
-   Claude Code'un çalıştıracağı komutlar kabaca şunlar:
-
+1. **VS Code'da aç:** File → Open Folder → `~/Desktop/DE_2026/ai-learning`.
+2. **Sanal ortam:** klasör adı değiştiği için `.venv` yeniden kurulmalı. Terminalde:
    ```bash
-   python3 -m venv .venv
-   source .venv/bin/activate
-   pip install -r requirements.txt
-   git init
-   git add .
-   git commit -m "Çalışma ortamı kuruldu"
+   rm -rf .venv && python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
    ```
+   Notebook'ta kernel olarak `.venv` seç.
+3. **Claude Code'u aç** (sağ üstteki turuncu simge ya da Cmd+Esc) ve yaz: `Sırada ne var?`
 
-   Her komut için izin isteyecek. Ne yaptığını anladıktan sonra onayla. Bu, Claude Code'la ilk gerçek çalışman.
+## Klasörler
 
-5. **VS Code'da Python yorumlayıcısını seç:** Komut paletinden (Cmd+Shift+P) "Python: Select Interpreter" → `.venv` içindekini seç.
+| Klasör | İçerik |
+| --- | --- |
+| `01-python/real-python/` | Real Python: Python Basics, Intermediate, Advanced, Data Science Core Skills |
+| `02-linux-and-git/kodekloud/` | Linux Basics, Shell Scripts, Git |
+| `03-machine-learning/hands-on-ml/` | Géron, *Hands-On Machine Learning with Scikit-Learn and PyTorch* |
+| `04-llm/` | LLM temelleri ve Raschka, *Build a Large Language Model (From Scratch)* |
+| `05-claude/` | Anthropic Academy, KodeKloud ve Real Python Claude kursları, Claude Code lab |
+| `06-projects/` | EDA projesi ve portföy projesi |
+| `data/`, `notes/` | Veri setlerin ve serbest notların |
 
-## Her ders için akış
+## Dosyalar
 
-1. Real Python dersini tarayıcıda aç. Varsa önce quiz'ini çöz; rahat geçersen konuyu atla.
-2. Videoyu 1,5x hızda izle, kodu `exercises/weekXX/` altına kendin yaz.
-3. Claude Code'a incelet: "Kodumu incele, hata varsa ipucu ver, çözümü yazma."
-4. Örneği `data/` altındaki kendi verinle tekrar yap.
-5. Oturum sonunda: "progress.md'yi güncelle ve commit mesajı öner." Commit'i sen at.
-
-## Ekran düzeni
-
-- Sol: tarayıcıda Real Python.
-- Sağ: VS Code (kod + Claude Code paneli).
+- `progress.md`: neredeyim (asıl takip dosyası)
+- `learning-plan.md`: klasör ağacı, aşamalar, neden bu sıra
+- `study-guide.md`: nasıl çalışıyorum
+- `CLAUDE.md`: Claude Code'un öğretmen kuralları

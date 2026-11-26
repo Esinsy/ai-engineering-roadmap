@@ -6,3 +6,10 @@ __pycache__/
 # Büyük veri dosyalarını git'e koyma
 data/*.csv
 data/*.parquet
+# Kitap repolarının referans kopyaları
+_reference-repo/
+# Model ağırlıkları
+*.pth
+*.pt
+*.safetensors
+.env
