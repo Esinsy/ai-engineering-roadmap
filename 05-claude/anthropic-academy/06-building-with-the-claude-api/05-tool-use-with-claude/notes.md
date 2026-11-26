@@ -1,6 +1,6 @@
 # Tool use with Claude
 
-## İçerik
+## Contents
 
 - [ ] Introducing tool use
 - [ ] Project overview
@@ -18,10 +18,10 @@
 - [ ] The web search tool
 - [ ] Quiz
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

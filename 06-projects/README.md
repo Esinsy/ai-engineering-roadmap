@@ -1,11 +1,11 @@
-# Projeler
+# Projects
 
 
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
-- [ ] `01-eda-project/` — Aşama 2 sonu: EDA projesi
-- [ ] `02-portfolio-llm-assistant/` — Aşama 6: eval'li portföy projesi
+- [ ] `01-eda-project/` — End of Stage 2: EDA project
+- [ ] `02-portfolio-llm-assistant/` — Stage 6: portfolio project with evals
 

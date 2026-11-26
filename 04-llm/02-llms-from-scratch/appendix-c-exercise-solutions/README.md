@@ -1,6 +1,6 @@
-# Ek C: Exercise Solutions
+# Appendix C: Exercise Solutions
 
-Repo klasörü: https://github.com/rasbt/LLMs-from-scratch/tree/main/appendix-C
+Repo folder: https://github.com/rasbt/LLMs-from-scratch/tree/main/appendix-C
 
-Durum: Başlanmadı
+Status: Not started
 

@@ -1,9 +1,9 @@
-# Ek A: Introduction to PyTorch
+# Appendix A: Introduction to PyTorch
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

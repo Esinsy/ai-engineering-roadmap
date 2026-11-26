@@ -1,13 +1,13 @@
-# Bölüm 5'i başka LLM'lerle (opsiyonel bonus)
+# Chapter 5 with other LLMs (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/14_ch05_with_other_llms
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

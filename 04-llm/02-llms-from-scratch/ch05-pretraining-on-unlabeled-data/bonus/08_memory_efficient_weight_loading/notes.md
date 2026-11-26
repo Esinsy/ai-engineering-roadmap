@@ -1,13 +1,13 @@
-# Bellek verimli ağırlık yükleme (opsiyonel bonus)
+# Memory-efficient weight loading (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/08_memory_efficient_weight_loading
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

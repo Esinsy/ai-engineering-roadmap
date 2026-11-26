@@ -1,12 +1,12 @@
 # Loop Engineering
 
-KodeKloud · ~45 dk
+KodeKloud · ~45 min
 
-AI yolu: https://kodekloud.com/learning-path/ai
+AI learning path: https://kodekloud.com/learning-path/ai
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-what-is-a-loop/` — What Is a Loop — Introduction, What is Loop Engineering, The Scorekeeper, The Six Components of Loop Engineering
 - [ ] `02-components/` — Components — Automations, Worktrees, Skills, Connectors & Plugins, Sub-agents, Memory

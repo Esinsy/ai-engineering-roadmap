@@ -1,13 +1,13 @@
-# Ek F: Other Popular Neural Network Architectures
+# Appendix F: Other Popular Neural Network Architectures
 
-## İçerik
+## Contents
 
-- [ ] PDF'i oku: https://ageron.github.io/homlp/HOMLP_Appendix_F.pdf
+- [ ] Read the PDF: https://ageron.github.io/homlp/HOMLP_Appendix_F.pdf
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

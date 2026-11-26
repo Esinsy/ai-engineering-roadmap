@@ -1,11 +1,11 @@
 # Flattening a List of Lists in Python
 
-Tür: Kurs · Quiz: How to Flatten a List of Lists in Python
+Type: Course · Quiz: How to Flatten a List of Lists in Python
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

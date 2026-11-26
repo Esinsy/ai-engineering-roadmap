@@ -1,13 +1,13 @@
-# LLM eğitim hızı (opsiyonel bonus)
+# LLM training speed (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/10_llm-training-speed
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

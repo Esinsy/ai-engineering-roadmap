@@ -1,11 +1,11 @@
 # Debugging in Python With pdb
 
-Tür: Kurs · Quiz: Python Debugging With Pdb
+Type: Course · Quiz: Python Debugging With Pdb
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

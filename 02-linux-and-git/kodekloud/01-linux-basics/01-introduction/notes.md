@@ -1,15 +1,15 @@
 # Introduction
 
-## İçerik
+## Contents
 
 - [ ] Course Introduction
 - [ ] WAR story
 - [ ] Bob's first day at work
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

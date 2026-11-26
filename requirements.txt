@@ -1,4 +1,4 @@
-# Aşama 1–3
+# Stages 1–3
 jupyter
 ipykernel
 numpy
@@ -10,7 +10,7 @@ scipy
 bokeh
 pytest
 
-# Aşama 4–6 (gerektiğinde kur: pip install -r requirements.txt)
+# Stages 4–6
 torch
 torchvision
 tiktoken

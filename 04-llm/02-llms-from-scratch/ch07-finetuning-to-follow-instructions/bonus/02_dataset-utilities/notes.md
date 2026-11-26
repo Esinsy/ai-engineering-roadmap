@@ -1,13 +1,13 @@
-# Veri seti araçları (opsiyonel bonus)
+# Dataset utilities (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch07/02_dataset-utilities
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

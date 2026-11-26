@@ -1,11 +1,11 @@
 # Metaclasses in Python
 
-Tür: Kurs · Quiz: Python Metaclasses
+Type: Course · Quiz: Python Metaclasses
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

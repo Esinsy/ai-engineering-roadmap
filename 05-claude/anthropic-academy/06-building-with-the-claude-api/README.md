@@ -1,12 +1,12 @@
 # Building with the Claude API
 
-Anthropic Academy · ücretsiz · Python
+Anthropic Academy · free · Python
 
-Kurs: https://anthropic.skilljar.com/claude-with-the-anthropic-api
+Course: https://anthropic.skilljar.com/claude-with-the-anthropic-api
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-introduction/` — Introduction — Welcome to the course, Anthropic overview, Overview of Claude models
 - [ ] `02-accessing-claude-with-the-api/` — Accessing Claude with the API — Accessing the API, Getting an API key, Making a request, Multi-Turn conversations, Chat exercise, System prompts, System prompts exercise, Temperature, Response streaming, Controlling model output, Structured data, Structured data exercise, Quiz

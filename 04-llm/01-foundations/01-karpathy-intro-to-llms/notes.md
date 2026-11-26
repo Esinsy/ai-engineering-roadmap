@@ -1,15 +1,15 @@
-# Andrej Karpathy — Intro to Large Language Models (YouTube, ~1 sa)
+# Andrej Karpathy — Intro to Large Language Models (YouTube, ~1 h)
 
-## İçerik
+## Contents
 
-- [ ] Videoyu izle
-- [ ] LLM'in iki dosyadan (parametreler + çalıştırma kodu) oluştuğu fikrini kendi cümlelerinle yaz
-- [ ] Pretraining → fine-tuning → RLHF aşamalarını not al
+- [ ] Watch the video
+- [ ] Explain in your own words the idea that an LLM is two files (parameters + run code)
+- [ ] Note the pretraining → fine-tuning → RLHF stages
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

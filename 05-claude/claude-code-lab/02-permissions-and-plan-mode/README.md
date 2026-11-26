@@ -1,12 +1,12 @@
-# İzin modları ve plan mode
+# Permission modes and plan mode
 
-## Görev
+## Task
 
-Aynı görevi önce plan mode'da, sonra normal modda yaptır; farkı not et.
+Run the same task first in plan mode, then in normal mode; note the difference.
 
-## Kaynaklar
+## Resources
 
-- Claude Code dokümantasyonu: code.claude.com/docs
-- Örnek kurulumlar: https://github.com/anthropics/claude-code-playground
+- Claude Code docs: code.claude.com/docs
+- Example setups: https://github.com/anthropics/claude-code-playground
 
-Durum: Başlanmadı
+Status: Not started

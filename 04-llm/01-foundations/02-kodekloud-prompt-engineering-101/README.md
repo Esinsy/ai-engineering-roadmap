@@ -1,12 +1,12 @@
 # Learn by Doing - Prompt Engineering 101
 
-KodeKloud · ~5 sa
+KodeKloud · ~5 h
 
-AI yolu: https://kodekloud.com/learning-path/ai
+AI learning path: https://kodekloud.com/learning-path/ai
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-detailing-for-clarity/` — Detailing for Clarity — Detailing for Clarity
 - [ ] `02-persona-play/` — Persona Play — Persona Play

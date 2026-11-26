@@ -1,9 +1,9 @@
-# Bölüm 4: Implementing a GPT Model from Scratch
+# Chapter 4: Implementing a GPT Model from Scratch
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

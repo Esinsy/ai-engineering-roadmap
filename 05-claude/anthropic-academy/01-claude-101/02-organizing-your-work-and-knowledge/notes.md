@@ -1,15 +1,15 @@
 # Organizing your work and knowledge
 
-## İçerik
+## Contents
 
 - [ ] Introduction to projects
 - [ ] Creating with artifacts
 - [ ] Working with skills
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

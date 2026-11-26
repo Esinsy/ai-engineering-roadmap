@@ -1,12 +1,12 @@
-# Ön koşullar: Scientific Python ve matematik
+# Prerequisites: scientific Python and math
 
 Repo: https://github.com/ageron/handson-mlp (tools_*.ipynb, math_*.ipynb)
 
-Durum: Başlanmadı
+Status: Not started
 
-Bildiğin konularda atla; bir bölümde takılınca buraya dön.
+Skip what you already know; come back here when a chapter gets stuck.
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `tools-numpy/` — NumPy (tools_numpy.ipynb)
 - [ ] `tools-matplotlib/` — Matplotlib (tools_matplotlib.ipynb)

@@ -1,10 +1,10 @@
-# Ek D: Relative Positional Encoding
+# Appendix D: Relative Positional Encoding
 
-Repo notebook'u: `Appendix_D_relative_positional_encoding.ipynb`
+Repo notebook: `Appendix_D_relative_positional_encoding.ipynb`
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] Bias RPE
 - [ ] RoPE

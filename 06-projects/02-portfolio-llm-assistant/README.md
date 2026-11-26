@@ -1,5 +1,5 @@
-# Portföy projesi: Claude API ile veri analizi asistanı
+# Portfolio project: data analysis assistant with the Claude API
 
-Bir metrik tablosundan rapor yazan bir araç yap. 20–30 örnekten oluşan bir eval setiyle ölç: hangi durumlarda doğru, hangi durumlarda yanlış ya da uydurma? Claude Code ile, kendi skill/subagent/hook'larını kullanarak geliştir. Kod, eval sonuçları ve README GitHub'da.
+Build a tool that writes a report from a metrics table. Measure it with an eval set of 20–30 examples: when is it right, when is it wrong or made up? Build it with Claude Code using your own skills, subagents and hooks. Code, eval results and README on GitHub.
 
-Durum: Başlanmadı
+Status: Not started

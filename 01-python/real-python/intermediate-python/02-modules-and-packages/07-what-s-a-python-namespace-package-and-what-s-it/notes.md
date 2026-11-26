@@ -1,11 +1,11 @@
 # What's a Python Namespace Package, and What's It For?
 
-Tür: Tutorial · Quiz: Python Namespace Packages
+Type: Tutorial · Quiz: Python Namespace Packages
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

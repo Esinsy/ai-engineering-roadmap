@@ -1,33 +1,33 @@
 # Database Access With Python
 
-Real Python · Advanced Python · 9 ders
+Real Python · Advanced Python · 9 lessons
 
-Öğrenme yolu: https://realpython.com/learning-paths/database-access-in-python/
+Learning path: https://realpython.com/learning-paths/database-access-in-python/
 
-Durum: Başlanmadı
+Status: Not started
 
-## Önce
+## First
 
-- [ ] Bu yolun final quiz'i yok. Ders quiz'lerine bakarak bildiğin dersleri `[-]` yap ve atla.
+- [ ] This path has no final quiz. Use the lesson quizzes to mark the lessons you already know as `[-]` and skip them.
 
-## Dersler
+## Lessons
 
 - [ ] `01-introduction-to-python-sql-libraries/` — Introduction to Python SQL Libraries (Tutorial)
-- [ ] `02-sqlite-and-sqlalchemy-in-python-move-your-data/` — SQLite and SQLAlchemy in Python: Move Your Data Beyond Flat Files (Kurs)
+- [ ] `02-sqlite-and-sqlalchemy-in-python-move-your-data/` — SQLite and SQLAlchemy in Python: Move Your Data Beyond Flat Files (Course)
 - [ ] `03-preventing-sql-injection-attacks-with-python/` — Preventing SQL Injection Attacks With Python (Tutorial)
-- [ ] `04-mysql-databases-and-python/` — MySQL Databases and Python (Kurs)
+- [ ] `04-mysql-databases-and-python/` — MySQL Databases and Python (Course)
 - [ ] `05-python-and-mongodb-connecting-to-nosql-databases/` — Python and MongoDB: Connecting to NoSQL Databases (Tutorial)
 - [ ] `06-how-to-use-redis-with-python/` — How to Use Redis With Python (Tutorial)
-- [ ] `07-starting-with-duckdb-and-python/` — Starting With DuckDB and Python (Kurs + quiz: Introducing DuckDB)
+- [ ] `07-starting-with-duckdb-and-python/` — Starting With DuckDB and Python (Course + quiz: Introducing DuckDB)
 - [ ] `08-tinydb-a-lightweight-json-database-for-small/` — TinyDB: A Lightweight JSON Database for Small Projects (Tutorial)
-- [ ] `09-vector-databases-and-embeddings-with-chromadb/` — Vector Databases and Embeddings With ChromaDB (Kurs)
+- [ ] `09-vector-databases-and-embeddings-with-chromadb/` — Vector Databases and Embeddings With ChromaDB (Course)
 
-## Konu sonu
+## End of path
 
-- [ ] `practice-with-my-data.py`: öğrendiklerini `data/` altındaki kendi verinle bir kez daha uygula
+- [ ] `practice-with-my-data.py`: apply what you learned once more with your own data from `data/`
 
-## Her ders klasöründe
+## In each lesson folder
 
-- `notes.md`: dersi kendi cümlelerinle 3 maddede özetle
-- `lesson.ipynb`: videoyu izlerken kodu yazdığın notebook
-- `exercise.ipynb`: dersin alıştırmaları ve kendi verinle uygulama
+- `notes.md`: summarize the lesson in 3 bullets in your own words
+- `lesson.ipynb`: the notebook where you code along with the video
+- `exercise.ipynb`: the lesson's exercises and practice with your own data

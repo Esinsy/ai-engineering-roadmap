@@ -1,13 +1,13 @@
-# BPE'yi sıfırdan yazma (opsiyonel bonus)
+# BPE from scratch (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch02/05_bpe-from-scratch
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

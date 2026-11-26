@@ -1,17 +1,17 @@
-# Claude Code Lab — uygulamalı katmanlar
+# Claude Code Lab — hands-on layers
 
-Kurslarda öğrendiğin her Claude Code özelliğini burada kendi projende uygula.
+Apply every Claude Code feature you learn in the courses to your own project here.
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
-- [ ] `01-claude-md/` — CLAUDE.md ve proje hafızası
-- [ ] `02-permissions-and-plan-mode/` — İzin modları ve plan mode
-- [ ] `03-skills/` — İlk skill'in
-- [ ] `04-subagents/` — İlk subagent'ın
-- [ ] `05-hooks/` — İlk hook'un
-- [ ] `06-mcp/` — MCP sunucusu bağlama
-- [ ] `07-plugins/` — Plugin paketleme
-- [ ] `08-headless-and-automation/` — Headless kullanım ve otomasyon
+- [ ] `01-claude-md/` — CLAUDE.md and project memory
+- [ ] `02-permissions-and-plan-mode/` — Permission modes and plan mode
+- [ ] `03-skills/` — Your first skill
+- [ ] `04-subagents/` — Your first subagent
+- [ ] `05-hooks/` — Your first hook
+- [ ] `06-mcp/` — Connecting an MCP server
+- [ ] `07-plugins/` — Packaging a plugin
+- [ ] `08-headless-and-automation/` — Headless use and automation
 

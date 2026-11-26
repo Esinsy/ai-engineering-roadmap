@@ -1,11 +1,11 @@
 # Sorting Data With Python
 
-Tür: Kurs · Quiz: How to Use sorted() and .sort() in Python
+Type: Course · Quiz: How to Use sorted() and .sort() in Python
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

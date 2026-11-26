@@ -1,11 +1,11 @@
 # Using Dictionaries in Python
 
-Tür: Kurs · Quiz: Dictionaries in Python
+Type: Course · Quiz: Dictionaries in Python
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

@@ -1,12 +1,12 @@
-# CLAUDE.md ve proje hafızası
+# CLAUDE.md and project memory
 
-## Görev
+## Task
 
-Bu repo için CLAUDE.md dosyasını kendin geliştir; bir kuralı ekle, Claude'un uyup uymadığını test et.
+Improve this repo's CLAUDE.md yourself; add a rule and test whether Claude follows it.
 
-## Kaynaklar
+## Resources
 
-- Claude Code dokümantasyonu: code.claude.com/docs
-- Örnek kurulumlar: https://github.com/anthropics/claude-code-playground
+- Claude Code docs: code.claude.com/docs
+- Example setups: https://github.com/anthropics/claude-code-playground
 
-Durum: Başlanmadı
+Status: Not started

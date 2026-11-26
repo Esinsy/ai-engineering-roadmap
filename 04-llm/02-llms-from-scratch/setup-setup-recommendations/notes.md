@@ -1,16 +1,16 @@
-# Kurulum: Setup Recommendations
+# Setup: Setup Recommendations
 
-## İçerik
+## Contents
 
-- [ ] Python kurulum tercihleri
-- [ ] Gerekli kütüphaneleri kurma
-- [ ] Docker ortamı (opsiyonel)
-- [ ] AWS SageMaker notebook (opsiyonel)
+- [ ] Python setup preferences
+- [ ] Installing the required libraries
+- [ ] Docker environment (optional)
+- [ ] AWS SageMaker notebook (optional)
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

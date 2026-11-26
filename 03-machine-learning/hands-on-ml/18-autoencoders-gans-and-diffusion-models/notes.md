@@ -1,9 +1,9 @@
-# Bölüm 18: Autoencoders, GANs, and Diffusion Models
+# Chapter 18: Autoencoders, GANs, and Diffusion Models
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

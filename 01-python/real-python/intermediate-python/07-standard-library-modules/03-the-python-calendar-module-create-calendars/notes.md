@@ -1,11 +1,11 @@
 # The Python calendar Module: Create Calendars With Python
 
-Tür: Tutorial · Quiz: The Python calendar Module
+Type: Tutorial · Quiz: The Python calendar Module
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

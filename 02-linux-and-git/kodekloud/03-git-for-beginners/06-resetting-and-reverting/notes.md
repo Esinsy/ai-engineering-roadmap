@@ -1,16 +1,16 @@
 # Resetting and Reverting
 
-## İçerik
+## Contents
 
 - [ ] Resetting and Reverting
 - [ ] Stashing
 - [ ] Reflog
 - [ ] Understanding GIT
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

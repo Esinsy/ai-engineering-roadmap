@@ -1,9 +1,9 @@
-# MCP sunucusu bağlama
+# Connecting an MCP server
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

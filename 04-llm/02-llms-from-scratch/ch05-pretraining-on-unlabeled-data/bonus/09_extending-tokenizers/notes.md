@@ -1,13 +1,13 @@
-# Tokenizer'ı genişletme (opsiyonel bonus)
+# Extending tokenizers (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/09_extending-tokenizers
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

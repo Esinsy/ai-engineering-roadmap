@@ -1,11 +1,11 @@
 # Python's collections: A Buffet of Specialized Data Types
 
-Tür: Tutorial
+Type: Tutorial
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

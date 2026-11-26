@@ -1,6 +1,6 @@
 # Getting Started with Claude Code
 
-## İçerik
+## Contents
 
 - [ ] Building a project from scratch
 - [ ] Getting project ready for public release
@@ -8,10 +8,10 @@
 - [ ] Autonomous Task Completion (demo)
 - [ ] Environment and Configuration Management
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

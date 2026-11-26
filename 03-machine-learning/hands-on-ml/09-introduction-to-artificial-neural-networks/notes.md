@@ -1,9 +1,9 @@
-# Bölüm 9: Introduction to Artificial Neural Networks
+# Chapter 9: Introduction to Artificial Neural Networks
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

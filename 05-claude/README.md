@@ -2,12 +2,12 @@
 
 
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
-- [ ] `anthropic-academy/` — Anthropic'in resmî kursları
-- [ ] `kodekloud/` — KodeKloud Claude Code, MCP, loop ve ajan kursları
-- [ ] `real-python/` — Real Python Claude içerikleri
-- [ ] `claude-code-lab/` — Öğrendiklerini uyguladığın lab
+- [ ] `anthropic-academy/` — Anthropic's official courses
+- [ ] `kodekloud/` — KodeKloud Claude Code, MCP, loop and agent courses
+- [ ] `real-python/` — Real Python Claude content
+- [ ] `claude-code-lab/` — The lab where you apply what you learn
 

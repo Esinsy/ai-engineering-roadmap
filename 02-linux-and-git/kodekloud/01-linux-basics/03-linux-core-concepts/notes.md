@@ -1,6 +1,6 @@
 # Linux Core Concepts
 
-## İçerik
+## Contents
 
 - [ ] Bob's first team meeting
 - [ ] Linux Kernel
@@ -10,10 +10,10 @@
 - [ ] File Types
 - [ ] Filesystem Hierarchy
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

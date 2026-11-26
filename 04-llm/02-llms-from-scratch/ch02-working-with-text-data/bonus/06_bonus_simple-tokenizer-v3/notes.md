@@ -1,13 +1,13 @@
-# Basit tokenizer v3 (opsiyonel bonus)
+# Simple tokenizer v3 (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch02/06_bonus_simple-tokenizer-v3
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

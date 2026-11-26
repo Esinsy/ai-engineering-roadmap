@@ -1,15 +1,15 @@
 # Service Management with SYSTEMD
 
-## İçerik
+## Contents
 
 - [ ] Working Overtime
 - [ ] Creating a SYSTEMD Service
 - [ ] SYSTEMD Tools
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

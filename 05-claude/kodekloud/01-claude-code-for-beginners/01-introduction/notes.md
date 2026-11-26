@@ -1,6 +1,6 @@
 # Introduction
 
-## İçerik
+## Contents
 
 - [ ] Course Introduction
 - [ ] Prerequisites and Initial Setup
@@ -8,10 +8,10 @@
 - [ ] Understanding Codebases with Claude (demo)
 - [ ] Installing Claude on Ubuntu Virtual Machines
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

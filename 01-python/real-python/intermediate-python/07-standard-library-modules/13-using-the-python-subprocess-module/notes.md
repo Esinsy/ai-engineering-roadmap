@@ -1,11 +1,11 @@
 # Using the Python subprocess Module
 
-Tür: Kurs · Quiz: The subprocess Module: Wrapping Programs With Python
+Type: Course · Quiz: The subprocess Module: Wrapping Programs With Python
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

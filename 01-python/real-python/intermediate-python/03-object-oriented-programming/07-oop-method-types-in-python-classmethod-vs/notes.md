@@ -1,11 +1,11 @@
 # OOP Method Types in Python: @classmethod vs @staticmethod vs Instance Methods
 
-Tür: Kurs
+Type: Course
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

@@ -1,12 +1,12 @@
 # Claude Code 101
 
-Anthropic Academy · ~1 sa 20 dk · ücretsiz
+Anthropic Academy · ~1 h 20 min · free
 
-Kurs: https://anthropic.skilljar.com/claude-code-101
+Course: https://anthropic.skilljar.com/claude-code-101
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-what-is-claude-code/` — What is Claude Code? — What is Claude Code?, How Claude Code works, Your first prompt
 - [ ] `02-installing-claude-code/` — Installing Claude Code — Installing Claude Code, Your first prompt

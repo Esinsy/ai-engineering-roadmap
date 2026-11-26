@@ -1,11 +1,11 @@
 # Python's Bytearray: A Mutable Sequence of Bytes
 
-Tür: Tutorial · Quiz: Python's Bytearray
+Type: Tutorial · Quiz: Python's Bytearray
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

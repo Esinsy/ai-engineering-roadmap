@@ -1,11 +1,11 @@
 # Writing Beautiful Pythonic Code With PEP 8
 
-Tür: Kurs
+Type: Course
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

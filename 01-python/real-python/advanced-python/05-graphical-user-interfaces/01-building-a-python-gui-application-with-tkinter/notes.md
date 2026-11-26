@@ -1,11 +1,11 @@
 # Building a Python GUI Application With Tkinter
 
-Tür: Kurs · Quiz: Python GUI Programming With Tkinter
+Type: Course · Quiz: Python GUI Programming With Tkinter
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

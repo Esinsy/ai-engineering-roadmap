@@ -1,10 +1,10 @@
-# Bölüm 18: Autoencoders, GANs, and Diffusion Models
+# Chapter 18: Autoencoders, GANs, and Diffusion Models
 
-Repo notebook'u: `18_autoencoders_gans_and_diffusion_models.ipynb` — https://github.com/ageron/handson-mlp/blob/main/18_autoencoders_gans_and_diffusion_models.ipynb
+Repo notebook: `18_autoencoders_gans_and_diffusion_models.ipynb` — https://github.com/ageron/handson-mlp/blob/main/18_autoencoders_gans_and_diffusion_models.ipynb
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] Performing PCA with an Undercomplete Linear Autoencoder
 - [ ] Stacked Autoencoders
@@ -14,5 +14,5 @@ Durum: Başlanmadı
 - [ ] Generative Adversarial Networks
 - [ ] Deep Convolutional GAN
 - [ ] Diffusion Models
-- [ ] Bölüm sonu alıştırmaları → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.ipynb`
 

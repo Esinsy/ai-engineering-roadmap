@@ -1,5 +1,5 @@
-# Mini proje: uçtan uca EDA
+# Mini project: end-to-end EDA
 
-Kaggle'dan bir veri seti seç: temizleme, gruplama, grafik ve kısa bir yorum. Kodu sen yaz, Claude Code incelesin. GitHub'a koy.
+Pick a Kaggle dataset: cleaning, grouping, charts and a short write-up. You write the code, Claude Code reviews it. Put it on GitHub.
 
-Durum: Başlanmadı
+Status: Not started

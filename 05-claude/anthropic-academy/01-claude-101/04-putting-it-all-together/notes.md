@@ -1,14 +1,14 @@
 # Putting it all together
 
-## İçerik
+## Contents
 
 - [ ] Claude in action: use-cases by role
 - [ ] Other ways to work with Claude
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

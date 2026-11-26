@@ -1,12 +1,12 @@
 # Introduction to agent skills
 
-Anthropic Academy · ücretsiz
+Anthropic Academy · free
 
-Kurs: https://anthropic.skilljar.com/introduction-to-agent-skills
+Course: https://anthropic.skilljar.com/introduction-to-agent-skills
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-what-are-skills/` — What are skills? — What are skills?
 - [ ] `02-creating-your-first-skill/` — Creating your first skill — Creating your first skill

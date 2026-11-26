@@ -1,37 +1,37 @@
 # Files and File Streams
 
-Real Python · Intermediate Python · 12 ders
+Real Python · Intermediate Python · 12 lessons
 
-Öğrenme yolu: https://realpython.com/learning-paths/files-and-file-streams-in-python/
+Learning path: https://realpython.com/learning-paths/files-and-file-streams-in-python/
 
-Durum: Başlanmadı
+Status: Not started
 
-## Önce
+## First
 
-- [ ] Yolun final quiz'ini çöz: "Files and File Streams". Rahat geçtiğin dersleri `[-]` yap ve atla.
+- [ ] Take the path\'s final quiz: "Files and File Streams". Mark the lessons you pass easily as `[-]` and skip them.
 
-## Dersler
+## Lessons
 
-- [ ] `01-reading-and-writing-files-in-python/` — Reading and Writing Files in Python (Kurs)
-- [ ] `02-practical-recipes-for-working-with-files-in/` — Practical Recipes for Working With Files in Python (Kurs)
-- [ ] `03-using-python-s-pathlib-module/` — Using Python's pathlib Module (Kurs)
-- [ ] `04-context-managers-and-using-python-s-with/` — Context Managers and Using Python's with Statement (Kurs)
+- [ ] `01-reading-and-writing-files-in-python/` — Reading and Writing Files in Python (Course)
+- [ ] `02-practical-recipes-for-working-with-files-in/` — Practical Recipes for Working With Files in Python (Course)
+- [ ] `03-using-python-s-pathlib-module/` — Using Python's pathlib Module (Course)
+- [ ] `04-context-managers-and-using-python-s-with/` — Context Managers and Using Python's with Statement (Course)
 - [ ] `05-why-is-it-important-to-close-files-in-python/` — Why Is It Important to Close Files in Python? (Tutorial)
 - [ ] `06-serialize-your-data-with-python/` — Serialize Your Data With Python (Tutorial)
-- [ ] `07-downloading-files-from-urls-with-python/` — Downloading Files From URLs With Python (Kurs)
-- [ ] `08-unicode-in-python-working-with-character/` — Unicode in Python: Working With Character Encodings (Kurs)
+- [ ] `07-downloading-files-from-urls-with-python/` — Downloading Files From URLs With Python (Course)
+- [ ] `08-unicode-in-python-working-with-character/` — Unicode in Python: Working With Character Encodings (Course)
 - [ ] `09-how-to-sort-unicode-strings-alphabetically-in/` — How to Sort Unicode Strings Alphabetically in Python (Tutorial)
-- [ ] `10-manipulating-zip-files-with-python/` — Manipulating ZIP Files With Python (Kurs)
+- [ ] `10-manipulating-zip-files-with-python/` — Manipulating ZIP Files With Python (Course)
 - [ ] `11-create-and-modify-pdf-files-in-python/` — Create and Modify PDF Files in Python (Tutorial)
 - [ ] `12-reading-and-writing-wav-files-in-python/` — Reading and Writing WAV Files in Python (Tutorial)
 
-## Konu sonu
+## End of path
 
-- [ ] Final quiz'i tekrar çöz: "Files and File Streams"
-- [ ] `practice-with-my-data.py`: öğrendiklerini `data/` altındaki kendi verinle bir kez daha uygula
+- [ ] Retake the final quiz: "Files and File Streams"
+- [ ] `practice-with-my-data.py`: apply what you learned once more with your own data from `data/`
 
-## Her ders klasöründe
+## In each lesson folder
 
-- `notes.md`: dersi kendi cümlelerinle 3 maddede özetle
-- `lesson.ipynb`: videoyu izlerken kodu yazdığın notebook
-- `exercise.ipynb`: dersin alıştırmaları ve kendi verinle uygulama
+- `notes.md`: summarize the lesson in 3 bullets in your own words
+- `lesson.ipynb`: the notebook where you code along with the video
+- `exercise.ipynb`: the lesson's exercises and practice with your own data

@@ -1,6 +1,6 @@
-# Kurulum: Setup Recommendations
+# Setup: Setup Recommendations
 
-Repo klasörü: https://github.com/rasbt/LLMs-from-scratch/tree/main/setup
+Repo folder: https://github.com/rasbt/LLMs-from-scratch/tree/main/setup
 
-Durum: Başlanmadı
+Status: Not started
 

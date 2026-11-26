@@ -1,9 +1,9 @@
-# Bölüm 6: Finetuning for Text Classification
+# Chapter 6: Finetuning for Text Classification
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

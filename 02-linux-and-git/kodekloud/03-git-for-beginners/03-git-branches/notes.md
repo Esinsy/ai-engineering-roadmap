@@ -1,14 +1,14 @@
 # Git Branches
 
-## İçerik
+## Contents
 
 - [ ] Git Branches
 - [ ] GIT Merging branches
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

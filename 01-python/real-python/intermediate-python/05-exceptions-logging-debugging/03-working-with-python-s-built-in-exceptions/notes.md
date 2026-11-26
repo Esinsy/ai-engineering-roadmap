@@ -1,11 +1,11 @@
 # Working With Python's Built-in Exceptions
 
-Tür: Kurs · Quiz: Python's Built-in Exceptions: A Walkthrough With Examples
+Type: Course · Quiz: Python's Built-in Exceptions: A Walkthrough With Examples
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

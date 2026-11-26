@@ -1,6 +1,6 @@
 # Working with Shell - II
 
-## İçerik
+## Contents
 
 - [ ] Behind Schedule
 - [ ] File Compression and Archival
@@ -8,10 +8,10 @@
 - [ ] IO Redirection
 - [ ] VI Editor
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

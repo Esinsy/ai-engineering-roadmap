@@ -1,10 +1,10 @@
-# Ek A: Autodiff
+# Appendix A: Autodiff
 
-Repo notebook'u: `Appendix_A_autodiff.ipynb`
+Repo notebook: `Appendix_A_autodiff.ipynb`
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] Numeric differentiation
 - [ ] Implementing a Toy Computation Graph

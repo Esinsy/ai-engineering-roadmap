@@ -1,12 +1,12 @@
 # Claude 101
 
-Anthropic Academy · ~2,5 sa · ücretsiz
+Anthropic Academy · ~2.5 h · free
 
-Kurs: https://anthropic.skilljar.com/claude-101
+Course: https://anthropic.skilljar.com/claude-101
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-meet-claude/` — Meet Claude — What is Claude?, Your first conversation with Claude, Getting better results, Claude desktop app: Chat, Cowork, Code
 - [ ] `02-organizing-your-work-and-knowledge/` — Organizing your work and knowledge — Introduction to projects, Creating with artifacts, Working with skills

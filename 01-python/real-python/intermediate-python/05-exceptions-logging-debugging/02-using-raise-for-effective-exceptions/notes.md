@@ -1,11 +1,11 @@
 # Using raise for Effective Exceptions
 
-Tür: Kurs · Quiz: Python's raise: Effectively Raising Exceptions in Your Code
+Type: Course · Quiz: Python's raise: Effectively Raising Exceptions in Your Code
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

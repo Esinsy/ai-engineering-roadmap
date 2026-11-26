@@ -1,12 +1,12 @@
-# LLM temelleri
+# LLM foundations
 
-Kitaba başlamadan önce kavramsal giriş ve prompt yazma.
+Conceptual introduction and prompt writing before starting the book.
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
-- [ ] `01-karpathy-intro-to-llms/` — LLM'lere kavramsal giriş videosu
-- [ ] `02-kodekloud-prompt-engineering-101/` — Prompt teknikleri: netlik, persona, ayraçlar, adım adım, örnekler, çıktı uzunluğu
-- [ ] `03-real-python-prompt-engineering/` — Prompt mühendisliğini gerçek bir projede uygulama
+- [ ] `01-karpathy-intro-to-llms/` — Conceptual intro video on LLMs
+- [ ] `02-kodekloud-prompt-engineering-101/` — Prompt techniques: clarity, persona, delimiters, step by step, examples, output length
+- [ ] `03-real-python-prompt-engineering/` — Applying prompt engineering in a real project
 

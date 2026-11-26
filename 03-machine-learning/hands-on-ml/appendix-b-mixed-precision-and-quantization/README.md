@@ -1,10 +1,10 @@
-# Ek B: Mixed Precision and Quantization
+# Appendix B: Mixed Precision and Quantization
 
-Repo notebook'u: `Appendix_B_mixed_precision_and_quantization.ipynb`
+Repo notebook: `Appendix_B_mixed_precision_and_quantization.ipynb`
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] Common Number Representations
 - [ ] Quantization

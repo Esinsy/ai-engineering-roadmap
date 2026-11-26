@@ -1,13 +1,13 @@
-# Learning rate scheduler'lar (opsiyonel bonus)
+# Learning rate schedulers (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/04_learning_rate_schedulers
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

@@ -1,6 +1,6 @@
 # Security and File Permissions
 
-## İçerik
+## Contents
 
 - [ ] Security Incident
 - [ ] Linux Accounts
@@ -12,10 +12,10 @@
 - [ ] IPTABLES Securing the Environment
 - [ ] Cronjobs
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

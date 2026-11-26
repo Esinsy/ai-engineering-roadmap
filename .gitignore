@@ -3,12 +3,12 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
-# Büyük veri dosyalarını git'e koyma
+# Keep large data files out of git
 data/*.csv
 data/*.parquet
-# Kitap repolarının referans kopyaları
+# Reference clones of the book repos
 _reference-repo/
-# Model ağırlıkları
+# Model weights
 *.pth
 *.pt
 *.safetensors

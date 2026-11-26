@@ -1,6 +1,6 @@
 # Leveraging MCP for Daily Work
 
-## İçerik
+## Contents
 
 - [ ] Demo: Claude Integration with MCP
 - [ ] Demo: Building MCP Servers with Postman
@@ -10,10 +10,10 @@
 - [ ] Demo: Creating a Resource in Terraform
 - [ ] Where to Find MCP Servers
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

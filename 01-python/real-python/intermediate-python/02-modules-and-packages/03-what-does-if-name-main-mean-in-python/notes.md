@@ -1,11 +1,11 @@
 # What Does if __name__ == "__main__" Mean in Python?
 
-Tür: Kurs · Quiz: Python Name-Main Idiom
+Type: Course · Quiz: Python Name-Main Idiom
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

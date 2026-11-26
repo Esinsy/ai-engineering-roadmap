@@ -1,12 +1,12 @@
 # Shell Scripts for Beginners
 
-KodeKloud · ~2 sa
+KodeKloud · ~2 h
 
-Kurs: https://learn.kodekloud.com/courses/shell-scripts-for-beginners
+Course: https://learn.kodekloud.com/courses/shell-scripts-for-beginners
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-course-introduction/` — Course Introduction — Course Introduction
 - [ ] `02-shell-script-introduction/` — Shell Script Introduction — Project Introduction, Creating your first shell script, Variables, Command Line Arguments, Read Inputs, Arithmetic Operations

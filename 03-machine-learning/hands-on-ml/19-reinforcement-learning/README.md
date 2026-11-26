@@ -1,10 +1,10 @@
-# Bölüm 19: Reinforcement Learning
+# Chapter 19: Reinforcement Learning
 
-Repo notebook'u: `19_reinforcement_learning.ipynb` — https://github.com/ageron/handson-mlp/blob/main/19_reinforcement_learning.ipynb
+Repo notebook: `19_reinforcement_learning.ipynb` — https://github.com/ageron/handson-mlp/blob/main/19_reinforcement_learning.ipynb
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] Introduction to Gymnasium
 - [ ] A simple hard-coded policy
@@ -16,5 +16,5 @@ Durum: Başlanmadı
 - [ ] Deep Q-Network
 - [ ] Actor-Critic
 - [ ] PPO
-- [ ] Bölüm sonu alıştırmaları → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.ipynb`
 

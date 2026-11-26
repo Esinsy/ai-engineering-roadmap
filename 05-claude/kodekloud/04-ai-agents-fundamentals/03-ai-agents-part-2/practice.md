@@ -1,6 +1,6 @@
-# AI Agents - Part 2 — Pratik
+# AI Agents - Part 2 — Practice
 
-Lab'da ya da kendi terminalinde çalıştırdığın komutları ve sonuçlarını buraya yaz.
+Write down the commands you ran in the lab or in your own terminal, and what they did.
 
 ```bash
 

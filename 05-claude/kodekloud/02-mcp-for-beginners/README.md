@@ -1,12 +1,12 @@
 # MCP For Beginners
 
-KodeKloud · ~2,5 sa
+KodeKloud · ~2.5 h
 
-AI yolu: https://kodekloud.com/learning-path/ai
+AI learning path: https://kodekloud.com/learning-path/ai
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-introduction/` — Introduction — Course Introduction
 - [ ] `02-pre-requisites/` — Pre-requisites — What is MCP and Why It Matters, What Problems Does MCP Solve, Understanding MCP Components: Tools, Resources, Prompts, Demo: Run Your First MCP Tool (Weather Tool)

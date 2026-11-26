@@ -1,6 +1,6 @@
 # AI Agents - Part 2
 
-## İçerik
+## Contents
 
 - [ ] Vector Databases Deep Dive
 - [ ] Lab: Build Semantic Search Engine
@@ -12,10 +12,10 @@
 - [ ] Lab: Advanced MCP Concepts
 - [ ] Conclusion
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

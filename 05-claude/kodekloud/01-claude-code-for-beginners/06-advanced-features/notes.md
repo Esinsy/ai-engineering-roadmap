@@ -1,6 +1,6 @@
 # Advanced Features
 
-## İçerik
+## Contents
 
 - [ ] Working with Claude Code Agents
 - [ ] Test Driven Development with Claude (demo)
@@ -9,10 +9,10 @@
 - [ ] Creating Kubernetes Clusters with Claude
 - [ ] CICD Pipeline Setup
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

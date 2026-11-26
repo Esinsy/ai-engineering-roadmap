@@ -1,11 +1,11 @@
 # Using Python Lambda Functions
 
-Tür: Kurs · Quiz: Python Lambda Functions
+Type: Course · Quiz: Python Lambda Functions
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

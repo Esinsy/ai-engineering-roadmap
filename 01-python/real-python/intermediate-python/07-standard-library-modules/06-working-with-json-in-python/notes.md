@@ -1,11 +1,11 @@
 # Working With JSON in Python
 
-Tür: Kurs · Quiz: Working With JSON Data in Python
+Type: Course · Quiz: Working With JSON Data in Python
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

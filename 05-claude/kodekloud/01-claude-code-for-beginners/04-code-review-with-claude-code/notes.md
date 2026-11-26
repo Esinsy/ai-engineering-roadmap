@@ -1,6 +1,6 @@
 # Code Review with Claude Code
 
-## İçerik
+## Contents
 
 - [ ] Initial Project Analysis
 - [ ] Design Pattern Implementation Review
@@ -13,10 +13,10 @@
 - [ ] Naming Conventions Readability
 - [ ] Test Coverage Quality Analysis
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

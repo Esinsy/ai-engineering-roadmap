@@ -1,12 +1,12 @@
 # Learning Linux Basics Course & Labs
 
-KodeKloud · ~5 sa · uygulamalı lab'lı
+KodeKloud · ~5 h · hands-on labs
 
-Kurs: https://learn.kodekloud.com/courses/learning-linux-basics-course-labs
+Course: https://learn.kodekloud.com/courses/learning-linux-basics-course-labs
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-introduction/` — Introduction — Course Introduction, WAR story, Bob's first day at work
 - [ ] `02-working-with-shell-i/` — Working with Shell - I — Introduction to Shell, Basic Linux Commands, Command line Help, Lab Introduction, Bash Shell

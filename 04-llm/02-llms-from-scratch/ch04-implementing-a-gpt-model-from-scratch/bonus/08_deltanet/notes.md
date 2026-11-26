@@ -1,13 +1,13 @@
-# Gated DeltaNet (opsiyonel bonus)
+# Gated DeltaNet (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch04/08_deltanet
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

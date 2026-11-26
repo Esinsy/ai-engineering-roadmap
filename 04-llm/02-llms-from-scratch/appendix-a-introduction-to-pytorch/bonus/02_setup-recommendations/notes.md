@@ -1,13 +1,13 @@
-# Kurulum önerileri (opsiyonel bonus)
+# Setup recommendations (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/appendix-A/02_setup-recommendations
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

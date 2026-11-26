@@ -1,11 +1,11 @@
 # How Python Manages Memory
 
-Tür: Kurs · Quiz: Memory Management in Python
+Type: Course · Quiz: Memory Management in Python
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

@@ -1,6 +1,6 @@
 # Accessing Claude with the API
 
-## İçerik
+## Contents
 
 - [ ] Accessing the API
 - [ ] Getting an API key
@@ -16,10 +16,10 @@
 - [ ] Structured data exercise
 - [ ] Quiz
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

@@ -1,9 +1,9 @@
-# Bölüm 7: Finetuning to Follow Instructions
+# Chapter 7: Finetuning to Follow Instructions
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

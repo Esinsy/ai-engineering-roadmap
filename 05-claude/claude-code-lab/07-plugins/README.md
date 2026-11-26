@@ -1,12 +1,12 @@
-# Plugin paketleme
+# Packaging a plugin
 
-## Görev
+## Task
 
-`anthropics/knowledge-work-plugins` reposundan `data` plugin'ini kur; kendi skill/subagent/hook'unu bir plugin olarak paketle.
+Install the `data` plugin from the `anthropics/knowledge-work-plugins` repo; package your own skill/subagent/hook as a plugin.
 
-## Kaynaklar
+## Resources
 
-- Claude Code dokümantasyonu: code.claude.com/docs
-- Örnek kurulumlar: https://github.com/anthropics/claude-code-playground
+- Claude Code docs: code.claude.com/docs
+- Example setups: https://github.com/anthropics/claude-code-playground
 
-Durum: Başlanmadı
+Status: Not started

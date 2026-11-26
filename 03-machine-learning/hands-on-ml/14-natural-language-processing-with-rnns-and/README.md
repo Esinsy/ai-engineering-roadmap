@@ -1,10 +1,10 @@
-# Bölüm 14: Natural Language Processing with RNNs and Attention
+# Chapter 14: Natural Language Processing with RNNs and Attention
 
-Repo notebook'u: `14_nlp_with_rnns_and_attention.ipynb` — https://github.com/ageron/handson-mlp/blob/main/14_nlp_with_rnns_and_attention.ipynb
+Repo notebook: `14_nlp_with_rnns_and_attention.ipynb` — https://github.com/ageron/handson-mlp/blob/main/14_nlp_with_rnns_and_attention.ipynb
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] Generating Shakespearean Text Using a Character RNN
 - [ ] Sentiment Analysis
@@ -13,5 +13,5 @@ Durum: Başlanmadı
 - [ ] Pipelines
 - [ ] An Encoder–Decoder Network for Neural Machine Translation
 - [ ] Attention Mechanisms
-- [ ] Bölüm sonu alıştırmaları → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.ipynb`
 

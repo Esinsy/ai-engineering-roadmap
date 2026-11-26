@@ -1,31 +1,31 @@
 # Generators and Generator Expressions
 
-Real Python · Intermediate Python · 4 ders
+Real Python · Intermediate Python · 4 lessons
 
-Öğrenme yolu: https://realpython.com/learning-paths/generators-and-generator-expressions/
+Learning path: https://realpython.com/learning-paths/generators-and-generator-expressions/
 
-Durum: Başlanmadı
+Status: Not started
 
-> Not: "Intermediate Python Deep Dive Course" ayrı ücretli canlı bir kurs olduğu için listeye alınmadı.
+> Note: "Intermediate Python Deep Dive Course" is a separate paid live course, so it is not listed.
 
-## Önce
+## First
 
-- [ ] Yolun final quiz'ini çöz: "Generators and Generator Expressions". Rahat geçtiğin dersleri `[-]` yap ve atla.
+- [ ] Take the path\'s final quiz: "Generators and Generator Expressions". Mark the lessons you pass easily as `[-]` and skip them.
 
-## Dersler
+## Lessons
 
-- [ ] `01-efficient-iterations-with-python-iterators-and/` — Efficient Iterations With Python Iterators and Iterables (Kurs)
-- [ ] `02-python-itertools-by-example/` — Python itertools By Example (Kurs)
-- [ ] `03-python-generators-101/` — Python Generators 101 (Kurs)
-- [ ] `04-exploring-asynchronous-iterators-and-iterables/` — Exploring Asynchronous Iterators and Iterables (Kurs)
+- [ ] `01-efficient-iterations-with-python-iterators-and/` — Efficient Iterations With Python Iterators and Iterables (Course)
+- [ ] `02-python-itertools-by-example/` — Python itertools By Example (Course)
+- [ ] `03-python-generators-101/` — Python Generators 101 (Course)
+- [ ] `04-exploring-asynchronous-iterators-and-iterables/` — Exploring Asynchronous Iterators and Iterables (Course)
 
-## Konu sonu
+## End of path
 
-- [ ] Final quiz'i tekrar çöz: "Generators and Generator Expressions"
-- [ ] `practice-with-my-data.py`: öğrendiklerini `data/` altındaki kendi verinle bir kez daha uygula
+- [ ] Retake the final quiz: "Generators and Generator Expressions"
+- [ ] `practice-with-my-data.py`: apply what you learned once more with your own data from `data/`
 
-## Her ders klasöründe
+## In each lesson folder
 
-- `notes.md`: dersi kendi cümlelerinle 3 maddede özetle
-- `lesson.ipynb`: videoyu izlerken kodu yazdığın notebook
-- `exercise.ipynb`: dersin alıştırmaları ve kendi verinle uygulama
+- `notes.md`: summarize the lesson in 3 bullets in your own words
+- `lesson.ipynb`: the notebook where you code along with the video
+- `exercise.ipynb`: the lesson's exercises and practice with your own data

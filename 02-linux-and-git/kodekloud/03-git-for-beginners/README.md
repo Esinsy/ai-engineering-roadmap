@@ -1,12 +1,12 @@
 # GIT for Beginners
 
-KodeKloud · lab'lı
+KodeKloud · with labs
 
-Kurs: https://kodekloud.com/p/git-for-beginners
+Course: https://kodekloud.com/p/git-for-beginners
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-git-course-introduction/` — GIT Course Introduction — GIT Course Introduction
 - [ ] `02-git-introduction/` — GIT Introduction — GIT Introduction, Local and Remote Repositories, Install GIT, Lab Introduction, Initialize a GIT Repository, Demo: Initialize a GIT Repository, GIT Log

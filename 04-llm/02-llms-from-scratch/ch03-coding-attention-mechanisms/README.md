@@ -1,10 +1,10 @@
-# Bölüm 3: Coding Attention Mechanisms
+# Chapter 3: Coding Attention Mechanisms
 
-Repo klasörü: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch03
+Repo folder: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch03
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] 3.1 The problem with modeling long sequences
 - [ ] 3.2 Capturing data dependencies with attention mechanisms
@@ -12,10 +12,10 @@ Durum: Başlanmadı
 - [ ] 3.4 Implementing self-attention with trainable weights
 - [ ] 3.5 Hiding future words with causal attention
 - [ ] 3.6 Extending single-head attention to multi-head attention
-- [ ] Bölüm alıştırmaları → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.ipynb`
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
-- [ ] `bonus/02_bonus_efficient-multihead-attention/` — Verimli multi-head attention uygulamaları — opsiyonel
-- [ ] `bonus/03_understanding-buffers/` — PyTorch buffer'larını anlamak — opsiyonel
+- [ ] `bonus/02_bonus_efficient-multihead-attention/` — Efficient multi-head attention implementations — optional
+- [ ] `bonus/03_understanding-buffers/` — Understanding PyTorch buffers — optional
 

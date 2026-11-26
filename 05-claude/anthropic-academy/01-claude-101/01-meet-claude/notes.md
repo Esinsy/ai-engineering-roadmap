@@ -1,16 +1,16 @@
 # Meet Claude
 
-## İçerik
+## Contents
 
 - [ ] What is Claude?
 - [ ] Your first conversation with Claude
 - [ ] Getting better results
 - [ ] Claude desktop app: Chat, Cowork, Code
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

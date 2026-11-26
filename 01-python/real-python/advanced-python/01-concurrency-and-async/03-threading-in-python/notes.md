@@ -1,11 +1,11 @@
 # Threading in Python
 
-Tür: Kurs · Quiz: Python Threading
+Type: Course · Quiz: Python Threading
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

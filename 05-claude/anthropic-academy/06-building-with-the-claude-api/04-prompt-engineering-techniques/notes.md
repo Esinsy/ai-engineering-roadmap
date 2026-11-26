@@ -1,6 +1,6 @@
 # Prompt engineering techniques
 
-## İçerik
+## Contents
 
 - [ ] Prompt engineering
 - [ ] Being clear and direct
@@ -10,10 +10,10 @@
 - [ ] Exercise on prompting
 - [ ] Quiz
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

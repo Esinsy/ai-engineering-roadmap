@@ -1,82 +1,86 @@
-# Çalışma rehberi
+# Study guide
 
-Bu dosya *nasıl* çalışacağını anlatıyor. *Neyi* çalışacağın `progress.md` dosyasında, ayrıntılar ve klasör ağacı `learning-plan.md` dosyasında.
+This file is about *how* to study. *What* to study is in `progress.md`; details and the folder tree are in `learning-plan.md`.
 
-## 1. Neden bu sıra?
+## 1. Why this order?
 
-Her basamak bir öncekinin üstüne kuruluyor. Bir basamağı atlarsan sonrakinde takılırsın.
+Each step builds on the previous one. Skip one and you get stuck on the next.
 
-1. **Python dili** (`01-python/`, Real Python Basics → Intermediate): kontrol akışı, veri yapıları, fonksiyonlar, OOP, modüller, hata ayıklama, test.
-2. **Veriyle Python** (`01-python/real-python/data-science/`): pandas, NumPy, matplotlib, istatistik.
-3. **Klasik ML** (`03-machine-learning/`, Géron Bölüm 1–9): scikit-learn, uçtan uca proje, sınıflandırma, ağaçlar, ensemble, boyut indirgeme, kümeleme.
-4. **Derin öğrenme** (Géron Bölüm 10–13): PyTorch, derin ağları eğitmek, CNN, RNN.
-5. **LLM'ler içeriden** (`04-llm/`, Raschka): tokenizer, attention, GPT, pretraining, fine-tuning, LoRA.
-6. **İleri derin öğrenme** (Géron Bölüm 14–19): Hugging Face ile transformer'lar, hızlandırma, üretken modeller, RL.
-7. **LLM'leri kullanmak** (`05-claude/`, Claude API, MCP, ajanlar, eval): gerçek bir ürün yapmak ve ölçmek. Data Scientist–PM rolünün asıl gücü burada.
+1. **The Python language** (`01-python/`, Real Python Basics → Intermediate): control flow, data structures, functions, OOP, modules, debugging, testing.
+2. **Python for data** (`01-python/real-python/data-science/`): pandas, NumPy, matplotlib, statistics.
+3. **Classical ML** (`03-machine-learning/`, Géron Chapters 1–9): scikit-learn, an end-to-end project, classification, trees, ensembles, dimensionality reduction, clustering.
+4. **Deep learning** (Géron Chapters 10–13): PyTorch, training deep nets, CNNs, RNNs.
+5. **LLMs from the inside** (`04-llm/`, Raschka): tokenizer, attention, GPT, pretraining, fine-tuning, LoRA.
+6. **Advanced deep learning** (Géron Chapters 14–19): transformers with Hugging Face, speed-ups, generative models, RL.
+7. **Using LLMs** (`05-claude/`: Claude API, MCP, agents, evals): building and measuring a real product. This is where the Data Scientist–PM role gets its edge.
 
-Yanında iki şerit sürekli devam ediyor:
-- **Linux, shell ve git** (`02-linux-and-git/`, KodeKloud): terminalde rahat olmak için.
-- **Claude Code** (`05-claude/`): her aşamada bir özelliği öğrenip `claude-code-lab/` içinde kendi projende uyguluyorsun.
+Two lanes run alongside:
+- **Linux, shell and git** (`02-linux-and-git/`, KodeKloud): to be comfortable in the terminal.
+- **Claude Code** (`05-claude/`): in each stage you learn one feature and apply it to your own project in `claude-code-lab/`.
 
-## 2. Kaynak sırası (özet)
+## 2. Source order (summary)
 
-| Aşama | Ana kaynak | Yanında |
+| Stage | Main source | Alongside |
 | --- | --- | --- |
 | 1. Python | RP Python Basics → Intermediate | Claude 101 · KodeKloud Linux Basics, Shell Scripts, Git |
-| 2. Veriyle Python | RP Data Science Core Skills | Claude Code 101 · KodeKloud Claude Code For Beginners (1–4) · RP CLAUDE.md · EDA projesi |
-| 3. Klasik ML | Géron 1–9, Ek C | Agent Skills · Subagents |
-| 4. Derin öğrenme | Géron 10–13, Ek A | Karpathy · Prompt Engineering · KodeKloud CC (5–6) · Loop Engineering · Claude Code in Action |
-| 5. LLM'i sıfırdan | Raschka setup, Ek A, 1–7, Ek D/E/B | RP ve Academy Claude API · Academy ve KodeKloud MCP |
-| 6. İleri DL + ajanlar | Géron 14–19, Ek B/D/E/F | AI Agents Fundamentals · plugin, headless · portföy projesi |
-| 7. Advanced Python | RP Advanced Python | ihtiyaç oldukça |
+| 2. Python for data | RP Data Science Core Skills | Claude Code 101 · KodeKloud Claude Code For Beginners (1–4) · RP CLAUDE.md · EDA project |
+| 3. Classical ML | Géron 1–9, Appendix C | Agent Skills · Subagents |
+| 4. Deep learning | Géron 10–13, Appendix A | Karpathy · Prompt Engineering · KodeKloud CC (5–6) · Loop Engineering · Claude Code in Action |
+| 5. LLM from scratch | Raschka setup, Appendix A, 1–7, Appendices D/E/B | RP and Academy Claude API · Academy and KodeKloud MCP |
+| 6. Advanced DL + agents | Géron 14–19, Appendices B/D/E/F | AI Agents Fundamentals · plugins, headless · portfolio project |
+| 7. Advanced Python | RP Advanced Python | as needed |
 
-## 3. Bir dersin döngüsü (VS Code + Claude Code)
+## 3. The lesson loop (VS Code + Claude Code)
 
-Ekran düzeni: solda tarayıcıda kaynak (Real Python, KodeKloud, Academy ya da kitap), sağda VS Code (kod + Claude Code paneli).
+Screen layout: the source on the left in the browser (Real Python, KodeKloud, Academy or the book), VS Code on the right (code + Claude Code panel).
 
-1. **Nerede kaldım?** Claude Code'a: `Sırada ne var?`
-2. **Quiz (Real Python'da yeni bir yola başlarken):** Yolun quiz'ini çöz. Rahat geçtiğin dersleri README'de `[-]` yap ve atla.
-3. **İzle/oku ve yaz:** Kodu dersin klasöründeki `lesson.ipynb` dosyasına kendin yaz, kopyalama. Her alt başlık için notebook'ta bir başlık var.
-4. **İncelet:** `Kodumu incele. Hata varsa ipucu ver, çözümü yazma. Sonra daha iyi nasıl yazılır, ipucu ver.`
-5. **Alıştır ve kendi verinle tekrarla:** Alıştırmaları `exercise.ipynb` dosyasına yaz. "Kendi verimle" bölümünde `data/` klasöründeki bir veriyle fikri bir kez daha uygula.
-6. **Özetle:** `notes.md` dosyasına kendi cümlelerinle 3 madde.
-7. **Test:** `Bu dersten beni 3 soruyla test et.`
-8. **Kaydet:** `README ve progress.md'yi güncelle, commit mesajı öner.` Commit'i sen at.
+1. **Where am I?** Ask Claude Code: `What's next?`
+2. **Quiz (when starting a new Real Python path):** take the path's quiz. Mark the lessons you pass easily as `[-]` in the README and skip them.
+3. **Watch/read and type:** type the code yourself into the lesson folder's `lesson.ipynb`; don't copy-paste. Add a heading for each section.
+4. **Get a review:** `Review my code. If there's a bug, give a hint, don't write the fix. Then hint at how to write it better.`
+5. **Practice with your own data:** do the exercises in `exercise.ipynb`. In its "With my own data" section, apply the idea once more using a dataset from `data/`.
+6. **Summarize:** 3 bullets in your own words in `notes.md`.
+7. **Test:** `Quiz me with 3 questions on this lesson.`
+8. **Save:** `Update the README and progress.md, suggest a commit message.` You make the commit.
 
-### Kaynağa göre farklar
+### When to use a `.py` file instead of a notebook
 
-- **Kitaplar (Géron, Raschka):** önce bölümü oku, sonra repodaki notebook'u açmadan kodu kendin yaz. Takılınca referans repoya bak (`_reference-repo/`, git'e eklenmez). Bölüm sonu alıştırmaları `exercise.ipynb` dosyasına. Raschka'da `bonus/` klasörleri opsiyonel; Ek C (çözümler) sadece kendi çözümünden sonra.
-- **KodeKloud (Linux, shell, git):** her modülde `practice.md` var. Lab'da çalıştırdığın komutları ve ne yaptıklarını oraya yaz. Aynı komutları kendi Mac terminalinde de dene.
-- **Claude kursları:** her bölümün `notes.md` dosyasında ders listesi var. Öğrendiğin özelliği aynı gün `05-claude/claude-code-lab/` içindeki ilgili görevde bu repoda uygula. API ve MCP kurslarında kodu `lesson.ipynb` dosyasına yaz.
+Notebooks are the default. Create a `.py` file in the same lesson folder only when the lesson is about something that only works as a file: writing a module or package, `if __name__ == "__main__"`, pytest, command-line scripts (argparse), MCP servers.
 
-## 4. Claude Code'a hazır komutlar
+### Differences by source
 
-| Ne zaman | Ne yazarsın |
+- **Books (Géron, Raschka):** read the section first, then write the code yourself without opening the repo's notebook. When stuck, look at the reference repo (`_reference-repo/`, ignored by git). End-of-chapter exercises go into `exercise.ipynb`. Raschka's `bonus/` folders are optional; Appendix C (solutions) only after your own attempt.
+- **KodeKloud (Linux, shell, git):** each module has a `practice.md`. Write down the commands you ran in the lab and what they did. Try them in your own Mac terminal too.
+- **Claude courses:** each section's `notes.md` lists its lessons. Apply the feature you learned the same day in the matching task in `05-claude/claude-code-lab/`. In the API and MCP courses, write code in `lesson.ipynb`.
+
+## 4. Ready-made prompts for Claude Code
+
+| When | What you type |
 | --- | --- |
-| Oturum başı | `Sırada ne var?` |
-| Kavramı anlamadığında | `<kavram> konusunu veri bilimi örneğiyle, kısa anlat.` |
-| Kod çalışmadığında | `Bu hatayı açıklama, nerede aramam gerektiğine dair ipucu ver.` |
-| Kod çalıştığında | `Kodumu incele, çözüm yazma, daha iyi nasıl yazılır ipucu ver.` |
-| Tensor/shape hatasında | `Her satırdan sonra tensor şeklini tahmin etmemi iste, sonra kontrol et.` |
-| Ders bittiğinde | `Bu dersten beni 3 soruyla test et.` |
-| Oturum sonu | `README ve progress.md'yi güncelle, commit mesajı öner.` |
-| Gerçekten çözümü görmek istediğinde | `Çözümü göster ve satır satır açıkla.` |
+| Start of session | `What's next?` |
+| A concept is unclear | `Explain <concept> briefly with a data science example.` |
+| Code fails | `Don't explain the error; give me a hint on where to look.` |
+| Code works | `Review my code, don't write the solution, hint at how to write it better.` |
+| Tensor/shape errors | `Ask me to predict the tensor shape after each line, then check.` |
+| Lesson done | `Quiz me with 3 questions on this lesson.` |
+| End of session | `Update the README and progress.md, suggest a commit message.` |
+| You really want the solution | `Show the solution and explain it line by line.` |
 
-## 5. Altın kurallar
+## 5. Golden rules
 
-- **Zamanın en az %70'i kod yazmak, en fazla %30'u video ya da okuma.**
-- **Önce quiz:** bildiğin bir konunun videosunu izlemek zaman kaybı.
-- **Claude'a çözüm yazdırma:** 20 dakikadır takılıysan ipucu iste; yetmezse bir sonrakini iste.
-- **Kendi verinle tekrarla:** örneği bir kez de kendi verinle yazmadan konuyu bitmiş sayma.
-- **Her oturum sonunda commit at.**
-- **Takıldığın yerleri yaz:** `notes.md` ve `progress.md` içindeki "Takıldığım yerler" bölümüne. Arada bir bunlara geri dön.
+- **At least 70% of the time writing code, at most 30% watching or reading.**
+- **Quiz first:** watching a video on a topic you already know is wasted time.
+- **Don't let Claude write the solution:** if you're stuck for 20 minutes, ask for a hint; if that's not enough, ask for the next one.
+- **Repeat with your own data:** a topic isn't done until you've applied it to your own data once.
+- **Commit at the end of every session.**
+- **Write down where you got stuck:** in `notes.md` and in the "Where I got stuck" section of `progress.md`. Revisit them now and then.
 
-## 6. Örnek bir oturum (~1,5 saat)
+## 6. A sample session (~1.5 hours)
 
-| Süre | Ne yapıyorsun |
+| Time | What you do |
 | --- | --- |
-| 0–10 dk | `Sırada ne var?`, gerekiyorsa quiz |
-| 10–40 dk | Dersi izle/oku, kodu `lesson.ipynb` dosyasına yaz |
-| 40–65 dk | Claude Code'a incelet, düzelt, kendi verinle tekrarla |
-| 65–80 dk | `notes.md` dosyasını doldur, 3 soruluk test |
-| 80–90 dk | README ve `progress.md` güncelle, commit |
+| 0–10 min | `What's next?`, quiz if needed |
+| 10–40 min | Watch/read, type the code into `lesson.ipynb` |
+| 40–65 min | Review with Claude Code, fix, repeat with your own data |
+| 65–80 min | Fill in `notes.md`, 3-question quiz |
+| 80–90 min | Update README and `progress.md`, commit |

@@ -1,14 +1,14 @@
 # Verify and Share
 
-## İçerik
+## Contents
 
 - [ ] Trust It: Verifying Unsupervised Runs
 - [ ] Plugins
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

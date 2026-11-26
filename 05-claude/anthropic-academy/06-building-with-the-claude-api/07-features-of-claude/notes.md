@@ -1,6 +1,6 @@
 # Features of Claude
 
-## İçerik
+## Contents
 
 - [ ] Extended thinking
 - [ ] Image support
@@ -12,10 +12,10 @@
 - [ ] Code execution and the Files API
 - [ ] Quiz
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

@@ -1,13 +1,13 @@
-# OLMo 3 sıfırdan (opsiyonel bonus)
+# OLMo 3 from scratch (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/13_olmo3
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

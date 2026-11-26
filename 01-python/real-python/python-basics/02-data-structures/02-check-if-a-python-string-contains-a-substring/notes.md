@@ -1,11 +1,11 @@
 # Check if a Python String Contains a Substring
 
-Tür: Kurs · Quiz: How to Check if a Python String Contains a Substring
+Type: Course · Quiz: How to Check if a Python String Contains a Substring
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

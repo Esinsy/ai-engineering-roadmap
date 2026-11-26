@@ -1,12 +1,12 @@
 # Introduction to Model Context Protocol
 
-Anthropic Academy · ücretsiz · Python
+Anthropic Academy · free · Python
 
-Kurs: https://anthropic.skilljar.com/introduction-to-model-context-protocol
+Course: https://anthropic.skilljar.com/introduction-to-model-context-protocol
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-introduction/` — Introduction — Welcome to the course, Introducing MCP, MCP clients
 - [ ] `02-hands-on-with-mcp-servers/` — Hands-on with MCP servers — Project setup, Defining tools with MCP, The server inspector

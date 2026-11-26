@@ -1,9 +1,9 @@
-# Bölüm 14: Natural Language Processing with RNNs and Attention
+# Chapter 14: Natural Language Processing with RNNs and Attention
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

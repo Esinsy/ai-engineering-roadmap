@@ -1,12 +1,12 @@
-# Bölüm 8: Unsupervised Learning Techniques
+# Chapter 8: Unsupervised Learning Techniques
 
-Repo notebook'u: `08_unsupervised_learning.ipynb` — https://github.com/ageron/handson-mlp/blob/main/08_unsupervised_learning.ipynb
+Repo notebook: `08_unsupervised_learning.ipynb` — https://github.com/ageron/handson-mlp/blob/main/08_unsupervised_learning.ipynb
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] Clustering
 - [ ] Gaussian Mixtures
-- [ ] Bölüm sonu alıştırmaları → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.ipynb`
 

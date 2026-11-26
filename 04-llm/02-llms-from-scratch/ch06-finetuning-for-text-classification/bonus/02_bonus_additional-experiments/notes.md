@@ -1,13 +1,13 @@
-# Ek deneyler (opsiyonel bonus)
+# Additional experiments (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch06/02_bonus_additional-experiments
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

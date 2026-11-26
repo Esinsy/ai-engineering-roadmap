@@ -1,12 +1,12 @@
-# MCP sunucusu bağlama
+# Connecting an MCP server
 
-## Görev
+## Task
 
-Claude Code'a bir MCP sunucusu bağla ve bir işte kullan.
+Connect an MCP server to Claude Code and use it for a real task.
 
-## Kaynaklar
+## Resources
 
-- Claude Code dokümantasyonu: code.claude.com/docs
-- Örnek kurulumlar: https://github.com/anthropics/claude-code-playground
+- Claude Code docs: code.claude.com/docs
+- Example setups: https://github.com/anthropics/claude-code-playground
 
-Durum: Başlanmadı
+Status: Not started

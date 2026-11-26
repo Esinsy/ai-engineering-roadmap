@@ -1,6 +1,6 @@
 # Initialize Remote Repositories
 
-## İçerik
+## Contents
 
 - [ ] Initialize Remote Repositories
 - [ ] Pushing to remote repositories
@@ -10,10 +10,10 @@
 - [ ] GIT Merge Conflicts
 - [ ] Fork
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

@@ -1,11 +1,11 @@
 # Using Sets in Python
 
-Tür: Kurs · Quiz: Python Sets
+Type: Course · Quiz: Python Sets
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

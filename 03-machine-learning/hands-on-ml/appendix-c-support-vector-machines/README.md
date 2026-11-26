@@ -1,10 +1,10 @@
-# Ek C: Support Vector Machines
+# Appendix C: Support Vector Machines
 
-Repo notebook'u: `Appendix_C_support_vector_machines.ipynb`
+Repo notebook: `Appendix_C_support_vector_machines.ipynb`
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] Linear SVM Classification
 - [ ] Nonlinear SVM Classification

@@ -1,11 +1,11 @@
 # Python Decorators 101
 
-Tür: Kurs · Quiz: Primer on Python Decorators
+Type: Course · Quiz: Primer on Python Decorators
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

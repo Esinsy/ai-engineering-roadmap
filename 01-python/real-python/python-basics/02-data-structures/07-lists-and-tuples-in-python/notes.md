@@ -1,11 +1,11 @@
 # Lists and Tuples in Python
 
-Tür: Kurs · Quiz: Lists vs Tuples in Python
+Type: Course · Quiz: Lists vs Tuples in Python
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

@@ -1,10 +1,10 @@
-# Bölüm 3: Classification
+# Chapter 3: Classification
 
-Repo notebook'u: `03_classification.ipynb` — https://github.com/ageron/handson-mlp/blob/main/03_classification.ipynb
+Repo notebook: `03_classification.ipynb` — https://github.com/ageron/handson-mlp/blob/main/03_classification.ipynb
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] MNIST
 - [ ] Training a Binary Classifier
@@ -13,5 +13,5 @@ Durum: Başlanmadı
 - [ ] Error Analysis
 - [ ] Multilabel Classification
 - [ ] Multioutput Classification
-- [ ] Bölüm sonu alıştırmaları → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.ipynb`
 

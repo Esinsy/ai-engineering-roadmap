@@ -1,13 +1,13 @@
-# Hiperparametre ayarı (opsiyonel bonus)
+# Hyperparameter tuning (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/05_bonus_hparam_tuning
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

@@ -1,14 +1,14 @@
-# Ek D: Adding Bells and Whistles to the Training Loop
+# Appendix D: Adding Bells and Whistles to the Training Loop
 
-Repo klasörü: https://github.com/rasbt/LLMs-from-scratch/tree/main/appendix-D
+Repo folder: https://github.com/rasbt/LLMs-from-scratch/tree/main/appendix-D
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] D.1 Learning rate warmup
 - [ ] D.2 Cosine decay
 - [ ] D.3 Gradient clipping
 - [ ] D.4 The modified training function
-- [ ] Bölüm alıştırmaları → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.ipynb`
 

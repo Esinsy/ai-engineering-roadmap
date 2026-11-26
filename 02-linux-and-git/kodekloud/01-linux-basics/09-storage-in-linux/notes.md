@@ -1,6 +1,6 @@
 # Storage in Linux
 
-## İçerik
+## Contents
 
 - [ ] Where is my storage
 - [ ] Disk Partitions
@@ -10,10 +10,10 @@
 - [ ] LVM
 - [ ] Project Status Meeting story
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

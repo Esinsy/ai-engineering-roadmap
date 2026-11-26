@@ -1,6 +1,6 @@
-# Ek B: References and Further Reading
+# Appendix B: References and Further Reading
 
-Repo klasörü: https://github.com/rasbt/LLMs-from-scratch/tree/main/appendix-B
+Repo folder: https://github.com/rasbt/LLMs-from-scratch/tree/main/appendix-B
 
-Durum: Başlanmadı
+Status: Not started
 

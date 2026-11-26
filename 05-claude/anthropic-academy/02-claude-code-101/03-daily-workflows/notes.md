@@ -1,15 +1,15 @@
 # Daily workflows
 
-## İçerik
+## Contents
 
 - [ ] The explore → plan → code → commit workflow
 - [ ] Context management
 - [ ] Code review
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

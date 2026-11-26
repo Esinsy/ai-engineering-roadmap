@@ -1,13 +1,13 @@
-# Grouped-query attention (GQA) (opsiyonel bonus)
+# Grouped-query attention (GQA) (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch04/04_gqa
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

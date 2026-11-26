@@ -1,9 +1,9 @@
-# Bölüm 13: Processing Sequences Using RNNs and CNNs
+# Chapter 13: Processing Sequences Using RNNs and CNNs
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

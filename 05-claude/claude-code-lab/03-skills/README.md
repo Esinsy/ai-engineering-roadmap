@@ -1,12 +1,12 @@
-# İlk skill'in
+# Your first skill
 
-## Görev
+## Task
 
-Tekrarlayan bir analiz rutinin için `.claude/skills/<ad>/SKILL.md` yaz; description'ın tetiklenip tetiklenmediğini test et.
+Write `.claude/skills/<ad>/SKILL.md` for a recurring analysis routine of yours; test whether its description triggers it.
 
-## Kaynaklar
+## Resources
 
-- Claude Code dokümantasyonu: code.claude.com/docs
-- Örnek kurulumlar: https://github.com/anthropics/claude-code-playground
+- Claude Code docs: code.claude.com/docs
+- Example setups: https://github.com/anthropics/claude-code-playground
 
-Durum: Başlanmadı
+Status: Not started

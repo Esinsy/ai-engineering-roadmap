@@ -1,13 +1,13 @@
-# Bölüm 7: Dimensionality Reduction
+# Chapter 7: Dimensionality Reduction
 
-Repo notebook'u: `07_dimensionality_reduction.ipynb` — https://github.com/ageron/handson-mlp/blob/main/07_dimensionality_reduction.ipynb
+Repo notebook: `07_dimensionality_reduction.ipynb` — https://github.com/ageron/handson-mlp/blob/main/07_dimensionality_reduction.ipynb
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] PCA
 - [ ] Random Projection
 - [ ] LLE
-- [ ] Bölüm sonu alıştırmaları → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.ipynb`
 

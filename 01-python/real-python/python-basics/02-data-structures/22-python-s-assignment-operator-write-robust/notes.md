@@ -1,11 +1,11 @@
 # Python's Assignment Operator: Write Robust Assignments
 
-Tür: Tutorial · Quiz: Python's Assignment Operator: Write Robust Assignments
+Type: Tutorial · Quiz: Python's Assignment Operator: Write Robust Assignments
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

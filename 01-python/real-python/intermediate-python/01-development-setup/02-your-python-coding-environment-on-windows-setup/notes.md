@@ -1,11 +1,11 @@
 # Your Python Coding Environment on Windows: Setup Guide
 
-Tür: Tutorial
+Type: Tutorial
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

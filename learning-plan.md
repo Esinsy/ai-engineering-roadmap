@@ -1,65 +1,65 @@
-# Öğrenme planı: Python → ML → LLM → Claude ve Claude Code
+# Learning plan: Python → ML → LLMs → Claude and Claude Code
 
-Hedef: invent.ai Data Scientist–PM rolü için Python'u sağlamlaştırmak, ML'i uygulamalı öğrenmek, LLM'leri içten anlamak ve Claude ile Claude Code'u derinlemesine kullanmak.
+Goal: for the invent.ai Data Scientist–PM role, strengthen Python, learn ML hands-on, understand LLMs from the inside, and use Claude and Claude Code in depth.
 
-Plan haftalara değil konulara bölünmüş. Sıra bir öneri; takip `progress.md` dosyasında. Her kaynağın ders listesi kendi klasörünün `README.md` dosyasında, kaynaktaki güncel sırayla.
+The plan is split by topic, not by week. The order is a suggestion; tracking lives in `progress.md`. Each source's lesson list is in its folder's `README.md`, in the source's current order.
 
-## Klasör ağacı
+## Folder tree
 
 ```
 ai-learning/
 ├── 01-python/real-python/
-│   ├── python-basics/          3 yol · 47 ders
-│   ├── intermediate-python/    11 yol · 142 ders
-│   ├── advanced-python/        7 yol · 58 ders (3'ü opsiyonel)
-│   └── data-science/01-data-science-core-skills/   21 ders
+│   ├── python-basics/          3 paths · 47 lessons
+│   ├── intermediate-python/    11 paths · 142 lessons
+│   ├── advanced-python/        7 paths · 58 lessons (3 optional)
+│   └── data-science/01-data-science-core-skills/   21 lessons
 ├── 02-linux-and-git/kodekloud/
-│   ├── 01-linux-basics/                    10 modül
-│   ├── 02-shell-scripts-for-beginners/     6 modül
-│   └── 03-git-for-beginners/               7 modül
-├── 03-machine-learning/hands-on-ml/        Géron: ön koşullar + 19 bölüm + Ek A–F
+│   ├── 01-linux-basics/                    10 modules
+│   ├── 02-shell-scripts-for-beginners/     6 modules
+│   └── 03-git-for-beginners/               7 modules
+├── 03-machine-learning/hands-on-ml/        Géron: prerequisites + 19 chapters + Appendices A–F
 ├── 04-llm/
 │   ├── 01-foundations/         Karpathy · KodeKloud Prompt Engineering 101 · RP Prompt Engineering
-│   └── 02-llms-from-scratch/   Raschka: setup · Ek A · Bölüm 1–7 (+ bonus klasörleri) · Ek B–E
+│   └── 02-llms-from-scratch/   Raschka: setup · Appendix A · Chapters 1–7 (+ bonus folders) · Appendices B–E
 ├── 05-claude/
 │   ├── anthropic-academy/      Claude 101 · Claude Code 101 · Agent Skills · Subagents · Claude Code in Action · Claude API · MCP
 │   ├── kodekloud/              Claude Code For Beginners · MCP For Beginners · Loop Engineering · AI Agents Fundamentals
 │   ├── real-python/            CLAUDE.md tutorial · Claude API in Python
-│   └── claude-code-lab/        CLAUDE.md · izinler · skill · subagent · hook · MCP · plugin · headless
-├── 06-projects/                EDA projesi · eval'li portföy projesi
+│   └── claude-code-lab/        CLAUDE.md · permissions · skills · subagents · hooks · MCP · plugins · headless
+├── 06-projects/                EDA project · portfolio project with evals
 ├── data/  notes/
 └── progress.md · learning-plan.md · study-guide.md · CLAUDE.md
 ```
 
-Her ders/bölüm klasöründe: `lesson.ipynb` (kaynağı takip ederken), `exercise.ipynb` (alıştırmalar + kendi verimle), `notes.md`. KodeKloud modüllerinde notebook yerine `practice.md` (terminal komutları) var. Bölüm klasörlerinin `README.md` dosyaları alt başlıkları listeler.
+Each lesson/chapter folder has `lesson.ipynb` (code along with the source), `exercise.ipynb` (exercises + your own data) and `notes.md`. KodeKloud modules have `practice.md` (terminal commands) instead of notebooks. Chapter `README.md` files list the sections.
 
-## Aşamalar
+## Stages
 
-| Aşama | Ana şerit | Yan şerit (Claude/araçlar) | Çıktı |
+| Stage | Main lane | Side lane (Claude/tools) | Outcome |
 |---|---|---|---|
-| 1. Python temelleri | RP Python Basics + Intermediate Python | Claude 101, Linux Basics, Shell Scripts, Git | Python'u rahat yazmak, terminal ve git |
-| 2. Veri bilimi Python'u | RP Data Science Core Skills | Claude Code 101, KodeKloud CC for Beginners (1–4), CLAUDE.md tutorial, lab 01–02 | EDA projesi GitHub'da |
-| 3. Klasik ML | Géron Bölüm 1–9 (+ ön koşullar, Ek C) | Agent Skills, Subagents, lab 03–04 | Kendi skill'in ve subagent'ın |
-| 4. Derin öğrenme | Géron Bölüm 10–13 (+ Ek A) | Karpathy, prompt engineering, KodeKloud CC (5–6), Loop Engineering, lab 05, Claude Code in Action | PyTorch'u rahat kullanmak |
-| 5. LLM'i sıfırdan | Raschka: setup, Ek A, Bölüm 1–7, Ek D, E, B | RP Claude API, Academy Claude API, Academy MCP, KodeKloud MCP, lab 06 | Kendi GPT'n, Claude API ile ilk araç |
-| 6. İleri DL + ajanlar | Géron Bölüm 14–19 (+ Ek B, D, E, F) | AI Agents Fundamentals, lab 07–08 | Eval'li portföy projesi |
-| 7. Advanced Python | RP Advanced Python | — | İhtiyaç oldukça |
+| 1. Python fundamentals | RP Python Basics + Intermediate Python | Claude 101, Linux Basics, Shell Scripts, Git | Comfortable Python, terminal and git |
+| 2. Python for data | RP Data Science Core Skills | Claude Code 101, KodeKloud CC for Beginners (1–4), CLAUDE.md tutorial, lab 01–02 | EDA project on GitHub |
+| 3. Classical ML | Géron Chapters 1–9 (+ prerequisites, Appendix C) | Agent Skills, Subagents, lab 03–04 | Your own skill and subagent |
+| 4. Deep learning | Géron Chapters 10–13 (+ Appendix A) | Karpathy, prompt engineering, KodeKloud CC (5–6), Loop Engineering, lab 05, Claude Code in Action | Comfortable with PyTorch |
+| 5. LLM from scratch | Raschka: setup, Appendix A, Chapters 1–7, Appendices D, E, B | RP Claude API, Academy Claude API, Academy MCP, KodeKloud MCP, lab 06 | Your own GPT; first tool with the Claude API |
+| 6. Advanced DL + agents | Géron Chapters 14–19 (+ Appendices B, D, E, F) | AI Agents Fundamentals, lab 07–08 | Portfolio project with evals |
+| 7. Advanced Python | RP Advanced Python | — | As needed |
 
-## Neden bu sıra
+## Why this order
 
-- **Python önce:** kitaplar ve Claude API kodu Python bilgisini varsayıyor. Intermediate'in sonundaki pytest ve OOP, ML ve LLM kodunu okumak için gerekli.
-- **Advanced Python sona:** concurrency, metaprogramming ve GUI ML/LLM öğrenmenin ön koşulu değil. Real Python sırası Advanced'i Intermediate'in hemen arkasına koyar; istersen Aşama 2'den önce yap, `progress.md` dosyasında taşıman yeterli.
-- **Géron 1–13, Raschka'dan önce:** Raschka kitabı PyTorch ve sinir ağlarını biliyor varsayar. Géron Bölüm 10 PyTorch'u öğretir; böylece Raschka Ek A tekrar olur.
-- **Géron 14–17, Raschka'dan sonra:** transformer'ı önce sıfırdan yazmak (Raschka), sonra Hugging Face ile kullanmak (Géron 14–15) daha kalıcı öğretir.
-- **Claude Code baştan:** her aşamada bir özellik öğrenip o aşamanın işinde kullanıyorsun. Böylece Claude Code'u ayrı bir ders olarak değil, çalışma aracın olarak öğreniyorsun.
+- **Python first:** the books and the Claude API code assume Python. The OOP and pytest at the end of Intermediate are needed to read ML and LLM code.
+- **Advanced Python last:** concurrency, metaprogramming and GUIs are not prerequisites for ML/LLMs. Real Python's own order puts Advanced right after Intermediate; if you prefer that, move it in `progress.md`.
+- **Géron 1–13 before Raschka:** Raschka assumes PyTorch and neural networks. Géron Chapter 10 teaches PyTorch, so Raschka's Appendix A becomes a review.
+- **Géron 14–17 after Raschka:** writing a transformer from scratch first (Raschka) and then using it with Hugging Face (Géron 14–15) sticks better.
+- **Claude Code from day one:** in each stage you learn one feature and use it in that stage's work, so Claude Code becomes your working tool rather than a separate course.
 
-## Kaynaklar
+## Sources
 
-| Kaynak | Bağlantı |
+| Source | Link |
 |---|---|
 | Real Python learning paths | https://realpython.com/learning-paths/ |
 | KodeKloud | https://learn.kodekloud.com |
 | Géron, Hands-On Machine Learning with Scikit-Learn and PyTorch | https://github.com/ageron/handson-mlp |
 | Raschka, Build a Large Language Model (From Scratch) | https://github.com/rasbt/LLMs-from-scratch |
 | Anthropic Academy | https://anthropic.skilljar.com |
-| Claude Code dokümantasyonu | https://code.claude.com/docs |
+| Claude Code docs | https://code.claude.com/docs |

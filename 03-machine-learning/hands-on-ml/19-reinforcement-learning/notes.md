@@ -1,9 +1,9 @@
-# Bölüm 19: Reinforcement Learning
+# Chapter 19: Reinforcement Learning
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

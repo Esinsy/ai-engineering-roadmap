@@ -1,10 +1,10 @@
-# Bölüm 5: Decision Trees
+# Chapter 5: Decision Trees
 
-Repo notebook'u: `05_decision_trees.ipynb` — https://github.com/ageron/handson-mlp/blob/main/05_decision_trees.ipynb
+Repo notebook: `05_decision_trees.ipynb` — https://github.com/ageron/handson-mlp/blob/main/05_decision_trees.ipynb
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] Training and Visualizing a Decision Tree
 - [ ] Making Predictions
@@ -13,5 +13,5 @@ Durum: Başlanmadı
 - [ ] Regression
 - [ ] Sensitivity to axis orientation
 - [ ] Decision Trees Have High Variance
-- [ ] Bölüm sonu alıştırmaları → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.ipynb`
 

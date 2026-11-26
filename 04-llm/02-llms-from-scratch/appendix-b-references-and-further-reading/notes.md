@@ -1,13 +1,13 @@
-# Ek B: References and Further Reading
+# Appendix B: References and Further Reading
 
-## İçerik
+## Contents
 
-- [ ] Okuma listesine göz at; ilgini çeken makaleleri not al
+- [ ] Skim the reading list; note the papers that interest you
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

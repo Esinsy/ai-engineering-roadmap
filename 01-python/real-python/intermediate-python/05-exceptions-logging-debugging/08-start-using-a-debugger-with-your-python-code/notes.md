@@ -1,11 +1,11 @@
 # Start Using a Debugger With Your Python Code
 
-Tür: Podcast
+Type: Podcast
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

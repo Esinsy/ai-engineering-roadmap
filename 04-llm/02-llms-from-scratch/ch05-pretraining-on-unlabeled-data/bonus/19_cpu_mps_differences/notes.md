@@ -1,13 +1,13 @@
-# CPU ve MPS (Apple) farkları (opsiyonel bonus)
+# CPU vs. MPS (Apple) differences (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/19_cpu_mps_differences
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

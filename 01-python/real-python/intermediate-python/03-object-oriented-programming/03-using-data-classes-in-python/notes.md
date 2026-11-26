@@ -1,11 +1,11 @@
 # Using Data Classes in Python
 
-Tür: Kurs · Quiz: Data Classes in Python
+Type: Course · Quiz: Data Classes in Python
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

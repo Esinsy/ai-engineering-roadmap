@@ -1,31 +1,31 @@
 # Network Programming and Security
 
-Real Python · Advanced Python · 4 ders
+Real Python · Advanced Python · 4 lessons
 
-Öğrenme yolu: https://realpython.com/learning-paths/network-programming-and-security/
+Learning path: https://realpython.com/learning-paths/network-programming-and-security/
 
-Durum: Başlanmadı
+Status: Not started
 
-> **Opsiyonel:** Bu yol Data Scientist–PM hedefin için öncelikli değil. Quiz'ine bak; ilgini çekmiyorsa `progress.md` dosyasında `[-]` yapıp atlayabilirsin.
+> **Optional:** This path is not a priority for the Data Scientist–PM goal. Check its quiz; if it doesn't interest you, mark it `[-]` in `progress.md` and skip it.
 
-## Önce
+## First
 
-- [ ] Yolun final quiz'ini çöz: "Network Programming and Security". Rahat geçtiğin dersleri `[-]` yap ve atla.
+- [ ] Take the path\'s final quiz: "Network Programming and Security". Mark the lessons you pass easily as `[-]` and skip them.
 
-## Dersler
+## Lessons
 
-- [ ] `01-understanding-crud-operations-in-sql/` — Understanding CRUD Operations in SQL (Kurs + quiz: What Are CRUD Operations?)
-- [ ] `02-interacting-with-rest-apis-and-python/` — Interacting With REST APIs and Python (Kurs)
-- [ ] `03-exploring-https-and-cryptography-in-python/` — Exploring HTTPS and Cryptography in Python (Kurs)
-- [ ] `04-programming-sockets-in-python/` — Programming Sockets in Python (Kurs + quiz: Socket Programming in Python)
+- [ ] `01-understanding-crud-operations-in-sql/` — Understanding CRUD Operations in SQL (Course + quiz: What Are CRUD Operations?)
+- [ ] `02-interacting-with-rest-apis-and-python/` — Interacting With REST APIs and Python (Course)
+- [ ] `03-exploring-https-and-cryptography-in-python/` — Exploring HTTPS and Cryptography in Python (Course)
+- [ ] `04-programming-sockets-in-python/` — Programming Sockets in Python (Course + quiz: Socket Programming in Python)
 
-## Konu sonu
+## End of path
 
-- [ ] Final quiz'i tekrar çöz: "Network Programming and Security"
-- [ ] `practice-with-my-data.py`: öğrendiklerini `data/` altındaki kendi verinle bir kez daha uygula
+- [ ] Retake the final quiz: "Network Programming and Security"
+- [ ] `practice-with-my-data.py`: apply what you learned once more with your own data from `data/`
 
-## Her ders klasöründe
+## In each lesson folder
 
-- `notes.md`: dersi kendi cümlelerinle 3 maddede özetle
-- `lesson.ipynb`: videoyu izlerken kodu yazdığın notebook
-- `exercise.ipynb`: dersin alıştırmaları ve kendi verinle uygulama
+- `notes.md`: summarize the lesson in 3 bullets in your own words
+- `lesson.ipynb`: the notebook where you code along with the video
+- `exercise.ipynb`: the lesson's exercises and practice with your own data

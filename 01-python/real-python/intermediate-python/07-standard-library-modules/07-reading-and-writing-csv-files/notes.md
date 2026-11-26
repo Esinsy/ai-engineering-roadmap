@@ -1,11 +1,11 @@
 # Reading and Writing CSV Files
 
-Tür: Kurs · Quiz: Reading and Writing CSV Files in Python
+Type: Course · Quiz: Reading and Writing CSV Files in Python
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

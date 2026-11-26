@@ -1,9 +1,9 @@
-# Bölüm 2: End-to-End Machine Learning Project
+# Chapter 2: End-to-End Machine Learning Project
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

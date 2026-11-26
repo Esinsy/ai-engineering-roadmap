@@ -1,16 +1,16 @@
 # Core Concepts
 
-## İçerik
+## Contents
 
 - [ ] HTTP vs STDIO for Connections
 - [ ] Demo: Building Simple MCP Server
 - [ ] Demo: Building Local MCP Server in NodeJS
 - [ ] Testing a Local MCP Server
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

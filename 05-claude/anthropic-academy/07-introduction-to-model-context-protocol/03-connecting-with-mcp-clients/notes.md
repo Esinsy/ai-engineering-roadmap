@@ -1,6 +1,6 @@
 # Connecting with MCP clients
 
-## İçerik
+## Contents
 
 - [ ] Implementing a client
 - [ ] Defining resources
@@ -8,10 +8,10 @@
 - [ ] Defining prompts
 - [ ] Prompts in the client
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

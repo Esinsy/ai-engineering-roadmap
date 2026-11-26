@@ -1,9 +1,9 @@
-# Ek B: Mixed Precision and Quantization
+# Appendix B: Mixed Precision and Quantization
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

@@ -1,9 +1,9 @@
-# Ek D: Relative Positional Encoding
+# Appendix D: Relative Positional Encoding
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

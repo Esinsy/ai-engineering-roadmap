@@ -1,14 +1,14 @@
 # Final assessment
 
-## İçerik
+## Contents
 
 - [ ] Final Assessment
 - [ ] Course Wrap Up
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

@@ -1,11 +1,11 @@
-# LLM'ler
+# LLMs
 
 
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
-- [ ] `01-foundations/` — Karpathy videosu ve prompt mühendisliği
-- [ ] `02-llms-from-scratch/` — LLM'i sıfırdan yazma kitabı (Raschka)
+- [ ] `01-foundations/` — Karpathy video and prompt engineering
+- [ ] `02-llms-from-scratch/` — Building an LLM from scratch book (Raschka)
 

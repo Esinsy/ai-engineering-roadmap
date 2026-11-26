@@ -1,9 +1,9 @@
-# Using the Claude API in Python (Real Python kurs + tutorial)
+# Using the Claude API in Python (Real Python course + tutorial)
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

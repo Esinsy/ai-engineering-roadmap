@@ -1,11 +1,11 @@
 # Building Command Line Interfaces With argparse
 
-Tür: Kurs · Quiz: Build Command-Line Interfaces With Python's argparse
+Type: Course · Quiz: Build Command-Line Interfaces With Python's argparse
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

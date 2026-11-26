@@ -1,9 +1,9 @@
-# Ek D: Adding Bells and Whistles to the Training Loop
+# Appendix D: Adding Bells and Whistles to the Training Loop
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

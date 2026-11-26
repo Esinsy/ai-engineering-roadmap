@@ -1,15 +1,15 @@
 # Expanding Claude's reach
 
-## İçerik
+## Contents
 
 - [ ] Connecting your tools
 - [ ] Enterprise search
 - [ ] Research mode for deep dives
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

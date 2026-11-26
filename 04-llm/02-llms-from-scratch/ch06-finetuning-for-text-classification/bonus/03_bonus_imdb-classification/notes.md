@@ -1,13 +1,13 @@
-# IMDB duygu sınıflandırma (opsiyonel bonus)
+# IMDB sentiment classification (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch06/03_bonus_imdb-classification
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

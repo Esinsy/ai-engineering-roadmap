@@ -1,16 +1,16 @@
 # Pre-requisites
 
-## İçerik
+## Contents
 
 - [ ] What is MCP and Why It Matters
 - [ ] What Problems Does MCP Solve
 - [ ] Understanding MCP Components: Tools, Resources, Prompts
 - [ ] Demo: Run Your First MCP Tool (Weather Tool)
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

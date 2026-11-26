@@ -1,11 +1,11 @@
 # Understanding Python List Comprehensions
 
-Tür: Kurs · Quiz: When to Use a List Comprehension in Python
+Type: Course · Quiz: When to Use a List Comprehension in Python
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

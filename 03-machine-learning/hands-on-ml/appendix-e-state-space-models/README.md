@@ -1,10 +1,10 @@
-# Ek E: State-Space Models
+# Appendix E: State-Space Models
 
-Repo notebook'u: `Appendix_E_state_space_models.ipynb`
+Repo notebook: `Appendix_E_state_space_models.ipynb`
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] Traditional SSMs
 - [ ] Viewing Functions as Vectors

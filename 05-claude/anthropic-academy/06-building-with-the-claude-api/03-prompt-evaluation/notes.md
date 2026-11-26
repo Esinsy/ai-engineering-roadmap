@@ -1,6 +1,6 @@
 # Prompt evaluation
 
-## İçerik
+## Contents
 
 - [ ] Prompt evaluation
 - [ ] A typical eval workflow
@@ -11,10 +11,10 @@
 - [ ] Exercise on prompt evals
 - [ ] Quiz
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

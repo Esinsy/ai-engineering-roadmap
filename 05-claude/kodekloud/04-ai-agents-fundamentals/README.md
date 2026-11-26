@@ -1,12 +1,12 @@
 # AI Agents Fundamentals
 
-KodeKloud · ~1,5 sa · lab'lı
+KodeKloud · ~1.5 h · with labs
 
-Kurs: https://kodekloud.com/courses/ai-agents-fundamentals
+Course: https://kodekloud.com/courses/ai-agents-fundamentals
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-introduction/` — Introduction — Course Introduction
 - [ ] `02-ai-agents-part-1/` — AI Agents - Part 1 — Introduction to AI Agents, How LLMs work in real time, Embeddings: Vector Representations, How LangChain works, Lab: Your First AI API Call, Lab: LangChain, Prompt Engineering Techniques, Lab: Master Prompt Engineering

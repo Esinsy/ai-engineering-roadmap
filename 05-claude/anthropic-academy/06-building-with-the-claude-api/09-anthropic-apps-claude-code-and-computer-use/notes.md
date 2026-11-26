@@ -1,6 +1,6 @@
 # Anthropic apps - Claude Code and computer use
 
-## İçerik
+## Contents
 
 - [ ] Anthropic apps
 - [ ] Claude Code setup
@@ -12,10 +12,10 @@
 - [ ] How Computer use works
 - [ ] Quiz
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

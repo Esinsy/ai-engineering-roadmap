@@ -1,9 +1,9 @@
-# Bölüm 2: Working with Text Data
+# Chapter 2: Working with Text Data
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

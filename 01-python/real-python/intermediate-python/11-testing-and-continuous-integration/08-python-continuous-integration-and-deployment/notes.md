@@ -1,11 +1,11 @@
 # Python Continuous Integration and Deployment Using GitHub Actions
 
-Tür: Kurs · Quiz: GitHub Actions for Python
+Type: Course · Quiz: GitHub Actions for Python
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

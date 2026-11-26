@@ -1,12 +1,12 @@
 # Introduction to subagents
 
-Anthropic Academy · ~1 sa · ücretsiz
+Anthropic Academy · ~1 h · free
 
-Kurs: https://anthropic.skilljar.com/introduction-to-subagents
+Course: https://anthropic.skilljar.com/introduction-to-subagents
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-what-are-subagents/` — What are subagents? — What are subagents?
 - [ ] `02-creating-a-subagent/` — Creating a subagent — Creating a subagent

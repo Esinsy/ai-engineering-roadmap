@@ -1,9 +1,9 @@
-# Bölüm 10: Building Neural Networks with PyTorch
+# Chapter 10: Building Neural Networks with PyTorch
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

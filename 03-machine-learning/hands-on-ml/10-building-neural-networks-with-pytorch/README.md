@@ -1,10 +1,10 @@
-# Bölüm 10: Building Neural Networks with PyTorch
+# Chapter 10: Building Neural Networks with PyTorch
 
-Repo notebook'u: `10_neural_nets_with_pytorch.ipynb` — https://github.com/ageron/handson-mlp/blob/main/10_neural_nets_with_pytorch.ipynb
+Repo notebook: `10_neural_nets_with_pytorch.ipynb` — https://github.com/ageron/handson-mlp/blob/main/10_neural_nets_with_pytorch.ipynb
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] PyTorch Fundamentals
 - [ ] Implementing Linear Regression
@@ -16,5 +16,5 @@ Durum: Başlanmadı
 - [ ] Hyperparameter Tuning using Optuna
 - [ ] Saving and Loading a PyTorch Model
 - [ ] Compiling and Optimizing a PyTorch Model
-- [ ] Bölüm sonu alıştırmaları → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.ipynb`
 

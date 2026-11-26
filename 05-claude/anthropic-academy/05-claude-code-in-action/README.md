@@ -1,12 +1,12 @@
 # Claude Code in Action
 
-Anthropic Academy · ücretsiz
+Anthropic Academy · free
 
-Kurs: https://anthropic.skilljar.com/claude-code-in-action
+Course: https://anthropic.skilljar.com/claude-code-in-action
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-steer-the-work/` — Steer the Work — Steering Long Sessions
 - [ ] `02-configure-claude/` — Configure Claude — A CLAUDE.md That Follows, Verification Skills, Permission Modes, Hooks

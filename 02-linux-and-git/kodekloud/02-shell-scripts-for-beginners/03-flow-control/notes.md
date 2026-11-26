@@ -1,16 +1,16 @@
 # Flow Control
 
-## İçerik
+## Contents
 
 - [ ] Conditional Logic
 - [ ] Loops: For
 - [ ] Loops: While
 - [ ] Case Statements
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

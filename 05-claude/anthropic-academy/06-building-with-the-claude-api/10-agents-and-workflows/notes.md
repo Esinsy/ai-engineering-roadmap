@@ -1,6 +1,6 @@
 # Agents and workflows
 
-## İçerik
+## Contents
 
 - [ ] Agents and workflows
 - [ ] Parallelization workflows
@@ -11,10 +11,10 @@
 - [ ] Workflows vs agents
 - [ ] Quiz
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

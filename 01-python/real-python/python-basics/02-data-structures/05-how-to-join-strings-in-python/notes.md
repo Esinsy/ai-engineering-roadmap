@@ -1,11 +1,11 @@
 # How to Join Strings in Python
 
-Tür: Tutorial · Quiz: How to Join Strings in Python
+Type: Tutorial · Quiz: How to Join Strings in Python
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

@@ -1,10 +1,10 @@
-# Bölüm 2: Working with Text Data
+# Chapter 2: Working with Text Data
 
-Repo klasörü: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch02
+Repo folder: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch02
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] 2.1 Understanding word embeddings
 - [ ] 2.2 Tokenizing text
@@ -14,14 +14,14 @@ Durum: Başlanmadı
 - [ ] 2.6 Data sampling with a sliding window
 - [ ] 2.7 Creating token embeddings
 - [ ] 2.8 Encoding word positions
-- [ ] Bölüm alıştırmaları → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.ipynb`
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
-- [ ] `bonus/02_bonus_bytepair-encoder/` — BPE uygulamalarını karşılaştırma — opsiyonel
-- [ ] `bonus/03_bonus_embedding-vs-matmul/` — Embedding katmanı ile matris çarpımı eşdeğerliği — opsiyonel
-- [ ] `bonus/04_bonus_dataloader-intuition/` — Dataloader sezgisi — opsiyonel
-- [ ] `bonus/05_bpe-from-scratch/` — BPE'yi sıfırdan yazma — opsiyonel
-- [ ] `bonus/06_bonus_simple-tokenizer-v3/` — Basit tokenizer v3 — opsiyonel
-- [ ] `bonus/07_bonus_efficient-data-loader/` — Verimli data loader — opsiyonel
+- [ ] `bonus/02_bonus_bytepair-encoder/` — Comparing BPE implementations — optional
+- [ ] `bonus/03_bonus_embedding-vs-matmul/` — Embedding layer vs. matrix multiplication equivalence — optional
+- [ ] `bonus/04_bonus_dataloader-intuition/` — Dataloader intuition — optional
+- [ ] `bonus/05_bpe-from-scratch/` — BPE from scratch — optional
+- [ ] `bonus/06_bonus_simple-tokenizer-v3/` — Simple tokenizer v3 — optional
+- [ ] `bonus/07_bonus_efficient-data-loader/` — Efficient data loader — optional
 

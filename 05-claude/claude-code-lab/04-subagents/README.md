@@ -1,12 +1,12 @@
-# İlk subagent'ın
+# Your first subagent
 
-## Görev
+## Task
 
-Kodundaki tensor şekillerini ya da veri tiplerini kontrol eden bir gözden geçirici subagent yaz.
+Write a reviewer subagent that checks the tensor shapes or data types in your code.
 
-## Kaynaklar
+## Resources
 
-- Claude Code dokümantasyonu: code.claude.com/docs
-- Örnek kurulumlar: https://github.com/anthropics/claude-code-playground
+- Claude Code docs: code.claude.com/docs
+- Example setups: https://github.com/anthropics/claude-code-playground
 
-Durum: Başlanmadı
+Status: Not started

@@ -1,13 +1,13 @@
-# PyTorch buffer'larını anlamak (opsiyonel bonus)
+# Understanding PyTorch buffers (optional bonus)
 
-## İçerik
+## Contents
 
 - [ ] Repo: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch03/03_understanding-buffers
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

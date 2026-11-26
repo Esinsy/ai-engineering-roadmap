@@ -1,9 +1,9 @@
 # Skip Ahead in Loops With Python's Continue Keyword
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

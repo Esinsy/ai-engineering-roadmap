@@ -1,10 +1,10 @@
-# Ek A: Introduction to PyTorch
+# Appendix A: Introduction to PyTorch
 
-Repo klasörü: https://github.com/rasbt/LLMs-from-scratch/tree/main/appendix-A
+Repo folder: https://github.com/rasbt/LLMs-from-scratch/tree/main/appendix-A
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] A.1 What is PyTorch
 - [ ] A.2 Understanding tensors
@@ -15,9 +15,9 @@ Durum: Başlanmadı
 - [ ] A.7 A typical training loop
 - [ ] A.8 Saving and loading models
 - [ ] A.9 Optimizing training performance with GPUs
-- [ ] Bölüm alıştırmaları → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.ipynb`
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
-- [ ] `bonus/02_setup-recommendations/` — Kurulum önerileri — opsiyonel
+- [ ] `bonus/02_setup-recommendations/` — Setup recommendations — optional
 

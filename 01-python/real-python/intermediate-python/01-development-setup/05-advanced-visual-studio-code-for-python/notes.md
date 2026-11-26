@@ -1,11 +1,11 @@
 # Advanced Visual Studio Code for Python Developers
 
-Tür: Tutorial
+Type: Tutorial
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

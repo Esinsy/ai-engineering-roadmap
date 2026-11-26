@@ -1,9 +1,9 @@
-# Bölüm 15: Transformers for Natural Language Processing and Chatbots
+# Chapter 15: Transformers for Natural Language Processing and Chatbots
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

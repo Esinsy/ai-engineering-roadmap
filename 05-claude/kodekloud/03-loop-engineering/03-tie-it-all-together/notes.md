@@ -1,14 +1,14 @@
 # Tie It All Together
 
-## İçerik
+## Contents
 
 - [ ] The Whole Loop in Motion
 - [ ] Designing Your Own Loop
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

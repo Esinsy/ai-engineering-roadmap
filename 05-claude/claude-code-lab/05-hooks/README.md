@@ -1,12 +1,12 @@
-# İlk hook'un
+# Your first hook
 
-## Görev
+## Task
 
-Her kod değişikliğinden sonra testleri ya da linter'ı çalıştıran bir hook kur.
+Set up a hook that runs the tests or a linter after every code change.
 
-## Kaynaklar
+## Resources
 
-- Claude Code dokümantasyonu: code.claude.com/docs
-- Örnek kurulumlar: https://github.com/anthropics/claude-code-playground
+- Claude Code docs: code.claude.com/docs
+- Example setups: https://github.com/anthropics/claude-code-playground
 
-Durum: Başlanmadı
+Status: Not started

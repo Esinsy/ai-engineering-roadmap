@@ -1,12 +1,12 @@
 # Claude Code For Beginners
 
-KodeKloud · ~8,5 sa
+KodeKloud · ~8.5 h
 
-Kurs: https://kodekloud.com/courses/claude-code-for-beginners
+Course: https://kodekloud.com/courses/claude-code-for-beginners
 
-Durum: Başlanmadı
+Status: Not started
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
 - [ ] `01-introduction/` — Introduction — Course Introduction, Prerequisites and Initial Setup, Start Your First Session, Understanding Codebases with Claude (demo), Installing Claude on Ubuntu Virtual Machines
 - [ ] `02-getting-started-with-claude-code/` — Getting Started with Claude Code — Building a project from scratch, Getting project ready for public release, Creating Unit Tests for our Project, Autonomous Task Completion (demo), Environment and Configuration Management

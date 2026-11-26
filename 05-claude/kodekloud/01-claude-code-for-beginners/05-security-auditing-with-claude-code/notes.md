@@ -1,6 +1,6 @@
 # Security Auditing with Claude Code
 
-## İçerik
+## Contents
 
 - [ ] Initial Scan
 - [ ] Authentication Flow Review
@@ -15,10 +15,10 @@
 - [ ] Logging and Monitoring Audit
 - [ ] Comprehensive Report
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

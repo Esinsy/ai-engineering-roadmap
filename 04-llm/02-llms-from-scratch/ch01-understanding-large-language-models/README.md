@@ -1,10 +1,10 @@
-# Bölüm 1: Understanding Large Language Models
+# Chapter 1: Understanding Large Language Models
 
-Repo klasörü: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch01
+Repo folder: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch01
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] 1.1 What is an LLM?
 - [ ] 1.2 Applications of LLMs
@@ -13,5 +13,5 @@ Durum: Başlanmadı
 - [ ] 1.5 Utilizing large datasets
 - [ ] 1.6 A closer look at the GPT architecture
 - [ ] 1.7 Building a large language model
-- [ ] Bölüm alıştırmaları → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.ipynb`
 

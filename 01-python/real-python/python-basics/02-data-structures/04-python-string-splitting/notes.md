@@ -1,11 +1,11 @@
 # Python String Splitting
 
-Tür: Kurs · Quiz: How to Split a String in Python
+Type: Course · Quiz: How to Split a String in Python
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

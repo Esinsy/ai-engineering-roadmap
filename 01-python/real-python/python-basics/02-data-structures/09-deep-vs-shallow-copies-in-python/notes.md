@@ -1,11 +1,11 @@
 # Deep vs Shallow Copies in Python
 
-Tür: Kurs · Quiz: Shallow vs Deep Copying of Python Objects
+Type: Course · Quiz: Shallow vs Deep Copying of Python Objects
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

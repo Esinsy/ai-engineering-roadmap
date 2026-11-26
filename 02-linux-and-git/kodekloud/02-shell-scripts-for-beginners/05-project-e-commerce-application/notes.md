@@ -1,15 +1,15 @@
 # Project - E-Commerce Application
 
-## İçerik
+## Contents
 
 - [ ] Project: KodeKloud e-commerce application
 - [ ] Demo: KodeKloud e-commerce application
 - [ ] Solution: Project E-Commerce Application
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

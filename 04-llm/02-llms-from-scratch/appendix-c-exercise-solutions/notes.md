@@ -1,11 +1,11 @@
-# Ek C: Exercise Solutions
+# Appendix C: Exercise Solutions
 
-> Bu klasör sadece kendi çözümünü yazdıktan sonra karşılaştırma içindir. Öğretmen kuralı: önce sen dene.
+> This folder is only for comparing after you have written your own solution. Teacher rule: try first.
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

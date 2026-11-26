@@ -1,15 +1,15 @@
 # Hands-on with MCP servers
 
-## İçerik
+## Contents
 
 - [ ] Project setup
 - [ ] Defining tools with MCP
 - [ ] The server inspector
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

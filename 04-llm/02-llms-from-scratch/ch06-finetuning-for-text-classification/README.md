@@ -1,10 +1,10 @@
-# Bölüm 6: Finetuning for Text Classification
+# Chapter 6: Finetuning for Text Classification
 
-Repo klasörü: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch06
+Repo folder: https://github.com/rasbt/LLMs-from-scratch/tree/main/ch06
 
-Durum: Başlanmadı
+Status: Not started
 
-## Alt başlıklar
+## Sections
 
 - [ ] 6.1 Different categories of finetuning
 - [ ] 6.2 Preparing the dataset
@@ -14,11 +14,11 @@ Durum: Başlanmadı
 - [ ] 6.6 Calculating the classification loss and accuracy
 - [ ] 6.7 Finetuning the model on supervised data
 - [ ] 6.8 Using the LLM as a spam classifier
-- [ ] Bölüm alıştırmaları → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.ipynb`
 
-## İçerik (sırasıyla)
+## Contents (in order)
 
-- [ ] `bonus/02_bonus_additional-experiments/` — Ek deneyler — opsiyonel
-- [ ] `bonus/03_bonus_imdb-classification/` — IMDB duygu sınıflandırma — opsiyonel
-- [ ] `bonus/04_user_interface/` — Kullanıcı arayüzü — opsiyonel
+- [ ] `bonus/02_bonus_additional-experiments/` — Additional experiments — optional
+- [ ] `bonus/03_bonus_imdb-classification/` — IMDB sentiment classification — optional
+- [ ] `bonus/04_user_interface/` — User interface — optional
 

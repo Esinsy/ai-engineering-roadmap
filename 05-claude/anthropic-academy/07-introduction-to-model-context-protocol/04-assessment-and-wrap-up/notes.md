@@ -1,14 +1,14 @@
 # Assessment and wrap up
 
-## İçerik
+## Contents
 
 - [ ] Final assessment on MCP
 - [ ] MCP review
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

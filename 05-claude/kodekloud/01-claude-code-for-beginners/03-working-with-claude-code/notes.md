@@ -1,16 +1,16 @@
 # Working with Claude Code
 
-## İçerik
+## Contents
 
 - [ ] Managing Long Sessions Effectively
 - [ ] Writing Effective Development Prompts
 - [ ] Multi-file Project Navigation
 - [ ] Working with APIs and External Services
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

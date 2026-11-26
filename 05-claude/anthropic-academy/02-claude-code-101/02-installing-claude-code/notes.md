@@ -1,14 +1,14 @@
 # Installing Claude Code
 
-## İçerik
+## Contents
 
 - [ ] Installing Claude Code
 - [ ] Your first prompt
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

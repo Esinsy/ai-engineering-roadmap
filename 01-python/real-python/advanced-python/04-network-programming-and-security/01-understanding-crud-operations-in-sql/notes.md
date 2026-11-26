@@ -1,11 +1,11 @@
 # Understanding CRUD Operations in SQL
 
-Tür: Kurs · Quiz: What Are CRUD Operations?
+Type: Course · Quiz: What Are CRUD Operations?
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

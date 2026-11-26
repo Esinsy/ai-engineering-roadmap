@@ -1,11 +1,11 @@
 # Raising and Handling Python Exceptions
 
-Tür: Kurs · Quiz: Python Exceptions: An Introduction
+Type: Course · Quiz: Python Exceptions: An Introduction
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

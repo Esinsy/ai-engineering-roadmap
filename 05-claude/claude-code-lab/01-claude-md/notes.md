@@ -1,9 +1,9 @@
-# CLAUDE.md ve proje hafızası
+# CLAUDE.md and project memory
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 

@@ -1,13 +1,13 @@
 # GIT Course Introduction
 
-## İçerik
+## Contents
 
 - [ ] GIT Course Introduction
 
-## Kendi cümlelerimle (3 madde)
+## In my own words (3 bullets)
 
 - 
 
-## Takıldığım yer
+## Where I got stuck
 
 - 
