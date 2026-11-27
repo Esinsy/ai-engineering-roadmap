@@ -45,8 +45,8 @@ Screen layout: the source on the left in the browser (KodeKloud, Academy or a bo
 
 ### Python with Claude Code as teacher (Practical Python, Python Mastery, Data Science Handbook)
 
-1. `teach 1.3` → Claude explains the lesson in depth (Turkish), with examples and check questions. Answer them.
-2. Claude writes the tasks and `assert` checks into the lesson's `practice.py`, plus harder extra exercises.
+1. `teach 1.3` (or `next`) → Claude shows where you are (📍 course › section › lesson), writes the lesson's Turkish translation plus teacher's notes to `lesson.md` (for the Data Science Handbook: an original Turkish lesson, since the book can't be translated), and tells you to read it.
+2. Claude writes `practice.py`: the book's exercises in Turkish, extra exercises, a small application and written questions, with `assert` checks.
 3. Solve them; course program files go in `Work/` (or `work/` in Mastery). Stuck → `hint`.
 4. `check` after each exercise; `done` at the end of the lesson (quiz, README, `progress.md`, commit).
 

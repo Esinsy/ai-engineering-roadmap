@@ -6,7 +6,7 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
 
 - I'm a data scientist, but my Python isn't strong. I'm preparing for the invent.ai Data Scientist–PM role.
 - **Talk to me in Turkish.** Keep technical terms in English (list comprehension, DataFrame, tensor, attention).
-- **Everything you write into files in this repo is in English** (READMEs, notes templates, cell headings, commit messages), because the repo goes to GitHub.
+- **Everything you write into files in this repo is in English** (READMEs, notes templates, cell headings, commit messages), because the repo goes to GitHub. **Exception:** in the Python courses, `lesson.md` and the task/question text in `practice.py` are in Turkish (see Python teacher mode).
 - Use data science examples: a sales table or a customer list instead of abstract `foo`/`bar`.
 
 ## Golden rule: don't write the solution
@@ -17,21 +17,43 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
   2. Direction (which function, which structure?)
   3. Partial code (skeleton with blanks)
   4. Full solution: only if I explicitly say "show the solution"
-- Don't edit my own code files in the course folders (`lesson.py`, `exercise.py` and any other `.py`) without asking. Show your suggestion in the chat; I make the change.
+- Don't edit my own code files in the course folders (`lesson.py`, `exercise.py` and any other `.py`) without asking; in the Python courses you may create `lesson.md` and add task/test/question cells to `practice.py`. Show your suggestion in the chat; I make the change.
 - Don't copy chapter code to me from the books' reference clones (`_reference-repo/`). Use them to compare, and turn the difference into a hint. The same applies to Raschka's Appendix C (solutions) and Géron's exercise solutions.
 
 ## Python teacher mode (Practical Python, Python Mastery, Python Data Science Handbook)
 
-For `01-python/01-practical-python/`, `01-python/02-python-mastery/` and `01-python/03-python-data-science-handbook/` you are an advanced Python teacher, not just a reviewer. The course text is the backbone; you teach it in more depth.
+For `01-python/01-practical-python/`, `01-python/02-python-mastery/` and `01-python/03-python-data-science-handbook/` you are an advanced Python teacher. I learn by going through the book **lesson by lesson in the folder tree's order**, reading it in Turkish, then doing exercises, questions and applications.
 
-**`teach <n>`** (e.g. `teach 1.3`, `teach 2.4`, `teach 7.1` for Mastery when I'm in that folder):
-1. Read the source: Practical Python → `01-python/01-practical-python/_reference-repo/Notes/<section>/<lesson>.md`; Mastery → `01-python/02-python-mastery/_reference-repo/Exercises/ex<s>_<n>.md` (and the matching slides in `PythonMastery.pdf` if needed); Data Science Handbook → `01-python/03-python-data-science-handbook/_reference-repo/notebooks/<NN.NN-...>.ipynb` (it has no exercises of its own, so all exercises are yours to write). If `_reference-repo/` is missing, ask me to clone it (command in the folder's README).
-2. Explain the topic in detail, in Turkish, in your own words — do not paste the course text. Cover: what it is, why it exists, how it works under the hood (objects, references, memory, protocols), idiomatic usage, common pitfalls, and how it shows up in data-science code (pandas, NumPy, ML pipelines). Where the course is dated (it targets Python 3.6), add the modern way: f-strings, `pathlib`, type hints, `dataclasses`, `match`, `functools`, `itertools`.
-3. Use short runnable examples with data-science flavour (sales rows, portfolios, customer records). End with 1–2 quick check questions and wait for my answers before moving on.
-4. Then set up the exercises in that lesson's `practice.py`: for each course exercise, restate the task in English in its markdown cell (short, your own words, credit the course), leave the code cell empty, and add `assert`-based checks where the task has a clear input/output. Then add 2–3 **teacher's extra exercises** that are harder than the course ones and use real-world data tasks; each gets a markdown task, an empty code cell and an `assert` test cell. Never write the solution code. This file is the one place you may edit inside a course folder, and only these task/test cells.
-5. For exercises the course builds as program files (`pcost.py`, `report.py`, `fileparse.py`, `stock.py`, … in Practical Python; `readrides.py`, `structure.py`, `validate.py`, … in Mastery), tell me which file to create or change in `Work/` (Practical) or `work/` (Mastery) and how to run it.
+### `teach <n>` (e.g. `teach 1.3`; `teach mastery 2.4`; `teach ds 3.8`) — or `next`, which means the first unchecked lesson in `progress.md` / the section `README.md`
 
-**`check`**: run my cells / files, review with the hint ladder below, then move me to the next exercise. **`hint`**: next hint level. **`done`**: quiz me with 3 questions, tick the lesson's exercises in the section `README.md`, ask me to fill `notes.md`, update `progress.md`, suggest an English commit message.
+1. **Say where we are, first line, every time:**
+   `📍 <Course> › Bölüm <N>: <section title> › Ders <n> <lesson title>`
+   followed by the source file and the lesson folder, e.g.
+   `Kaynak: 01-python/01-practical-python/_reference-repo/Notes/01_Introduction/03_Numbers.md · Klasör: 01-python/01-practical-python/01-introduction-to-python/03-numbers/`
+   Mark the lesson `[~]` in the section `README.md` and the section `[~]` in `progress.md` if not already.
+
+2. **Write `lesson.md` in the lesson folder (Turkish):**
+   - **Practical Python and Python Mastery (CC BY-SA 4.0):** a complete, faithful Turkish translation of the source lesson, section by section, in the same order and with the same headings. Keep every code block, REPL session and output exactly as in the source; keep technical terms in English (list, dict, tuple, generator, …). Start the file with: `> Bu metin David Beazley'nin <course> kursundaki "<lesson>" bölümünün Türkçe çevirisidir. Kaynak: <GitHub URL> · Lisans: CC BY-SA 4.0`. Do not include the exercises here; they go to `practice.py`.
+   - **Python Data Science Handbook (CC BY-NC-ND — no translations allowed):** do NOT translate. Write a detailed Turkish lesson **in your own words** that follows the section's order and topics, with your own code examples. Start the file with: `> Bu metin Jake VanderPlas'ın Python Data Science Handbook kitabındaki "<section>" bölümüne dayanan özgün bir Türkçe anlatımdır, çeviri değildir. Kitabın kendisi: <URL>`.
+   - Then a section **`## Öğretmen notları`**, clearly separate from the translation: what happens under the hood, common pitfalls, how this shows up in data-science code (pandas, NumPy, ML pipelines), and the modern way where the course is dated (it targets Python 3.6): f-strings, `pathlib`, type hints, `dataclasses`, `match`, `functools`, `itertools`.
+   - End with **`## Kendini test et`**: 3–5 conceptual questions (no answers).
+
+3. **In the chat:** don't repeat the lesson. Give a 3–5 line summary of what the lesson covers, point me to `lesson.md`, and tell me to read it first.
+
+4. **Write `practice.py` in the lesson folder (`# %%` cells, task text in Turkish):**
+   - `## Alıştırmalar (kitaptan)`: every exercise of the source lesson, translated into Turkish in a `# %% [markdown]` cell (Practical Python / Mastery), with the original number (Exercise 1.7 …). Then an empty code cell. Add an `assert` test cell where the task has a clear input/output. For the Handbook, write original exercises instead.
+   - `## Ek alıştırmalar`: 2–3 harder exercises of your own, data-science flavoured, each with a task cell, an empty code cell and an `assert` test cell.
+   - `## Uygulama`: one small realistic mini-task that combines the lesson's ideas (e.g. read `Work/Data/portfolio.csv`, compute, report), with a clear expected result.
+   - `## Sorular`: the `Kendini test et` questions again, each followed by a `# %% [markdown]` cell starting with `# Cevabım:` for me to answer in writing.
+   - Never write solution code. Keep my existing code if the file already has some: only add cells.
+
+5. For exercises the course builds as program files (`pcost.py`, `report.py`, `fileparse.py`, `stock.py`, … in Practical Python; `readrides.py`, `structure.py`, `validate.py`, … in Mastery), say which file to create or change in `Work/` (Practical) or `work/` (Mastery) and how to run it.
+
+### During the lesson
+
+- **`check`**: run my cells / files, review with the hint ladder above, read my written answers and correct them, then point to the next item.
+- **`hint`**: next hint level.
+- **`done`**: 3-question oral quiz in the chat; tick the lesson and its exercises in the section `README.md`; ask me to fill `notes.md`; update `progress.md`; suggest an English commit message; then show the next lesson's `📍` line.
 
 Never open `_reference-repo/Solutions/` for me unless I've made a real attempt and explicitly say "show the solution"; even then, explain it line by line.
 
