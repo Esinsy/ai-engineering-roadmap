@@ -32,7 +32,7 @@ Two lanes run alongside:
 
 ## 3. The lesson loop (VS Code + Claude Code)
 
-Screen layout: the source on the left in the browser (Real Python, KodeKloud, Academy or the book), VS Code on the right (code + Claude Code panel).
+Screen layout: the source on the left in the browser (Real Python, KodeKloud, Academy or the book), VS Code on the right (code + Claude Code panel). For the Beazley Python courses you only need VS Code: Claude Code is the teacher, `practice.py` is the workbook.
 
 1. **Where am I?** Ask Claude Code: `What's next?`
 2. **Quiz (when starting a new Real Python path):** take the path's quiz. Mark the lessons you pass easily as `[-]` in the README and skip them.

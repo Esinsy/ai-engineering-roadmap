@@ -36,7 +36,7 @@ ai-learning/
 └── progress.md · learning-plan.md · study-guide.md · CLAUDE.md
 ```
 
-Each lesson/chapter folder has `lesson.py` (code along with the source), `exercise.py` (exercises + your own data) and `notes.md`. KodeKloud modules have `practice.md` (terminal commands) instead of `.py` files. The `.py` files are split into `# %%` cells and run cell by cell in VS Code's Interactive Window (see `study-guide.md`). Chapter `README.md` files list the sections.
+In the Beazley Python courses each lesson folder has `practice.py` (tasks and tests your teacher writes, your solutions) and `notes.md`; the programs the course builds live in `Work/` / `work/`. Elsewhere, each lesson/chapter folder has `lesson.py` (code along with the source), `exercise.py` (exercises + your own data) and `notes.md`. KodeKloud modules have `practice.md` (terminal commands) instead of `.py` files. The `.py` files are split into `# %%` cells and run cell by cell in VS Code's Interactive Window (see `study-guide.md`). Chapter `README.md` files list the sections.
 
 ## Stages
 
