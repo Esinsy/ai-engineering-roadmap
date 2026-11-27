@@ -29,4 +29,5 @@ My self-study path: Python → data science → machine learning → LLMs → Cl
 - `progress.md`: where I am (the main tracking file)
 - `learning-plan.md`: folder tree, stages, why this order
 - `study-guide.md`: how I study
+- `important-shortcuts.md`: terminal, VS Code, Jupyter and Claude Code shortcuts
 - `CLAUDE.md`: teaching rules for Claude Code
