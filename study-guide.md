@@ -36,22 +36,24 @@ Screen layout: the source on the left in the browser (Real Python, KodeKloud, Ac
 
 1. **Where am I?** Ask Claude Code: `What's next?`
 2. **Quiz (when starting a new Real Python path):** take the path's quiz. Mark the lessons you pass easily as `[-]` in the README and skip them.
-3. **Watch/read and type:** type the code yourself into the lesson folder's `lesson.ipynb`; don't copy-paste. Add a heading for each section.
+3. **Watch/read and type:** type the code yourself into the lesson folder's `lesson.py`; don't copy-paste. Add a heading for each section.
 4. **Get a review:** `Review my code. If there's a bug, give a hint, don't write the fix. Then hint at how to write it better.`
-5. **Practice with your own data:** do the exercises in `exercise.ipynb`. In its "With my own data" section, apply the idea once more using a dataset from `data/`.
+5. **Practice with your own data:** do the exercises in `exercise.py`. In its "With my own data" section, apply the idea once more using a dataset from `data/`.
 6. **Summarize:** 3 bullets in your own words in `notes.md`.
 7. **Test:** `Quiz me with 3 questions on this lesson.`
 8. **Save:** `Update the README and progress.md, suggest a commit message.` You make the commit.
 
-### When to use a `.py` file instead of a notebook
+### How the `.py` lesson files work
 
-Notebooks are the default. Create a `.py` file in the same lesson folder only when the lesson is about something that only works as a file: writing a module or package, `if __name__ == "__main__"`, pytest, command-line scripts (argparse), MCP servers.
+`lesson.py` and `exercise.py` are plain Python files split into cells: `# %%` starts a code cell, `# %% [markdown]` starts a text cell (its lines start with `#`). With the Jupyter extension, each cell gets **Run Cell** / **Run Below** links above it; the output opens in the **Interactive Window** next to the file, just like a notebook. `Ctrl+Enter` runs the current cell, `Shift+Enter` runs it and moves to the next one. To add a new cell, type `# %%` on a new line. Because they are plain `.py` files, git diffs stay readable and you can also run the whole file with `python lesson.py`.
+
+For lessons about code that must run as a script or module (a module or package, `if __name__ == \"__main__\"`, pytest, argparse, MCP servers), create a separate, well-named `.py` file in the same lesson folder.
 
 ### Differences by source
 
-- **Books (Géron, Raschka):** read the section first, then write the code yourself without opening the repo's notebook. When stuck, look at the reference repo (`_reference-repo/`, ignored by git). End-of-chapter exercises go into `exercise.ipynb`. Raschka's `bonus/` folders are optional; Appendix C (solutions) only after your own attempt.
+- **Books (Géron, Raschka):** read the section first, then write the code yourself without opening the repo's notebooks. When stuck, look at the reference repo (`_reference-repo/`, ignored by git). End-of-chapter exercises go into `exercise.py`. Raschka's `bonus/` folders are optional; Appendix C (solutions) only after your own attempt.
 - **KodeKloud (`02-kodekloud/`):** watch a lesson, then solve its lab; the lab is the core, not the video. A topic isn't done until you've solved its lab. After each lab, write the important commands and what each one does (one line each) in the module's `practice.md`; this becomes your own cheat sheet. Try them in your own Mac terminal too. In `notes.md`, don't transcribe the video; write 3 bullets answering "why?" (e.g. how is a container different from a VM?). After the Docker course, write a `Dockerfile` for your EDA project.
-- **Claude courses:** each section's `notes.md` lists its lessons. Apply the feature you learned the same day in the matching task in `05-claude/claude-code-lab/`. In the API and MCP courses, write code in `lesson.ipynb`.
+- **Claude courses:** each section's `notes.md` lists its lessons. Apply the feature you learned the same day in the matching task in `05-claude/claude-code-lab/`. In the API and MCP courses, write code in `lesson.py`.
 
 ## 4. Ready-made prompts for Claude Code
 
@@ -80,7 +82,7 @@ Notebooks are the default. Create a `.py` file in the same lesson folder only wh
 | Time | What you do |
 | --- | --- |
 | 0–10 min | `What's next?`, quiz if needed |
-| 10–40 min | Watch/read, type the code into `lesson.ipynb` |
+| 10–40 min | Watch/read, type the code into `lesson.py` |
 | 40–65 min | Review with Claude Code, fix, repeat with your own data |
 | 65–80 min | Fill in `notes.md`, 3-question quiz |
 | 80–90 min | Update README and `progress.md`, commit |

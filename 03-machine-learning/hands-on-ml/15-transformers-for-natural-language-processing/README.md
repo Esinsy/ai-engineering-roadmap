@@ -10,5 +10,5 @@ Status: Not started
 - [ ] Building an English-to-Spanish Transformer
 - [ ] Encoder-Only Transformers for Natural Language Understanding
 - [ ] Decoder-Only Transformers
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

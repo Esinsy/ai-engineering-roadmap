@@ -10,5 +10,5 @@ Status: Not started
 - [ ] Deep RNNs with Layer Norm
 - [ ] LSTMs
 - [ ] GRUs
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

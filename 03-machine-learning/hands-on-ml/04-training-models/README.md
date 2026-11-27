@@ -12,5 +12,5 @@ Status: Not started
 - [ ] Learning Curves
 - [ ] Regularized Linear Models
 - [ ] Logistic Regression
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

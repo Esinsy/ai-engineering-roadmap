@@ -13,5 +13,5 @@ Status: Not started
 - [ ] Pipelines
 - [ ] An Encoder–Decoder Network for Neural Machine Translation
 - [ ] Attention Mechanisms
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

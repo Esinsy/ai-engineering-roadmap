@@ -72,7 +72,7 @@ Keys: **Cmd** = ⌘ · **Option** = ⌥ · **Ctrl** = ⌃ · **Shift** = ⇧
 | `Option+↑` / `Option+↓` | Move the line up / down |
 | `Shift+Option+↑` / `Shift+Option+↓` | Duplicate the line up / down |
 | `Cmd+Shift+K` | Delete the line |
-| `Cmd+Enter` | Insert a new line below (outside notebooks) |
+| `Cmd+Enter` | Insert a new line below |
 | `Cmd+D` | Select the next occurrence of the current word (multi-edit) |
 | `Cmd+Shift+L` | Select all occurrences of the current word |
 | `Option + click` | Add another cursor |
@@ -86,25 +86,21 @@ Keys: **Cmd** = ⌘ · **Option** = ⌥ · **Ctrl** = ⌃ · **Shift** = ⇧
 | `Ctrl+G` | Go to line number |
 | `Cmd+Z` / `Cmd+Shift+Z` | Undo / redo |
 
-## 4. Jupyter notebooks in VS Code
+## 4. Running `# %%` cells in `.py` files (Interactive Window)
 
-Two modes: **edit mode** (typing inside a cell) and **command mode** (cell selected, blue bar on the left). `Esc` → command mode, `Enter` → edit mode.
+`lesson.py` and `exercise.py` are split into cells: `# %%` starts a code cell, `# %% [markdown]` a text cell. Output appears in the **Interactive Window** beside the file.
 
-| Shortcut | Mode | What it does |
-|---|---|---|
-| `Shift+Enter` | any | Run the cell and move to the next one |
-| `Cmd+Enter` | any | Run the cell and stay on it |
-| `Option+Enter` | any | Run the cell and insert a new cell below |
-| `A` / `B` | command | Insert a cell above / below |
-| `D D` | command | Delete the cell |
-| `Z` | command | Undo cell deletion |
-| `M` / `Y` | command | Turn the cell into markdown / code |
-| `↑` / `↓` | command | Move between cells |
-| `Shift+↑` / `Shift+↓` | command | Select several cells |
-| `L` | command | Toggle line numbers |
-| `Cmd+/` | edit | Comment / uncomment lines |
+| Shortcut | What it does |
+|---|---|
+| `Ctrl+Enter` | Run the current cell |
+| `Shift+Enter` | Run the current cell and move to the next one |
+| **Run Cell** / **Run Above** / **Run Below** links above each cell | Run this cell / all cells above / this cell and all below |
+| Type `# %%` on a new line | Start a new code cell |
+| Type `# %% [markdown]` | Start a text cell (write each line as a `#` comment) |
+| `Cmd+/` | Comment / uncomment lines |
+| `python lesson.py` in the terminal | Run the whole file as a script (with `.venv` active) |
 
-Restart the kernel and clear variables: the **Restart** button in the notebook toolbar. See all variables: the **Variables** button in the toolbar.
+Restart the kernel and clear variables: the **Restart** button in the Interactive Window toolbar. See all variables: the **Variables** button in the same toolbar.
 
 ## 5. Claude Code (VS Code extension)
 

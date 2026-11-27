@@ -12,7 +12,7 @@ Status: Not started
 - [ ] 3.4 Implementing self-attention with trainable weights
 - [ ] 3.5 Hiding future words with causal attention
 - [ ] 3.6 Extending single-head attention to multi-head attention
-- [ ] Chapter exercises → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.py`
 
 ## Contents (in order)
 

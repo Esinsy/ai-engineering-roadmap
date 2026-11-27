@@ -11,7 +11,7 @@ Status: Not started
 - [ ] 5.3 Decoding strategies to control randomness
 - [ ] 5.4 Loading and saving model weights in PyTorch
 - [ ] 5.5 Loading pretrained weights from OpenAI
-- [ ] Chapter exercises → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.py`
 
 ## Contents (in order)
 

@@ -13,5 +13,5 @@ Status: Not started
 - [ ] Regression
 - [ ] Sensitivity to axis orientation
 - [ ] Decision Trees Have High Variance
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

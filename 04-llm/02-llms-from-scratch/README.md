@@ -8,7 +8,7 @@ Status: Not started
 
 Suggested order: `setup` → `appendix-a` (PyTorch; go fast if you finished Géron Chapter 10) → `ch01` … `ch07` → `appendix-d` → `appendix-e`. `appendix-b` is a reading list; open `appendix-c` only after writing your own solution.
 
-Each chapter has `lesson.ipynb`, `exercise.ipynb`, `notes.md`; folders under `bonus/` are optional.
+Each chapter has `lesson.py`, `exercise.py`, `notes.md`; folders under `bonus/` are optional.
 
 ## Contents (in order)
 

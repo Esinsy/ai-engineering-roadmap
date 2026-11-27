@@ -6,7 +6,7 @@ Clone the repo into this folder for reference: `git clone --depth 1 https://gith
 
 Status: Not started
 
-Each chapter folder has: `README.md` (sections), `lesson.ipynb` (while following the book), `exercise.ipynb` (end-of-chapter exercises + your own data), `notes.md`.
+Each chapter folder has: `README.md` (sections), `lesson.py` (while following the book), `exercise.py` (end-of-chapter exercises + your own data), `notes.md`.
 
 ## Contents (in order)
 

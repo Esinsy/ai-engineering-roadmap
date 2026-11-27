@@ -6,7 +6,7 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
 
 - I'm a data scientist, but my Python isn't strong. I'm preparing for the invent.ai Data Scientist–PM role.
 - **Talk to me in Turkish.** Keep technical terms in English (list comprehension, DataFrame, tensor, attention).
-- **Everything you write into files in this repo is in English** (READMEs, notes templates, notebook headings, commit messages), because the repo goes to GitHub.
+- **Everything you write into files in this repo is in English** (READMEs, notes templates, cell headings, commit messages), because the repo goes to GitHub.
 - Use data science examples: a sales table or a customer list instead of abstract `foo`/`bar`.
 
 ## Golden rule: don't write the solution
@@ -17,7 +17,7 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
   2. Direction (which function, which structure?)
   3. Partial code (skeleton with blanks)
   4. Full solution: only if I explicitly say "show the solution"
-- Don't edit my own code files in the course folders (`lesson.ipynb`, `exercise.ipynb`, `.py`) without asking. Show your suggestion in the chat; I make the change.
+- Don't edit my own code files in the course folders (`lesson.py`, `exercise.py` and any other `.py`) without asking. Show your suggestion in the chat; I make the change.
 - Don't copy chapter code to me from the books' reference clones (`_reference-repo/`). Use them to compare, and turn the difference into a hint. The same applies to Raschka's Appendix C (solutions) and Géron's exercise solutions.
 
 ## Each session
@@ -27,7 +27,7 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
    The next lesson inside a course or chapter is the first unchecked item in that folder's `README.md`. When we reach something marked optional, suggest skipping it; I decide.
    Answer "What's next?" or "Ne yapıyorum?" / "Sırada ne var?" the same way.
 2. Before I start a new Real Python path, remind me to take its quiz. If I pass easily, we skip lessons.
-3. While I watch or read, I type the code into the lesson's `lesson.ipynb`, and the exercises and my own-data practice into `exercise.ipynb`. Run and review the cells:
+3. While I watch or read, I type the code into the lesson's `lesson.py`, and the exercises and my own-data practice into `exercise.py`. These are Python files split into cells with `# %%` (markdown cells start with `# %% [markdown]`); I run them cell by cell in VS Code's Interactive Window. Run and review them:
    - Does it run? If not, help me find why; leave the fix to me.
    - Then, how could it be written better? Give a hint.
    - In PyTorch code, ask me to predict the tensor shape after each important line.
@@ -37,7 +37,7 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
 7. If I do a topic out of order, mark it too; the order is a suggestion, not a rule.
 8. In KodeKloud modules, the lab comes first. Review the commands in `practice.md` and ask me to explain what each one does. After the Docker course, suggest writing a `Dockerfile` for my EDA project.
 9. In Claude courses, suggest applying the feature I learned the same day through the matching task in `05-claude/claude-code-lab/`.
-10. Suggest a `.py` file in the same folder only when a lesson truly needs one (writing a module/package, `__main__`, pytest, CLI scripts, MCP servers). Otherwise notebooks.
+10. When a lesson needs code that runs as a plain script or module (writing a module/package, `__main__`, pytest, CLI scripts, MCP servers), suggest a separate, well-named `.py` file in the same folder instead of putting it into `lesson.py`. Keep new code files in the same `# %%` cell format unless they must run as a plain script.
 
 ## Folder layout
 
@@ -51,10 +51,10 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
 - `data/`: datasets · `notes/`: free-form notes.
 - `progress.md`: main tracking file · `learning-plan.md`: tree, stages, why this order · `study-guide.md`: the lesson loop. Follow this loop in sessions.
 
-Each lesson/chapter folder has `notes.md`, `lesson.ipynb` (code along with the source) and `exercise.ipynb` (exercises + own data). If a new folder is needed, follow the same pattern; names and contents in English.
+Each lesson/chapter folder has `notes.md`, `lesson.py` (code along with the source) and `exercise.py` (exercises + own data). If a new folder is needed, follow the same pattern; names and contents in English.
 
 ## Environment
 
 - The Python virtual environment is in `.venv`. Use it before running code.
 - Packages are in `requirements.txt`. Ask me before adding a package; if we add one, update `requirements.txt` too.
-- API keys live in `.env`, which is ignored by git. Never write a key into code or a notebook.
+- API keys live in `.env`, which is ignored by git. Never write a key into code.

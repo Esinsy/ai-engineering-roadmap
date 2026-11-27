@@ -15,7 +15,7 @@ Status: Not started
 - [ ] A.7 A typical training loop
 - [ ] A.8 Saving and loading models
 - [ ] A.9 Optimizing training performance with GPUs
-- [ ] Chapter exercises → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.py`
 
 ## Contents (in order)
 

@@ -15,7 +15,7 @@ Status: Not started
 - [ ] 7.7 Extracting and saving responses
 - [ ] 7.8 Evaluating the finetuned LLM
 - [ ] 7.9 Conclusions
-- [ ] Chapter exercises → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.py`
 
 ## Contents (in order)
 

@@ -11,5 +11,5 @@ Status: Not started
 - [ ] Prepare the Data for Machine Learning Algorithms
 - [ ] Select and Train a Model
 - [ ] Fine-Tune Your Model
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

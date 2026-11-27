@@ -10,5 +10,5 @@ Status: Not started
 - [ ] Boosting Multi-Head Attention
 - [ ] Scaling Up With Mixture of Experts
 - [ ] Faster Training
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

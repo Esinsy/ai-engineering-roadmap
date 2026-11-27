@@ -8,5 +8,5 @@ Status: Not started
 
 - [ ] From Biological to Artificial Neurons
 - [ ] Building and Training MLPs with Scikit-Learn
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

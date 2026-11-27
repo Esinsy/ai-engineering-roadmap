@@ -10,5 +10,5 @@ Status: Not started
 - [ ] E.2 Preparing the dataset
 - [ ] E.3 Initializing the model
 - [ ] E.4 Parameter-efficient finetuning with LoRA
-- [ ] Chapter exercises → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.py`
 

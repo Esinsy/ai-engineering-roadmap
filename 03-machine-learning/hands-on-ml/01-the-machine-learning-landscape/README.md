@@ -7,5 +7,5 @@ Status: Not started
 ## Sections
 
 - [ ] Code example 1-1
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

@@ -13,5 +13,5 @@ Status: Not started
 - [ ] 1.5 Utilizing large datasets
 - [ ] 1.6 A closer look at the GPT architecture
 - [ ] 1.7 Building a large language model
-- [ ] Chapter exercises → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.py`
 

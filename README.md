@@ -9,7 +9,7 @@ My self-study path: Python → data science → machine learning → LLMs → Cl
    ```bash
    python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
    ```
-   Pick `.venv` as the notebook kernel.
+   Pick `.venv` as the Python interpreter (`Cmd+Shift+P` → Python: Select Interpreter) and, when you first run a `# %%` cell, as the kernel.
 3. **Open Claude Code** and type: `What's next?`
 
 ## Folders

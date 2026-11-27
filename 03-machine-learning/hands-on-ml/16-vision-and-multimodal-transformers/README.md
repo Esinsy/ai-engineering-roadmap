@@ -8,5 +8,5 @@ Status: Not started
 
 - [ ] Vision Transformers
 - [ ] Multimodal Transformers
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

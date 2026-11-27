@@ -14,7 +14,7 @@ Status: Not started
 - [ ] 6.6 Calculating the classification loss and accuracy
 - [ ] 6.7 Finetuning the model on supervised data
 - [ ] 6.8 Using the LLM as a spam classifier
-- [ ] Chapter exercises → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.py`
 
 ## Contents (in order)
 

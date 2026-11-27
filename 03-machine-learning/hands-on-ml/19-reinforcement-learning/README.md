@@ -16,5 +16,5 @@ Status: Not started
 - [ ] Deep Q-Network
 - [ ] Actor-Critic
 - [ ] PPO
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

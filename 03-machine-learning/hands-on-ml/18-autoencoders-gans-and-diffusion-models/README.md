@@ -14,5 +14,5 @@ Status: Not started
 - [ ] Generative Adversarial Networks
 - [ ] Deep Convolutional GAN
 - [ ] Diffusion Models
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

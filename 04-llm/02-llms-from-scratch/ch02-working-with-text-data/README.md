@@ -14,7 +14,7 @@ Status: Not started
 - [ ] 2.6 Data sampling with a sliding window
 - [ ] 2.7 Creating token embeddings
 - [ ] 2.8 Encoding word positions
-- [ ] Chapter exercises → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.py`
 
 ## Contents (in order)
 

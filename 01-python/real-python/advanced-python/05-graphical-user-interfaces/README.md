@@ -34,5 +34,5 @@ Status: Not started
 ## In each lesson folder
 
 - `notes.md`: summarize the lesson in 3 bullets in your own words
-- `lesson.ipynb`: the notebook where you code along with the video
-- `exercise.ipynb`: the lesson's exercises and practice with your own data
+- `lesson.py`: the `# %%` cell file where you code along with the video
+- `exercise.py`: the lesson's exercises and practice with your own data

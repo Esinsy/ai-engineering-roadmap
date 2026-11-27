@@ -13,7 +13,7 @@ Status: Not started
 - [ ] 4.5 Connecting attention and linear layers in a transformer block
 - [ ] 4.6 Coding the GPT model
 - [ ] 4.7 Generating text
-- [ ] Chapter exercises → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.py`
 
 ## Contents (in order)
 

@@ -16,5 +16,5 @@ Status: Not started
 - [ ] Object Detection
 - [ ] Object Tracking
 - [ ] Semantic Segmentation
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

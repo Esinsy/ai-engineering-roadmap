@@ -37,7 +37,7 @@ ai-learning/
 └── progress.md · learning-plan.md · study-guide.md · CLAUDE.md
 ```
 
-Each lesson/chapter folder has `lesson.ipynb` (code along with the source), `exercise.ipynb` (exercises + your own data) and `notes.md`. KodeKloud modules have `practice.md` (terminal commands) instead of notebooks. Chapter `README.md` files list the sections.
+Each lesson/chapter folder has `lesson.py` (code along with the source), `exercise.py` (exercises + your own data) and `notes.md`. KodeKloud modules have `practice.md` (terminal commands) instead of `.py` files. The `.py` files are split into `# %%` cells and run cell by cell in VS Code's Interactive Window (see `study-guide.md`). Chapter `README.md` files list the sections.
 
 ## Stages
 

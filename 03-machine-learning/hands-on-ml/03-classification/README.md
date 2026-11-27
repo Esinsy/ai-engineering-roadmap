@@ -13,5 +13,5 @@ Status: Not started
 - [ ] Error Analysis
 - [ ] Multilabel Classification
 - [ ] Multioutput Classification
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

@@ -10,5 +10,5 @@ Status: Not started
 - [ ] D.2 Cosine decay
 - [ ] D.3 Gradient clipping
 - [ ] D.4 The modified training function
-- [ ] Chapter exercises → `exercise.ipynb`
+- [ ] Chapter exercises → `exercise.py`
 

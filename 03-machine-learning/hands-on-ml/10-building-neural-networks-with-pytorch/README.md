@@ -16,5 +16,5 @@ Status: Not started
 - [ ] Hyperparameter Tuning using Optuna
 - [ ] Saving and Loading a PyTorch Model
 - [ ] Compiling and Optimizing a PyTorch Model
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

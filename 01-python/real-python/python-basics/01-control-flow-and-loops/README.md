@@ -33,6 +33,6 @@ Status: In progress
 ## In each lesson folder
 
 - `notes.md`: summarize the lesson in 3 bullets in your own words
-- `lesson.ipynb`: the notebook where you code along with the video
-- `exercise.ipynb`: the lesson's exercises and practice with your own data
+- `lesson.py`: the `# %%` cell file where you code along with the video
+- `exercise.py`: the lesson's exercises and practice with your own data
 - If Real Python offers sample code (Sample Code zip), unzip it into the lesson folder as `sample-code/`

@@ -11,5 +11,5 @@ Status: Not started
 - [ ] Random Forests
 - [ ] Boosting
 - [ ] Stacking
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

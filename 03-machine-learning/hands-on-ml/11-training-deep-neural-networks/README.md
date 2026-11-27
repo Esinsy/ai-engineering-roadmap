@@ -11,5 +11,5 @@ Status: Not started
 - [ ] Faster Optimizers
 - [ ] Learning Rate Scheduling
 - [ ] Avoiding Overfitting Through Regularization
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

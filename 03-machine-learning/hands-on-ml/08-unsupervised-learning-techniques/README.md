@@ -8,5 +8,5 @@ Status: Not started
 
 - [ ] Clustering
 - [ ] Gaussian Mixtures
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 

@@ -9,5 +9,5 @@ Status: Not started
 - [ ] PCA
 - [ ] Random Projection
 - [ ] LLE
-- [ ] End-of-chapter exercises → `exercise.ipynb`
+- [ ] End-of-chapter exercises → `exercise.py`
 
