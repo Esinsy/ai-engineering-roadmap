@@ -23,7 +23,7 @@ Taught by Claude Code: `teach <lesson>` → exercises in `practice.py` and `Work
 - [ ] 8. Testing, Logging, and Debugging — 3 lessons, 4 exercises · `08-testing-logging-and-debugging/`
 - [ ] 9. Packages — 3 lessons, 5 exercises · `09-packages/`
 
-Real Python's Python Basics / Intermediate / Advanced paths (`01-python/real-python/`) are now reference material only: open a lesson there when you want more depth on a topic. Earlier work: Control Flow and Loops started (`real-python/python-basics/01-control-flow-and-loops/`).
+Earlier work (before switching to Practical Python): `01-python/01-practical-python/Work/early-practice/`.
 
 ### Side lane (run in parallel)
 
@@ -32,12 +32,14 @@ Real Python's Python Basics / Intermediate / Advanced paths (`01-python/real-pyt
 - [ ] Shell Scripts for Beginners — KodeKloud · `02-kodekloud/02-shell-scripts-for-beginners/`
 - [ ] GIT for Beginners — KodeKloud · `02-kodekloud/03-git-for-beginners/`
 
-## Stage 2: Python for data + Claude Code basics + Docker
+## Stage 2: Python for data (NumPy, pandas, Matplotlib) + Claude Code basics + Docker
 
-- [ ] Data Science With Python Core Skills — 21 lessons · `01-python/real-python/data-science/01-data-science-core-skills/`
+- [ ] Python Data Science Handbook — 2. NumPy (9 sections) · `01-python/03-python-data-science-handbook/02-numpy/`
+- [ ] Python Data Science Handbook — 3. Pandas (12 sections) · `01-python/03-python-data-science-handbook/03-pandas/`
+- [ ] Python Data Science Handbook — 4. Matplotlib and Seaborn (13 sections) · `01-python/03-python-data-science-handbook/04-matplotlib-and-seaborn/`
+- [ ] Python Data Science Handbook — 1. Jupyter and IPython (optional; 1.6–1.7 recommended) · `01-python/03-python-data-science-handbook/01-jupyter-and-ipython/`
 - [ ] Claude Code 101 — Anthropic Academy · `05-claude/anthropic-academy/02-claude-code-101/`
 - [ ] Claude Code For Beginners: Introduction → Working with Claude Code (modules 1–3) — KodeKloud · `02-kodekloud/04-claude-code-for-beginners/`
-- [ ] How to Write a CLAUDE.md File — Real Python · `05-claude/real-python/01-how-to-write-a-claude-md-file/`
 - [ ] Lab: CLAUDE.md and permission modes · `05-claude/claude-code-lab/01-claude-md/`, `02-permissions-and-plan-mode/`
 - [ ] Claude Code For Beginners: Code Review (module 4) — KodeKloud · `02-kodekloud/04-claude-code-for-beginners/`
 - [ ] Docker Training Course for the Absolute Beginner — KodeKloud · `02-kodekloud/05-docker-for-the-absolute-beginner/`
@@ -59,6 +61,7 @@ Book: `03-machine-learning/hands-on-ml/`
 - [ ] Chapter 8: Unsupervised Learning Techniques
 - [ ] Appendix C: Support Vector Machines (can also follow Chapter 5)
 - [ ] Chapter 9: Introduction to Artificial Neural Networks
+- [ ] Python Data Science Handbook — 5. Machine Learning (optional second view on Géron 1–9) · `01-python/03-python-data-science-handbook/05-machine-learning-with-scikit-learn/`
 
 ## Stage 4: Deep learning and PyTorch (Géron 10–13) + LLM foundations + hooks
 
@@ -67,7 +70,6 @@ Book: `03-machine-learning/hands-on-ml/`
 - [ ] Chapter 11: Training Deep Neural Networks
 - [ ] Karpathy — Intro to Large Language Models · `04-llm/01-foundations/01-karpathy-intro-to-llms/`
 - [ ] Prompt Engineering 101 — KodeKloud · `02-kodekloud/06-prompt-engineering-101/`
-- [ ] Prompt Engineering: A Practical Example — Real Python · `04-llm/01-foundations/02-real-python-prompt-engineering/`
 - [ ] Chapter 12: Deep Computer Vision Using CNNs
 - [ ] Chapter 13: Processing Sequences Using RNNs and CNNs
 - [ ] Claude Code For Beginners: Security Auditing + Advanced Features (modules 5–6) — KodeKloud · `02-kodekloud/04-claude-code-for-beginners/`
@@ -83,7 +85,6 @@ Book: `04-llm/02-llms-from-scratch/`
 - [ ] Chapter 1: Understanding Large Language Models
 - [ ] Chapter 2: Working with Text Data
 - [ ] Chapter 3: Coding Attention Mechanisms
-- [ ] Using the Claude API in Python — Real Python · `05-claude/real-python/02-using-the-claude-api-in-python/`
 - [ ] Building with the Claude API — Anthropic Academy · `05-claude/anthropic-academy/06-building-with-the-claude-api/`
 - [ ] Chapter 4: Implementing a GPT Model from Scratch
 - [ ] Introduction to Model Context Protocol — Anthropic Academy · `05-claude/anthropic-academy/07-introduction-to-model-context-protocol/`

@@ -11,7 +11,7 @@ ai-learning/
 ├── 01-python/
 │   ├── 01-practical-python/    Beazley · 9 sections · 41 lessons · ~130 exercises (main Python course)
 │   ├── 02-python-mastery/      Beazley · 9 sections · 51 exercises (advanced)
-│   └── real-python/            data-science/ (Stage 2 course) + Python paths as reference
+│   └── 03-python-data-science-handbook/   VanderPlas · NumPy · pandas · Matplotlib/Seaborn · (Jupyter, scikit-learn optional)
 ├── 02-kodekloud/                           all KodeKloud courses, in study order
 │   ├── 01-linux-basics/                        10 modules
 │   ├── 02-shell-scripts-for-beginners/         6 modules
@@ -25,11 +25,10 @@ ai-learning/
 │   └── 10-kubernetes-for-the-absolute-beginners/   11 modules (optional)
 ├── 03-machine-learning/hands-on-ml/        Géron: prerequisites + 19 chapters + Appendices A–F
 ├── 04-llm/
-│   ├── 01-foundations/         Karpathy · RP Prompt Engineering
+│   ├── 01-foundations/         Karpathy
 │   └── 02-llms-from-scratch/   Raschka: setup · Appendix A · Chapters 1–7 (+ bonus folders) · Appendices B–E
 ├── 05-claude/
 │   ├── anthropic-academy/      Claude 101 · Claude Code 101 · Agent Skills · Subagents · Claude Code in Action · Claude API · MCP
-│   ├── real-python/            CLAUDE.md tutorial · Claude API in Python
 │   └── claude-code-lab/        CLAUDE.md · permissions · skills · subagents · hooks · MCP · plugins · headless
 ├── 06-projects/                EDA project · portfolio project with evals
 ├── data/  notes/
@@ -43,10 +42,10 @@ In the Beazley Python courses each lesson folder has `practice.py` (tasks and te
 | Stage | Main lane | Side lane (Claude/tools) | Outcome |
 |---|---|---|---|
 | 1. Python fundamentals | Practical Python (Beazley), taught by Claude Code | Claude 101, Linux Basics, Shell Scripts, Git | Comfortable Python, terminal and git |
-| 2. Python for data | RP Data Science Core Skills | Claude Code 101, KodeKloud CC for Beginners (1–4), CLAUDE.md tutorial, lab 01–02, KodeKloud Docker | EDA project on GitHub, in a container |
+| 2. Python for data | Python Data Science Handbook: NumPy, pandas, Matplotlib (taught by Claude Code) | Claude Code 101, KodeKloud CC for Beginners (1–4), lab 01–02, KodeKloud Docker | EDA project on GitHub, in a container |
 | 3. Classical ML | Géron Chapters 1–9 (+ prerequisites, Appendix C) | Agent Skills, Subagents, lab 03–04 | Your own skill and subagent |
 | 4. Deep learning | Géron Chapters 10–13 (+ Appendix A) | Karpathy, prompt engineering, KodeKloud CC (5–6), Loop Engineering, lab 05, Claude Code in Action | Comfortable with PyTorch |
-| 5. LLM from scratch | Raschka: setup, Appendix A, Chapters 1–7, Appendices D, E, B | RP Claude API, Academy Claude API, Academy MCP, KodeKloud MCP, lab 06 | Your own GPT; first tool with the Claude API |
+| 5. LLM from scratch | Raschka: setup, Appendix A, Chapters 1–7, Appendices D, E, B | Academy Claude API, Academy MCP, KodeKloud MCP, lab 06 | Your own GPT; first tool with the Claude API |
 | 6. Advanced DL + agents | Géron Chapters 14–19 (+ Appendices B, D, E, F) | AI Agents Fundamentals, lab 07–08, Kubernetes (optional) | Portfolio project with evals |
 | 7. Advanced Python | Advanced Python Mastery (Beazley) | — | Deep understanding of the language |
 
@@ -66,7 +65,7 @@ In the Beazley Python courses each lesson folder has `practice.py` (tasks and te
 |---|---|
 | Practical Python Programming (Beazley) | https://github.com/dabeaz-course/practical-python |
 | Advanced Python Mastery (Beazley) | https://github.com/dabeaz-course/python-mastery |
-| Real Python learning paths | https://realpython.com/learning-paths/ |
+| Python Data Science Handbook (VanderPlas) | https://github.com/jakevdp/PythonDataScienceHandbook |
 | KodeKloud | https://learn.kodekloud.com |
 | Géron, Hands-On Machine Learning with Scikit-Learn and PyTorch | https://github.com/ageron/handson-mlp |
 | Raschka, Build a Large Language Model (From Scratch) | https://github.com/rasbt/LLMs-from-scratch |

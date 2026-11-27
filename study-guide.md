@@ -7,7 +7,7 @@ This file is about *how* to study. *What* to study is in `progress.md`; details 
 Each step builds on the previous one. Skip one and you get stuck on the next.
 
 1. **The Python language** (`01-python/01-practical-python/`, Beazley's Practical Python taught by Claude Code): data, functions, modules, classes, the object model, generators, decorators, testing, packages. Later, Advanced Python Mastery (`01-python/02-python-mastery/`) goes deeper.
-2. **Python for data** (`01-python/real-python/data-science/`): pandas, NumPy, matplotlib, statistics.
+2. **Python for data** (`01-python/03-python-data-science-handbook/`, VanderPlas's Python Data Science Handbook taught by Claude Code): NumPy, pandas, Matplotlib, Seaborn.
 3. **Classical ML** (`03-machine-learning/`, Géron Chapters 1–9): scikit-learn, an end-to-end project, classification, trees, ensembles, dimensionality reduction, clustering.
 4. **Deep learning** (Géron Chapters 10–13): PyTorch, training deep nets, CNNs, RNNs.
 5. **LLMs from the inside** (`04-llm/`, Raschka): tokenizer, attention, GPT, pretraining, fine-tuning, LoRA.
@@ -23,19 +23,19 @@ Two lanes run alongside:
 | Stage | Main source | Alongside |
 | --- | --- | --- |
 | 1. Python | Practical Python (Beazley), taught by Claude Code | Claude 101 · KodeKloud Linux Basics, Shell Scripts, Git |
-| 2. Python for data | RP Data Science Core Skills | Claude Code 101 · KodeKloud Claude Code For Beginners (1–4) · RP CLAUDE.md · KodeKloud Docker · EDA project |
+| 2. Python for data | Python Data Science Handbook (NumPy, pandas, Matplotlib) | Claude Code 101 · KodeKloud Claude Code For Beginners (1–4) · KodeKloud Docker · EDA project |
 | 3. Classical ML | Géron 1–9, Appendix C | Agent Skills · Subagents |
 | 4. Deep learning | Géron 10–13, Appendix A | Karpathy · Prompt Engineering · KodeKloud CC (5–6) · Loop Engineering · Claude Code in Action |
-| 5. LLM from scratch | Raschka setup, Appendix A, 1–7, Appendices D/E/B | RP and Academy Claude API · Academy and KodeKloud MCP |
+| 5. LLM from scratch | Raschka setup, Appendix A, 1–7, Appendices D/E/B | Academy Claude API · Academy and KodeKloud MCP |
 | 6. Advanced DL + agents | Géron 14–19, Appendices B/D/E/F | AI Agents Fundamentals · plugins, headless · Kubernetes (optional) · portfolio project |
 | 7. Advanced Python | Advanced Python Mastery (Beazley), taught by Claude Code | any time after Stage 2 |
 
 ## 3. The lesson loop (VS Code + Claude Code)
 
-Screen layout: the source on the left in the browser (Real Python, KodeKloud, Academy or the book), VS Code on the right (code + Claude Code panel). For the Beazley Python courses you only need VS Code: Claude Code is the teacher, `practice.py` is the workbook.
+Screen layout: the source on the left in the browser (KodeKloud, Academy or a book), VS Code on the right (code + Claude Code panel). For the Python courses (Beazley, VanderPlas) you only need VS Code: Claude Code is the teacher, `practice.py` is the workbook.
 
 1. **Where am I?** Ask Claude Code: `What's next?`
-2. **Quiz (when starting a new Real Python path):** take the path's quiz. Mark the lessons you pass easily as `[-]` in the README and skip them.
+2. **Quiz:** for KodeKloud and Academy courses, take the course quiz where there is one; for the Python courses, Claude's check questions play this role.
 3. **Watch/read and type:** type the code yourself into the lesson folder's `lesson.py`; don't copy-paste. Add a heading for each section.
 4. **Get a review:** `Review my code. If there's a bug, give a hint, don't write the fix. Then hint at how to write it better.`
 5. **Practice with your own data:** do the exercises in `exercise.py`. In its "With my own data" section, apply the idea once more using a dataset from `data/`.
@@ -43,7 +43,7 @@ Screen layout: the source on the left in the browser (Real Python, KodeKloud, Ac
 7. **Test:** `Quiz me with 3 questions on this lesson.`
 8. **Save:** `Update the README and progress.md, suggest a commit message.` You make the commit.
 
-### Python with Claude Code as teacher (Practical Python, Python Mastery)
+### Python with Claude Code as teacher (Practical Python, Python Mastery, Data Science Handbook)
 
 1. `teach 1.3` → Claude explains the lesson in depth (Turkish), with examples and check questions. Answer them.
 2. Claude writes the tasks and `assert` checks into the lesson's `practice.py`, plus harder extra exercises.

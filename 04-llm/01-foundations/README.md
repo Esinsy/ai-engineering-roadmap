@@ -7,4 +7,3 @@ Status: Not started
 ## Contents (in order)
 
 - [ ] `01-karpathy-intro-to-llms/` — Conceptual intro video on LLMs
-- [ ] `02-real-python-prompt-engineering/` — Applying prompt engineering in a real project

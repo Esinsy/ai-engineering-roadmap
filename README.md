@@ -16,11 +16,11 @@ My self-study path: Python → data science → machine learning → LLMs → Cl
 
 | Folder | Contents |
 | --- | --- |
-| `01-python/` | Practical Python and Advanced Python Mastery (Beazley, taught by Claude Code); Real Python data science + reference |
+| `01-python/` | Practical Python, Advanced Python Mastery (Beazley) and Python Data Science Handbook (VanderPlas), all taught by Claude Code |
 | `02-kodekloud/` | All KodeKloud courses in study order: Linux, Shell, Git, Claude Code, Docker, Prompt Engineering, Loop Engineering, MCP, AI Agents, Kubernetes |
 | `03-machine-learning/hands-on-ml/` | Géron, *Hands-On Machine Learning with Scikit-Learn and PyTorch* |
 | `04-llm/` | LLM foundations and Raschka, *Build a Large Language Model (From Scratch)* |
-| `05-claude/` | Anthropic Academy and Real Python Claude courses, Claude Code lab |
+| `05-claude/` | Anthropic Academy courses, Claude Code lab |
 | `06-projects/` | EDA project and portfolio project |
 | `data/`, `notes/` | Datasets and free-form notes |
 
