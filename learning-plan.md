@@ -8,11 +8,10 @@ The plan is split by topic, not by week. The order is a suggestion; tracking liv
 
 ```
 ai-learning/
-├── 01-python/real-python/
-│   ├── python-basics/          3 paths · 47 lessons
-│   ├── intermediate-python/    11 paths · 142 lessons
-│   ├── advanced-python/        7 paths · 58 lessons (3 optional)
-│   └── data-science/01-data-science-core-skills/   21 lessons
+├── 01-python/
+│   ├── 01-practical-python/    Beazley · 9 sections · 41 lessons · ~130 exercises (main Python course)
+│   ├── 02-python-mastery/      Beazley · 9 sections · 51 exercises (advanced)
+│   └── real-python/            data-science/ (Stage 2 course) + Python paths as reference
 ├── 02-kodekloud/                           all KodeKloud courses, in study order
 │   ├── 01-linux-basics/                        10 modules
 │   ├── 02-shell-scripts-for-beginners/         6 modules
@@ -43,18 +42,18 @@ Each lesson/chapter folder has `lesson.py` (code along with the source), `exerci
 
 | Stage | Main lane | Side lane (Claude/tools) | Outcome |
 |---|---|---|---|
-| 1. Python fundamentals | RP Python Basics + Intermediate Python | Claude 101, Linux Basics, Shell Scripts, Git | Comfortable Python, terminal and git |
+| 1. Python fundamentals | Practical Python (Beazley), taught by Claude Code | Claude 101, Linux Basics, Shell Scripts, Git | Comfortable Python, terminal and git |
 | 2. Python for data | RP Data Science Core Skills | Claude Code 101, KodeKloud CC for Beginners (1–4), CLAUDE.md tutorial, lab 01–02, KodeKloud Docker | EDA project on GitHub, in a container |
 | 3. Classical ML | Géron Chapters 1–9 (+ prerequisites, Appendix C) | Agent Skills, Subagents, lab 03–04 | Your own skill and subagent |
 | 4. Deep learning | Géron Chapters 10–13 (+ Appendix A) | Karpathy, prompt engineering, KodeKloud CC (5–6), Loop Engineering, lab 05, Claude Code in Action | Comfortable with PyTorch |
 | 5. LLM from scratch | Raschka: setup, Appendix A, Chapters 1–7, Appendices D, E, B | RP Claude API, Academy Claude API, Academy MCP, KodeKloud MCP, lab 06 | Your own GPT; first tool with the Claude API |
 | 6. Advanced DL + agents | Géron Chapters 14–19 (+ Appendices B, D, E, F) | AI Agents Fundamentals, lab 07–08, Kubernetes (optional) | Portfolio project with evals |
-| 7. Advanced Python | RP Advanced Python | — | As needed |
+| 7. Advanced Python | Advanced Python Mastery (Beazley) | — | Deep understanding of the language |
 
 ## Why this order
 
-- **Python first:** the books and the Claude API code assume Python. The OOP and pytest at the end of Intermediate are needed to read ML and LLM code.
-- **Advanced Python last:** concurrency, metaprogramming and GUIs are not prerequisites for ML/LLMs. Real Python's own order puts Advanced right after Intermediate; if you prefer that, move it in `progress.md`.
+- **Python first, by doing:** the books and the Claude API code assume Python. Beazley's Practical Python is ~130 exercises built around real data files (portfolios, prices), so you write code from the first hour instead of watching videos; Claude Code teaches each lesson in depth before the exercises.
+- **Advanced Python Mastery later:** metaprogramming, descriptors and coroutines are not prerequisites for ML/LLMs, so it can start any time after Stage 2.
 - **Géron 1–13 before Raschka:** Raschka assumes PyTorch and neural networks. Géron Chapter 10 teaches PyTorch, so Raschka's Appendix A becomes a review.
 - **Géron 14–17 after Raschka:** writing a transformer from scratch first (Raschka) and then using it with Hugging Face (Géron 14–15) sticks better.
 - **KodeKloud in one folder:** all KodeKloud courses sit in `02-kodekloud/`, numbered in the order you take them across stages. Only the beginner course of each DevOps topic is included; the full Linux, Docker and Kubernetes paths are built for DevOps roles.
@@ -65,6 +64,8 @@ Each lesson/chapter folder has `lesson.py` (code along with the source), `exerci
 
 | Source | Link |
 |---|---|
+| Practical Python Programming (Beazley) | https://github.com/dabeaz-course/practical-python |
+| Advanced Python Mastery (Beazley) | https://github.com/dabeaz-course/python-mastery |
 | Real Python learning paths | https://realpython.com/learning-paths/ |
 | KodeKloud | https://learn.kodekloud.com |
 | Géron, Hands-On Machine Learning with Scikit-Learn and PyTorch | https://github.com/ageron/handson-mlp |

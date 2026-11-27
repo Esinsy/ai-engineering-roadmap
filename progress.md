@@ -7,27 +7,23 @@ Marks: `[ ]` not started · `[~]` in progress · `[x]` done · `[-]` skipped (pa
 
 Lesson-level detail lives in each folder's `README.md`. Mark items here at course/path/chapter level.
 
-## Stage 1: Python fundamentals + Linux/shell/Git side lane
+## Stage 1: Python fundamentals (Practical Python) + Linux/shell/Git side lane
 
-### Main lane: Real Python — Python paths (`01-python/real-python/`)
+### Main lane: Practical Python Programming — David Beazley (`01-python/01-practical-python/`)
 
-Python Basics
-- [~] Python Control Flow and Loops — 14 lessons · `python-basics/01-control-flow-and-loops/`
-- [ ] Python Data Structures — 23 lessons · `python-basics/02-data-structures/`
-- [ ] Functions and Scopes — 10 lessons · `python-basics/03-functions-and-scopes/`
+Taught by Claude Code: `teach <lesson>` → exercises in `practice.py` and `Work/` → `check` → `done`. Lesson-level checklist in each section's `README.md`.
 
-Intermediate Python
-- [ ] Perfect Your Python Development Setup — 16 lessons · `intermediate-python/01-development-setup/` (includes Getting Started With Claude Code)
-- [ ] Modules and Packages — 15 lessons · `intermediate-python/02-modules-and-packages/`
-- [ ] Object-Oriented Programming (OOP) — 16 lessons · `intermediate-python/03-object-oriented-programming/`
-- [ ] Files and File Streams — 12 lessons · `intermediate-python/04-files-and-file-streams/`
-- [ ] Exceptions, Logging, and Debugging — 8 lessons · `intermediate-python/05-exceptions-logging-debugging/`
-- [ ] Classic Data Structures and Algorithms — 19 lessons · `intermediate-python/06-classic-data-structures-and-algorithms/`
-- [ ] Important Standard Library Modules — 15 lessons · `intermediate-python/07-standard-library-modules/`
-- [ ] Functional Programming With Python — 13 lessons · `intermediate-python/08-functional-programming/`
-- [ ] Generators and Generator Expressions — 4 lessons · `intermediate-python/09-generators-and-generator-expressions/`
-- [ ] Write More Pythonic Code — 15 lessons · `intermediate-python/10-write-more-pythonic-code/`
-- [ ] Testing and Continuous Integration — 9 lessons · `intermediate-python/11-testing-and-continuous-integration/`
+- [ ] 1. Introduction to Python — 7 lessons, 33 exercises · `01-introduction-to-python/`
+- [ ] 2. Working with Data — 7 lessons, 26 exercises · `02-working-with-data/`
+- [ ] 3. Program Organization — 6 lessons, 18 exercises · `03-program-organization/`
+- [ ] 4. Classes and Objects — 4 lessons, 11 exercises · `04-classes-and-objects/`
+- [ ] 5. The Inner Workings of Python Objects — 2 lessons, 8 exercises · `05-the-inner-workings-of-python-objects/`
+- [ ] 6. Generators — 4 lessons, 15 exercises · `06-generators/`
+- [ ] 7. A Few Advanced Topics — 5 lessons, 11 exercises · `07-a-few-advanced-topics/`
+- [ ] 8. Testing, Logging, and Debugging — 3 lessons, 4 exercises · `08-testing-logging-and-debugging/`
+- [ ] 9. Packages — 3 lessons, 5 exercises · `09-packages/`
+
+Real Python's Python Basics / Intermediate / Advanced paths (`01-python/real-python/`) are now reference material only: open a lesson there when you want more depth on a topic. Earlier work: Control Flow and Loops started (`real-python/python-basics/01-control-flow-and-loops/`).
 
 ### Side lane (run in parallel)
 
@@ -115,16 +111,19 @@ Book: `04-llm/02-llms-from-scratch/`
 - [ ] Chapter 19: Reinforcement Learning
 - [ ] Appendix E (Géron): State-Space Models · Appendix F: Other Popular NN Architectures
 
-## Stage 7: Advanced Python (whenever work needs it)
+## Stage 7: Advanced Python Mastery — David Beazley (`01-python/02-python-mastery/`)
 
-`01-python/real-python/advanced-python/`
-- [ ] Concurrency and Async Programming — 9 lessons · `01-concurrency-and-async/`
-- [ ] Database Access With Python — 9 lessons · `02-database-access/`
-- [ ] Python Metaprogramming — 8 lessons · `03-metaprogramming/`
-- [ ] Network Programming and Security — 4 lessons · optional
-- [ ] Create Graphical User Interfaces (GUI) — 12 lessons · optional
-- [ ] Understand CPython — 8 lessons · optional
-- [ ] Ace Your Python Coding Interview — 8 lessons · `07-coding-interview/`
+Start any time after Stage 2; it deepens how Python itself works (objects, descriptors, decorators, metaclasses, generators, coroutines, packages). Same teacher loop.
+
+- [ ] 1. Python Review — 6 exercises · `01-python-review/` (optional if Practical Python is done)
+- [ ] 2. Idiomatic Data Handling — 6 exercises · `02-idiomatic-data-handling/`
+- [ ] 3. Classes and Objects — 8 exercises · `03-classes-and-objects/`
+- [ ] 4. Inside Python Objects — 4 exercises · `04-inside-python-objects/`
+- [ ] 5. Functions, Errors, and Testing — 6 exercises · `05-functions-errors-and-testing/`
+- [ ] 6. Working with Code — 5 exercises · `06-working-with-code/`
+- [ ] 7. Metaprogramming — 6 exercises · `07-metaprogramming/`
+- [ ] 8. Iterators, Generators, and Coroutines — 6 exercises · `08-iterators-generators-and-coroutines/`
+- [ ] 9. Modules and Packages — 4 exercises · `09-modules-and-packages/`
 
 ## Where I got stuck
 

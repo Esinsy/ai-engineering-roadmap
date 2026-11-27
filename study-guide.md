@@ -6,7 +6,7 @@ This file is about *how* to study. *What* to study is in `progress.md`; details 
 
 Each step builds on the previous one. Skip one and you get stuck on the next.
 
-1. **The Python language** (`01-python/`, Real Python Basics → Intermediate): control flow, data structures, functions, OOP, modules, debugging, testing.
+1. **The Python language** (`01-python/01-practical-python/`, Beazley's Practical Python taught by Claude Code): data, functions, modules, classes, the object model, generators, decorators, testing, packages. Later, Advanced Python Mastery (`01-python/02-python-mastery/`) goes deeper.
 2. **Python for data** (`01-python/real-python/data-science/`): pandas, NumPy, matplotlib, statistics.
 3. **Classical ML** (`03-machine-learning/`, Géron Chapters 1–9): scikit-learn, an end-to-end project, classification, trees, ensembles, dimensionality reduction, clustering.
 4. **Deep learning** (Géron Chapters 10–13): PyTorch, training deep nets, CNNs, RNNs.
@@ -22,13 +22,13 @@ Two lanes run alongside:
 
 | Stage | Main source | Alongside |
 | --- | --- | --- |
-| 1. Python | RP Python Basics → Intermediate | Claude 101 · KodeKloud Linux Basics, Shell Scripts, Git |
+| 1. Python | Practical Python (Beazley), taught by Claude Code | Claude 101 · KodeKloud Linux Basics, Shell Scripts, Git |
 | 2. Python for data | RP Data Science Core Skills | Claude Code 101 · KodeKloud Claude Code For Beginners (1–4) · RP CLAUDE.md · KodeKloud Docker · EDA project |
 | 3. Classical ML | Géron 1–9, Appendix C | Agent Skills · Subagents |
 | 4. Deep learning | Géron 10–13, Appendix A | Karpathy · Prompt Engineering · KodeKloud CC (5–6) · Loop Engineering · Claude Code in Action |
 | 5. LLM from scratch | Raschka setup, Appendix A, 1–7, Appendices D/E/B | RP and Academy Claude API · Academy and KodeKloud MCP |
 | 6. Advanced DL + agents | Géron 14–19, Appendices B/D/E/F | AI Agents Fundamentals · plugins, headless · Kubernetes (optional) · portfolio project |
-| 7. Advanced Python | RP Advanced Python | as needed |
+| 7. Advanced Python | Advanced Python Mastery (Beazley), taught by Claude Code | any time after Stage 2 |
 
 ## 3. The lesson loop (VS Code + Claude Code)
 
@@ -42,6 +42,15 @@ Screen layout: the source on the left in the browser (Real Python, KodeKloud, Ac
 6. **Summarize:** 3 bullets in your own words in `notes.md`.
 7. **Test:** `Quiz me with 3 questions on this lesson.`
 8. **Save:** `Update the README and progress.md, suggest a commit message.` You make the commit.
+
+### Python with Claude Code as teacher (Practical Python, Python Mastery)
+
+1. `teach 1.3` → Claude explains the lesson in depth (Turkish), with examples and check questions. Answer them.
+2. Claude writes the tasks and `assert` checks into the lesson's `practice.py`, plus harder extra exercises.
+3. Solve them; course program files go in `Work/` (or `work/` in Mastery). Stuck → `hint`.
+4. `check` after each exercise; `done` at the end of the lesson (quiz, README, `progress.md`, commit).
+
+The course text stays in `_reference-repo/` if you want to read it yourself; solutions too — only after a real attempt.
 
 ### How the `.py` lesson files work
 

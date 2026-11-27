@@ -16,7 +16,7 @@ My self-study path: Python → data science → machine learning → LLMs → Cl
 
 | Folder | Contents |
 | --- | --- |
-| `01-python/real-python/` | Real Python: Python Basics, Intermediate, Advanced, Data Science Core Skills |
+| `01-python/` | Practical Python and Advanced Python Mastery (Beazley, taught by Claude Code); Real Python data science + reference |
 | `02-kodekloud/` | All KodeKloud courses in study order: Linux, Shell, Git, Claude Code, Docker, Prompt Engineering, Loop Engineering, MCP, AI Agents, Kubernetes |
 | `03-machine-learning/hands-on-ml/` | Géron, *Hands-On Machine Learning with Scikit-Learn and PyTorch* |
 | `04-llm/` | LLM foundations and Raschka, *Build a Large Language Model (From Scratch)* |

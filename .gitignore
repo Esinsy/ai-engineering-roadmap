@@ -13,3 +13,5 @@ _reference-repo/
 *.pt
 *.safetensors
 .env
+# Python Mastery course data (large, copied from the reference repo)
+01-python/02-python-mastery/work/Data/
