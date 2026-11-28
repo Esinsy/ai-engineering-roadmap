@@ -105,6 +105,8 @@ Each lesson/chapter folder has `notes.md`, `lesson.py` (code along with the sour
 
 ## Environment
 
+- On this Mac the plain `code` command opens Cursor, not VS Code. To open a file in VS Code from the terminal use `"/Applications/Visual Studio Code.app/Contents/Resources/app/bin/code" -r <file>`.
+
 - The Python virtual environment is in `.venv`. Use it before running code.
 - Packages are in `requirements.txt`. Ask me before adding a package; if we add one, update `requirements.txt` too.
 - API keys live in `.env`, which is ignored by git. Never write a key into code.

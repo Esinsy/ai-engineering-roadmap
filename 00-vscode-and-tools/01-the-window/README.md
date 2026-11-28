@@ -7,8 +7,8 @@ Status: In progress
 ## Steps
 
 - [x] What VS Code is (an editor + tools around it) and what a *folder / workspace* is; open `ai-learning` with File → Open Folder and File → Open Recent
-- [ ] Title bar and the search/command box at the top centre
-- [ ] Activity Bar (left column): every icon one by one — Explorer, Search, Source Control, Run and Debug, Remote Explorer, Extensions, Testing, Containers, Claude — and what each opens
+- [x] Title bar and the search/command box at the top centre
+- [x] Activity Bar (left column): every icon one by one — Explorer, Search, Source Control, Run and Debug, Remote Explorer, Extensions, Testing, Containers, Claude — and what each opens
 - [ ] Primary Side Bar: show/hide it (View → Appearance, or Cmd+B), resize it by dragging its edge
 - [ ] Editor area: where files open
 - [ ] Panel (bottom): Problems, Output, Debug Console, Terminal, Ports tabs; show/hide (Cmd+J), maximise, move it to the side
