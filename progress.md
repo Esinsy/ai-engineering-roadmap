@@ -7,13 +7,25 @@ Marks: `[ ]` not started · `[~]` in progress · `[x]` done · `[-]` skipped (pa
 
 Lesson-level detail lives in each folder's `README.md`. Mark items here at course/path/chapter level.
 
+## Stage 0: VS Code and tools (`00-vscode-and-tools/`)
+
+Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
+
+- [ ] `01-vscode-tour/` — 0.1 VS Code tour
+- [ ] `02-terminal-basics/` — 0.2 The terminal
+- [ ] `03-running-python/` — 0.3 Four ways to run Python
+- [ ] `04-python-extension/` — 0.4 The Python extension
+- [ ] `05-git-in-vscode/` — 0.5 Git inside VS Code
+- [ ] `06-claude-code/` — 0.6 Claude Code in VS Code
+- [ ] `07-course-workflow/` — 0.7 How a lesson works
+
 ## Stage 1: Python fundamentals (Practical Python) + Linux/shell/Git side lane
 
 ### Main lane: Practical Python Programming — David Beazley (`01-python/01-practical-python/`)
 
 Taught by Claude Code: `teach <lesson>` → exercises in `practice.py` and `Work/` → `check` → `done`. Lesson-level checklist in each section's `README.md`.
 
-- [ ] 1. Introduction to Python — 7 lessons, 33 exercises · `01-introduction-to-python/`
+- [~] 1. Introduction to Python — 7 lessons, 33 exercises · `01-introduction-to-python/`
 - [ ] 2. Working with Data — 7 lessons, 26 exercises · `02-working-with-data/`
 - [ ] 3. Program Organization — 6 lessons, 18 exercises · `03-program-organization/`
 - [ ] 4. Classes and Objects — 4 lessons, 11 exercises · `04-classes-and-objects/`

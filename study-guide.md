@@ -2,6 +2,10 @@
 
 This file is about *how* to study. *What* to study is in `progress.md`; details and the folder tree are in `learning-plan.md`.
 
+## 0. First: VS Code and tools
+
+If VS Code is new to you, do Stage 0 first (`00-vscode-and-tools/`, `teach 0.1` in Claude Code). Claude teaches with the Feynman technique: a simple picture with an everyday analogy, then hands-on one step at a time, then you explain it back, then the precise version.
+
 ## 1. Why this order?
 
 Each step builds on the previous one. Skip one and you get stuck on the next.
@@ -45,8 +49,8 @@ Screen layout: the source on the left in the browser (KodeKloud, Academy or a bo
 
 ### Python with Claude Code as teacher (Practical Python, Python Mastery, Data Science Handbook)
 
-1. `teach 1.3` (or `next`) → Claude shows where you are (📍 course › section › lesson), writes the lesson's Turkish translation plus teacher's notes to `lesson.md` (for the Data Science Handbook: an original Turkish lesson, since the book can't be translated), and tells you to read it.
-2. Claude writes `practice.py`: the book's exercises in Turkish, extra exercises, a small application and written questions, with `assert` checks.
+1. `teach 1.3` (or `next`) → Claude shows where you are (📍 course › section › lesson), writes the lesson's Turkish translation plus teacher's notes to `lesson.tr.md` (local only, ignored by git; for the Data Science Handbook an original Turkish lesson, since the book can't be translated), and tells you to read it.
+2. Claude writes `practice.py` in English: the book's exercises, extra exercises, a small application and written questions, with `assert` checks. You answer and code in English; this is what goes to GitHub.
 3. Solve them; course program files go in `Work/` (or `work/` in Mastery). Stuck → `hint`.
 4. `check` after each exercise; `done` at the end of the lesson (quiz, README, `progress.md`, commit).
 

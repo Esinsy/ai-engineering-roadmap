@@ -15,3 +15,5 @@ _reference-repo/
 .env
 # Python Mastery course data (large, copied from the reference repo)
 01-python/02-python-mastery/work/Data/
+# Turkish lesson files (local study notes, not published)
+*.tr.md

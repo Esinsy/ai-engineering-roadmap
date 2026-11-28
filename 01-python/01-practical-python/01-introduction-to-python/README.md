@@ -2,11 +2,11 @@
 
 Practical Python Programming by David Beazley — https://github.com/dabeaz-course/practical-python (CC BY-SA 4.0)
 
-Status: Not started
+Status: In progress
 
 ## Lessons
 
-- [ ] `01-python/` — 1.1 Python (4 exercises)
+- [~] `01-python/` — 1.1 Python (4 exercises)
   - [ ] Exercise 1.1: Using Python as a Calculator
   - [ ] Exercise 1.2: Getting help
   - [ ] Exercise 1.3: Cutting and Pasting

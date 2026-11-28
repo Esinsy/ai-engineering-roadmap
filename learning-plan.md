@@ -8,6 +8,7 @@ The plan is split by topic, not by week. The order is a suggestion; tracking liv
 
 ```
 ai-learning/
+├── 00-vscode-and-tools/       Stage 0 · 7 hands-on lessons: VS Code, terminal, running Python, Python extension, Git, Claude Code, course workflow
 ├── 01-python/
 │   ├── 01-practical-python/    Beazley · 9 sections · 41 lessons · ~130 exercises (main Python course)
 │   ├── 02-python-mastery/      Beazley · 9 sections · 51 exercises (advanced)
@@ -41,6 +42,7 @@ In the Beazley Python courses each lesson folder has `practice.py` (tasks and te
 
 | Stage | Main lane | Side lane (Claude/tools) | Outcome |
 |---|---|---|---|
+| 0. VS Code and tools | `00-vscode-and-tools/`, taught hands-on by Claude Code | — | Comfortable in VS Code, terminal and Claude Code |
 | 1. Python fundamentals | Practical Python (Beazley), taught by Claude Code | Claude 101, Linux Basics, Shell Scripts, Git | Comfortable Python, terminal and git |
 | 2. Python for data | Python Data Science Handbook: NumPy, pandas, Matplotlib (taught by Claude Code) | Claude Code 101, KodeKloud CC for Beginners (1–4), lab 01–02, KodeKloud Docker | EDA project on GitHub, in a container |
 | 3. Classical ML | Géron Chapters 1–9 (+ prerequisites, Appendix C) | Agent Skills, Subagents, lab 03–04 | Your own skill and subagent |

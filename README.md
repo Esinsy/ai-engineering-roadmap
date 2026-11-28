@@ -10,12 +10,13 @@ My self-study path: Python → data science → machine learning → LLMs → Cl
    python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
    ```
    Pick `.venv` as the Python interpreter (`Cmd+Shift+P` → Python: Select Interpreter) and, when you first run a `# %%` cell, as the kernel.
-3. **Open Claude Code** and type: `What's next?`
+3. **Open Claude Code** and type: `What's next?` If you're new to VS Code, start with `teach 0.1`.
 
 ## Folders
 
 | Folder | Contents |
 | --- | --- |
+| `00-vscode-and-tools/` | Stage 0: VS Code, terminal, running Python, Python extension, Git, Claude Code — taught hands-on by Claude Code |
 | `01-python/` | Practical Python, Advanced Python Mastery (Beazley) and Python Data Science Handbook (VanderPlas), all taught by Claude Code |
 | `02-kodekloud/` | All KodeKloud courses in study order: Linux, Shell, Git, Claude Code, Docker, Prompt Engineering, Loop Engineering, MCP, AI Agents, Kubernetes |
 | `03-machine-learning/hands-on-ml/` | Géron, *Hands-On Machine Learning with Scikit-Learn and PyTorch* |
