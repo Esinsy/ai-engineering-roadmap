@@ -1,4 +1,4 @@
-# 0.6 Claude Code in VS Code
+# 0.11 Claude Code inside VS Code
 
 ## In my own words (3 bullets)
 

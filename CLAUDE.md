@@ -17,7 +17,7 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
 
 ## Stage 0: VS Code and tools (`00-vscode-and-tools/`)
 
-`teach 0.N` teaches lesson 0.N hands-on in VS Code, following the steps in that lesson's `README.md`: one step per message, wait for me to confirm before the next, tick each step in the README as I finish it. No `lesson.tr.md`/`practice.py` here; files I create while practising go to `03-running-python/playground/`. Finish with `done` (quiz, ticks, `notes.md`, `progress.md`, commit message).
+`teach 0.N` teaches lesson 0.N hands-on in VS Code, following the steps in that lesson's `README.md`: one step per message, wait for me to confirm before the next, tick each step in the README as I finish it. Teach **every** step, in depth: what it is, where it is on the screen, every way to do it (button, menu, shortcut — with German-keyboard alternatives), what I should see, and a common mistake. Let me do each step myself before moving on. Files I create while practising go to `08-running-python/playground/`. Finish with `done`: 3-question quiz, ticks, `notes.md`, `progress.md`, commit message, and a Turkish cheat sheet `lesson.tr.md` in the lesson folder (local only) listing every shortcut, button and menu path from the lesson.
 
 ## Golden rule: don't write the solution
 
@@ -88,7 +88,7 @@ Never open `_reference-repo/Solutions/` for me unless I've made a real attempt a
 
 ## Folder layout
 
-- `00-vscode-and-tools/`: Stage 0 lessons 0.1–0.7 (`README.md` steps, `notes.md`).
+- `00-vscode-and-tools/`: Stage 0 lessons 0.1–0.12 (`README.md` steps, `notes.md`, local `lesson.tr.md` cheat sheets).
 - `01-python/01-practical-python/`: main Python course (Beazley). `_reference-repo/` (ignored), `Work/` (program files + `Data/`), `NN-section/NN-lesson/` (`practice.py`, `notes.md`), section `README.md` checklists.
 - `01-python/02-python-mastery/`: advanced Python course (Beazley). `_reference-repo/` (ignored), `work/`, `NN-section/exN-M/` (`practice.py`, `notes.md`).
 - `01-python/03-python-data-science-handbook/`: NumPy, pandas, Matplotlib (VanderPlas). `_reference-repo/` (ignored; book notebooks and data), `NN-chapter/NN-section/` (`practice.py`, `notes.md`). The book's text is CC BY-NC-ND: explain it in your own words and write original exercises; never copy its text into the repo.

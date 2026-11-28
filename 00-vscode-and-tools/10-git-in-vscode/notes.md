@@ -1,4 +1,4 @@
-# 0.2 The terminal
+# 0.10 Git inside VS Code
 
 ## In my own words (3 bullets)
 

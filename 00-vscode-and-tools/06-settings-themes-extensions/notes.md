@@ -1,4 +1,4 @@
-# 0.4 The Python extension
+# 0.6 Settings, themes, extensions and shortcuts
 
 ## In my own words (3 bullets)
 

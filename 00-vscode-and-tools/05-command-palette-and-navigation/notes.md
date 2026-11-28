@@ -1,4 +1,4 @@
-# 0.7 How a lesson works
+# 0.5 Command Palette and moving around
 
 ## In my own words (3 bullets)
 
