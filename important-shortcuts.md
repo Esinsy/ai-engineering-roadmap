@@ -2,6 +2,8 @@
 
 Keys: **Cmd** = ⌘ · **Option** = ⌥ · **Ctrl** = ⌃ · **Shift** = ⇧
 
+German keyboard: `\` = Option+Shift+7 · `|` = Option+7 · `[ ]` = Option+5 / 6 · `{ }` = Option+8 / 9 · `@` = Option+L · `~` = Option+N. When a shortcut needs one of these, use the menu or the button instead. To see or change any shortcut: Code → Preferences → Keyboard Shortcuts.
+
 ## 1. Terminal (zsh — Terminal app and the VS Code terminal)
 
 ### Deleting
@@ -106,8 +108,12 @@ Restart the kernel and clear variables: the **Restart** button in the Interactiv
 
 | Shortcut / command | What it does |
 |---|---|
-| `Cmd+Esc` | Open / focus the Claude Code panel |
+| `Cmd+Esc` | Focus the Claude Code panel — **only when the cursor is inside a file** (click into the code first) |
+| `Shift+Cmd+Esc` | Open Claude Code in a new editor tab — works from anywhere |
+| `Ctrl+Option+F` | Switch focus between the Claude panel and the editor |
+| ✳ icon (top right of the editor, or left Activity Bar) / "✻ Claude Code" in the Status Bar | Open the panel with a click |
 | `Option+K` | Insert an @-mention of the current file or selection into the prompt |
+| `Option+Cmd+K` | Insert an @-mention of the files you selected |
 | `@file` | Mention a file in the prompt (e.g. `@progress.md`) |
 | `Esc` | Stop Claude while it's working |
 | `/clear` | Start a fresh conversation (clears context) |
@@ -132,4 +138,4 @@ Prompts that fit this repo's workflow are in `study-guide.md` (section 4).
 | "Git Graph" in the status bar | Git Graph | Show the commit tree |
 | "Open in Data Wrangler" above a DataFrame | Data Wrangler | Explore a DataFrame as a table |
 
-To see or change any shortcut: `Cmd+K Cmd+S` (Keyboard Shortcuts editor).
+To see or change any shortcut: Code → Preferences → Keyboard Shortcuts (or `Cmd+K`, then `Cmd+S`).

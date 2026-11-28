@@ -4,11 +4,11 @@ Before the Python courses: learn VS Code, the terminal, the four ways to run Pyt
 
 Start with `teach 0.1` in Claude Code. Each lesson's steps are in its `README.md`.
 
-Status: Not started
+Status: In progress
 
 ## Lessons
 
-- [ ] `01-vscode-tour/` — 0.1 VS Code tour
+- [~] `01-vscode-tour/` — 0.1 VS Code tour
 - [ ] `02-terminal-basics/` — 0.2 The terminal
 - [ ] `03-running-python/` — 0.3 Four ways to run Python
 - [ ] `04-python-extension/` — 0.4 The Python extension

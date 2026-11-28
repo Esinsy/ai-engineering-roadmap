@@ -11,7 +11,7 @@ Lesson-level detail lives in each folder's `README.md`. Mark items here at cours
 
 Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
 
-- [ ] `01-vscode-tour/` — 0.1 VS Code tour
+- [~] `01-vscode-tour/` — 0.1 VS Code tour
 - [ ] `02-terminal-basics/` — 0.2 The terminal
 - [ ] `03-running-python/` — 0.3 Four ways to run Python
 - [ ] `04-python-extension/` — 0.4 The Python extension

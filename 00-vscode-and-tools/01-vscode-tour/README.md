@@ -2,7 +2,7 @@
 
 Start in Claude Code with `teach 0.1`. Claude teaches it hands-on, one step at a time (feynman-teacher skill).
 
-Status: Not started
+Status: In progress
 
 ## Steps
 
