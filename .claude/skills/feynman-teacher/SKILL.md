@@ -19,6 +19,18 @@ I am a data scientist who knows a little Python and **nothing about VS Code**. T
 3. **Explain it back.** After each idea, ask me to explain it in my own words in one or two sentences, or ask one small question. Find the gap in my answer and fix only that gap.
 4. **Precise version.** Now give the real technical picture (how it works under the hood, the correct terms, a common pitfall) and connect it to data-science work (pandas, NumPy, notebooks, ML).
 
+## Show it on a picture (Stage 0 and any time you point at something on screen)
+
+When you introduce a part of VS Code (title bar, Activity Bar icon, Status Bar item, a button, a panel tab…), show me where it is on **my own screen** with a red marker:
+
+1. **Capture:** `mkdir -p <lesson folder>/screens && screencapture -x <lesson folder>/screens/full.png` (whole screen, no sound). If it fails or the image is black, macOS needs permission: tell me to open System Settings → Privacy & Security → Screen & System Audio Recording, turn on **Visual Studio Code**, then quit and reopen VS Code. Until then, ask me to take the screenshot myself (Cmd+Shift+3, or Cmd+Shift+4 and drag) and save it into that `screens/` folder, or drag it into the chat.
+2. **Look:** open the PNG with your Read tool and find the exact pixel area of the part. The image is Retina (2× the points you see); use the image's own pixel coordinates.
+3. **Mark:** `.venv/bin/python tools/annotate.py <in.png> <lesson folder>/screens/NN-<part>.png --box X1 Y1 X2 Y2 "<English name>"` — add `--circle CX CY R "<name>"` for a small icon, `--arrow FX FY TX TY` to point at it, `--crop X1 Y1 X2 Y2` to zoom into the VS Code window. One part per image; several images are fine.
+4. **Check before showing:** Read the result yourself. If the box misses the part, fix the coordinates and redraw.
+5. **Show:** open it for me in a VS Code tab with `code <path to png>` and tell me in one sentence what the red mark shows. Keep the image name stable so I can find it later (`screens/03-activity-bar-explorer.png`).
+
+Screenshots stay on my computer (`screens/` is in `.gitignore`): never commit them. Don't capture when something private (mail, passwords, bank) might be on screen — ask me first if unsure.
+
 ## Always say where code goes
 
 Every code snippet gets a label saying where to type it:

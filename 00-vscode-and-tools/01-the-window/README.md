@@ -2,11 +2,11 @@
 
 Start in Claude Code with `teach 0.1`. Claude teaches every step hands-on, one at a time, and waits for you (feynman-teacher skill). At the end it writes a Turkish cheat sheet `lesson.tr.md` here (local only).
 
-Status: Not started
+Status: In progress
 
 ## Steps
 
-- [ ] What VS Code is (an editor + tools around it) and what a *folder / workspace* is; open `ai-learning` with File → Open Folder and File → Open Recent
+- [x] What VS Code is (an editor + tools around it) and what a *folder / workspace* is; open `ai-learning` with File → Open Folder and File → Open Recent
 - [ ] Title bar and the search/command box at the top centre
 - [ ] Activity Bar (left column): every icon one by one — Explorer, Search, Source Control, Run and Debug, Remote Explorer, Extensions, Testing, Containers, Claude — and what each opens
 - [ ] Primary Side Bar: show/hide it (View → Appearance, or Cmd+B), resize it by dragging its edge
