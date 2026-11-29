@@ -1,4 +1,4 @@
-# 0.12 How a course lesson works
+# 0.12 GitHub Copilot
 
 ## In my own words (3 bullets)
 

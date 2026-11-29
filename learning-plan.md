@@ -8,7 +8,7 @@ The plan is split by topic, not by week. The order is a suggestion; tracking liv
 
 ```
 ai-learning/
-├── 00-vscode-and-tools/       Stage 0 · 12 hands-on lessons: window, files, tabs, editing, navigation, settings, terminal, running Python, Python extension, Git, Claude Code, course workflow
+├── 00-vscode-and-tools/       Stage 0 · 14 hands-on lessons: window, files, tabs, editing, navigation, settings, terminal, running Python, Python extension, Git, GitHub, Copilot, Claude Code, course workflow
 ├── 01-python/
 │   ├── 01-practical-python/    Beazley · 9 sections · 41 lessons · ~130 exercises (main Python course)
 │   ├── 02-python-mastery/      Beazley · 9 sections · 51 exercises (advanced)

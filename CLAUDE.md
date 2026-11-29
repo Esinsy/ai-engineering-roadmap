@@ -89,7 +89,7 @@ Never open `_reference-repo/Solutions/` for me unless I've made a real attempt a
 
 ## Folder layout
 
-- `00-vscode-and-tools/`: Stage 0 lessons 0.1–0.12 (`README.md` steps, `notes.md`, local `lesson.tr.md` cheat sheets).
+- `00-vscode-and-tools/`: Stage 0 lessons 0.1–0.14 (`README.md` steps, `notes.md`, local `lesson.tr.md` cheat sheets).
 - `01-python/01-practical-python/`: main Python course (Beazley). `_reference-repo/` (ignored), `Work/` (program files + `Data/`), `NN-section/NN-lesson/` (`practice.py`, `notes.md`), section `README.md` checklists.
 - `01-python/02-python-mastery/`: advanced Python course (Beazley). `_reference-repo/` (ignored), `work/`, `NN-section/exN-M/` (`practice.py`, `notes.md`).
 - `01-python/03-python-data-science-handbook/`: NumPy, pandas, Matplotlib (VanderPlas). `_reference-repo/` (ignored; book notebooks and data), `NN-chapter/NN-section/` (`practice.py`, `notes.md`). The book's text is CC BY-NC-ND: explain it in your own words and write original exercises; never copy its text into the repo.

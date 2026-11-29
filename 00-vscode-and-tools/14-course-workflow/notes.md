@@ -1,4 +1,4 @@
-# 0.11 Claude Code inside VS Code
+# 0.14 How a course lesson works
 
 ## In my own words (3 bullets)
 

@@ -12,8 +12,8 @@ Lesson-level detail lives in each folder's `README.md`. Mark items here at cours
 Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
 
 - [x] `01-the-window/` — 0.1 The VS Code window: your desk (10 steps)
-- [~] `02-files-and-explorer/` — 0.2 Files and folders in the Explorer (8 steps)
-- [ ] `03-editor-and-tabs/` — 0.3 The editor, tabs and editor groups (8 steps)
+- [x] `02-files-and-explorer/` — 0.2 Files and folders in the Explorer (8 steps)
+- [~] `03-editor-and-tabs/` — 0.3 The editor, tabs and editor groups (8 steps)
 - [ ] `04-editing-text/` — 0.4 Editing text fast (9 steps)
 - [ ] `05-command-palette-and-navigation/` — 0.5 Command Palette and moving around (5 steps)
 - [ ] `06-settings-themes-extensions/` — 0.6 Settings, themes, extensions and shortcuts (5 steps)
@@ -21,8 +21,10 @@ Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
 - [ ] `08-running-python/` — 0.8 Four ways to run Python (6 steps)
 - [ ] `09-python-extension/` — 0.9 The Python extension in depth (7 steps)
 - [ ] `10-git-in-vscode/` — 0.10 Git inside VS Code (7 steps)
-- [ ] `11-claude-code/` — 0.11 Claude Code inside VS Code (6 steps)
-- [ ] `12-course-workflow/` — 0.12 How a course lesson works (5 steps)
+- [ ] `11-github/` — 0.11 GitHub: what it is, and your repo online (9 steps)
+- [ ] `12-github-copilot/` — 0.12 GitHub Copilot (6 steps)
+- [ ] `13-claude-code/` — 0.13 Claude Code inside VS Code (6 steps)
+- [ ] `14-course-workflow/` — 0.14 How a course lesson works (5 steps)
 
 ## Stage 1: Python fundamentals (Practical Python) + Linux/shell/Git side lane
 

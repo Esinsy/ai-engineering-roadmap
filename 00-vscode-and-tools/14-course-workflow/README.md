@@ -1,6 +1,6 @@
-# 0.12 How a course lesson works
+# 0.14 How a course lesson works
 
-Start in Claude Code with `teach 0.12`. Claude teaches every step hands-on, one at a time, and waits for you (feynman-teacher skill). At the end it writes a Turkish cheat sheet `lesson.tr.md` here (local only).
+Start in Claude Code with `teach 0.14`. Claude teaches every step hands-on, one at a time, and waits for you (feynman-teacher skill). At the end it writes a Turkish cheat sheet `lesson.tr.md` here (local only).
 
 Status: Not started
 
