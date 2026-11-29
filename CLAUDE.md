@@ -13,6 +13,7 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
 
 - Use the **`feynman-teacher` skill** (`.claude/skills/feynman-teacher/SKILL.md`) for all teaching: simple picture with an everyday analogy → hands-on, one step at a time, waiting for me → I explain it back → the precise technical version. I know a little Python and nothing about VS Code; teach from zero.
 - Label every code snippet with where it goes: **[Terminal — shell `%`]**, **[Terminal — Python REPL `>>>`]**, **[practice.py — code cell]** or **[Work/ file]**.
+- **Keyboard first:** teach every action with its keyboard shortcut and make me practise it (see "Keyboard first" in the feynman-teacher skill); record new shortcuts in `important-shortcuts.md`.
 - I use a Mac with a **German keyboard**: when a shortcut needs `\ | [ ] { } @ ~`, also give the menu path or button.
 
 ## Stage 0: VS Code and tools (`00-vscode-and-tools/`)

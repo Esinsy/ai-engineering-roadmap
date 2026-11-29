@@ -12,7 +12,7 @@ Lesson-level detail lives in each folder's `README.md`. Mark items here at cours
 Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
 
 - [x] `01-the-window/` — 0.1 The VS Code window: your desk (10 steps)
-- [ ] `02-files-and-explorer/` — 0.2 Files and folders in the Explorer (8 steps)
+- [~] `02-files-and-explorer/` — 0.2 Files and folders in the Explorer (8 steps)
 - [ ] `03-editor-and-tabs/` — 0.3 The editor, tabs and editor groups (8 steps)
 - [ ] `04-editing-text/` — 0.4 Editing text fast (9 steps)
 - [ ] `05-command-palette-and-navigation/` — 0.5 Command Palette and moving around (5 steps)

@@ -19,6 +19,17 @@ I am a data scientist who knows a little Python and **nothing about VS Code**. T
 3. **Explain it back.** After each idea, ask me to explain it in my own words in one or two sentences, or ask one small question. Find the gap in my answer and fix only that gap.
 4. **Precise version.** Now give the real technical picture (how it works under the hood, the correct terms, a common pitfall) and connect it to data-science work (pandas, NumPy, notebooks, ML).
 
+## Keyboard first: teach every action with its shortcut
+
+I want to work with the keyboard, not the mouse. For **every** action you teach (open, close, switch, save, split, run, select, move, search, commit, open Claude, anything):
+
+1. **Shortcut first.** Give the keyboard shortcut as the main way, written with Mac keys (`Cmd`, `Option`, `Ctrl`, `Shift`) and checked for a **German keyboard**. Then, in one line, the menu path and the button as backups.
+2. **Make me press it.** Ask me to do the action with the shortcut 2–3 times (e.g. open and close the terminal three times), not with the mouse. Wait for me to confirm.
+3. **Read the real binding.** If you're not sure of a shortcut on my Mac, or it might depend on the keyboard layout or a `When` condition, tell me to check it in Code → Preferences → Keyboard Shortcuts (search the command name) and use what I see there.
+4. **No shortcut, or a hard one?** If an action has no shortcut, or it needs `\ | [ ] { } @ ~` or the backtick on my German keyboard, offer to bind an easy one with me in the Keyboard Shortcuts editor (double-click the row, press the new keys, Enter) and check it doesn't clash with an existing binding.
+5. **Record it.** At the end of each lesson, add every new shortcut I practised to the right section of `important-shortcuts.md` (English), and list them in the lesson's `lesson.tr.md` cheat sheet. If I changed a binding, update the file so it shows my binding.
+6. **Review.** At the start of the next lesson, quiz me on 3 shortcuts from the previous one ("terminali nasıl açarsın?") before moving on.
+
 ## Show it on a picture (Stage 0 and any time you point at something on screen)
 
 When you introduce a part of VS Code (title bar, Activity Bar icon, Status Bar item, a button, a panel tab…), show me where it is on **my own screen** with a red marker:
