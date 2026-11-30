@@ -14,7 +14,7 @@ _reference-repo/
 *.safetensors
 .env
 # Python Mastery course data (large, copied from the reference repo)
-01-python/02-python-mastery/work/Data/
+02-python/02-python-mastery/work/Data/
 # Turkish lesson files (local study notes, not published)
 *.tr.md
 # Screenshots taken while learning (local only)
@@ -25,3 +25,51 @@ _books/
 *.epub
 # Platform credentials
 kaggle.json
+
+# --- Secrets and credentials (never commit) ---
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*secret*.json
+.databrickscfg
+.aws/
+.streamlit/secrets.toml
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+
+# --- Data and databases (download from the public source instead) ---
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+*.sqlite3
+**/data/raw/
+**/data/external/
+
+# --- Experiment tracking and model outputs ---
+mlruns/
+mlartifacts/
+wandb/
+lightning_logs/
+checkpoints/
+*.ckpt
+*.onnx
+*.gguf
+*.h5
+
+# --- Tooling noise ---
+*.log
+node_modules/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dbt_packages/
+target/
+logs/

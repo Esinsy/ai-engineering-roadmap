@@ -41,3 +41,7 @@ Then skim the staged diff for copied text (long paragraphs that read like a book
 - Tag at each topic end (`vNN-<topic>`) and a release note listing what was learned and built.
 - Every project: README (Problem → Data → Approach → Results → Business summary → How to run → What I learned → Next steps), tests, ruff + pre-commit, CI badge, one-command setup, demo link when available.
 - Keep the profile README and pinned repos up to date at each topic end.
+
+## Local pre-commit hook
+
+`.git/hooks/pre-commit` (local, not versioned) blocks PDFs/EPUBs, `_books/`, `*.tr.md`, `screens/`, Parquet/DuckDB/SQLite files, `.env`, keys, Terraform state, files over 5 MB, and anything that looks like an API key or token. If it blocks a commit, explain why and help me unstage (`git restore --staged <file>`); never bypass it with `--no-verify`. If the repo is cloned on a new machine, reinstall the hook from this description.
