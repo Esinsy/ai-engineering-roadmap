@@ -61,16 +61,64 @@ German keyboard: `\` = Option+Shift+7 · `|` = Option+7 · `[ ]` = Option+5 / 6 
 | `Cmd+Shift+F` | Search across all files |
 | `Cmd+Shift+G` | Source Control (git) |
 | `Cmd+Shift+X` | Extensions |
-| `Cmd+\` | Split the editor side by side |
+| `Cmd+\` | Split the editor side by side (German keyboard: `Cmd+Shift+P` → "View: Split Editor", or the Split Editor button) |
 | `Cmd+W` | Close the current tab |
 | `Ctrl+Tab` | Switch between open tabs |
 | `Cmd+K Z` | Zen mode (distraction-free); `Esc Esc` to leave |
+| `Cmd+Shift+O` | Go to a heading / function in the current file (keyboard Outline) |
+| `Cmd+P` + `>` / `:` / `@` / `#` | Quick Open prefixes: command / line / symbol in file / symbol in project |
+| `Cmd+T` | Go to a symbol anywhere in the project |
+| `Shift+F12` | Find all references |
+| `Ctrl+-` / `Ctrl+Shift+-` | Go back / forward to where you were (Go → Back / Forward) |
+| `Shift+Cmd+M` | Problems panel |
+| `F8` / `Shift+F8` | Next / previous problem (use `fn` if the F keys act as media keys) |
+| `Ctrl+Shift+G` | Source Control (only the changed files) |
+
+### Explorer (focus it first with `Cmd+Shift+E`)
+
+| Shortcut | What it does |
+|---|---|
+| `↑` `↓` / `→` `←` | Move / open and close a folder |
+| `Cmd+←` | Collapse all folders |
+| `Enter` | **Rename** (on a Mac, Enter does not open the file); `Esc` cancels |
+| `Space` | Open in a preview tab (italic) and stay in the Explorer |
+| `Cmd+↓` | Open the file and move the cursor into it |
+| `Ctrl+Enter` | Open to the side (split) |
+| `Cmd+Backspace` / `Cmd+Z` | Delete to the Trash / undo |
+| `Cmd+C` or `Cmd+X` → select a folder → `Cmd+V` | Copy / move a file |
+| `Option+Cmd+C` / `Option+Shift+Cmd+C` | Copy absolute / relative path |
+| `Option+Cmd+R` | Reveal in Finder |
+| right-click → New File… / New Folder… | No default shortcut |
+
+### Tabs and editor groups
+
+| Shortcut | What it does |
+|---|---|
+| `Cmd+K` then `Enter` | Keep Editor: turn an italic preview tab into a normal tab |
+| `Option+Cmd+→` / `Option+Cmd+←` | Next / previous tab |
+| `Ctrl+1` … `Ctrl+9` | Go to tab number 1…9 in the current group |
+| `Cmd+1` / `Cmd+2` | Go to editor **group** 1 / 2 (left / right) |
+| `Ctrl+Cmd+→` / `Ctrl+Cmd+←` | Move the tab to the right / left group |
+| `Option+Cmd+T` | Close Others (in the current group; also closes Claude Code if it is there) |
+| `Cmd+K` then `W` | Close All in the current group |
+| `Shift+Cmd+T` | Reopen the last closed tab |
+| `Cmd+S` / `Option+Cmd+S` | Save / Save All |
+| `Cmd+Shift+P` → "File: Toggle Auto Save" | Auto Save on / off |
+| `Cmd+Shift+P` → "File: Revert File" | Throw away unsaved changes |
+| `Shift+Cmd+.` | Focus the breadcrumbs (path above the file) |
+| `Option+Z` | Word wrap on / off |
+| `Cmd+Shift+P` → "View: Toggle Minimap" | Minimap on / off |
 
 ## 3. VS Code — editing code
 
 | Shortcut | What it does |
 |---|---|
-| `Cmd+/` | Comment / uncomment the line or selection |
+| `Option+←/→` · `Cmd+←/→` · `Cmd+↑/↓` | Move by word · to line start/end · to file start/end (add `Shift` to select) |
+| `Cmd+L` | Select the whole line (again = add the next line) |
+| `Ctrl+Shift+Cmd+→` | Expand the selection (word → quotes → brackets …) |
+| `Cmd+C` / `Cmd+X` with nothing selected | Copy / cut the whole line |
+| `Tab` / `Shift+Tab` | Indent / outdent |
+| `Cmd+/` | Comment / uncomment the line or selection (German keyboard: `Cmd+Shift+7`, or Edit → Toggle Line Comment) |
 | `Option+↑` / `Option+↓` | Move the line up / down |
 | `Shift+Option+↑` / `Shift+Option+↓` | Duplicate the line up / down |
 | `Cmd+Shift+K` | Delete the line |
@@ -78,6 +126,7 @@ German keyboard: `\` = Option+Shift+7 · `|` = Option+7 · `[ ]` = Option+5 / 6 
 | `Cmd+D` | Select the next occurrence of the current word (multi-edit) |
 | `Cmd+Shift+L` | Select all occurrences of the current word |
 | `Option + click` | Add another cursor |
+| `Option+Cmd+↓` / `Option+Cmd+↑` | Add a cursor on the line below / above (`Esc` = back to one cursor) |
 | `F2` | Rename a variable everywhere |
 | `F12` | Go to definition |
 | `Option+F12` | Peek definition without leaving the file |
@@ -85,6 +134,9 @@ German keyboard: `\` = Option+Shift+7 · `|` = Option+7 · `[ ]` = Option+5 / 6 
 | `Ctrl+Space` | Show auto-complete suggestions |
 | `Shift+Option+F` | Format the document |
 | `Cmd+F` / `Cmd+Option+F` | Find / find and replace |
+| `Option+Cmd+Enter` | Replace all (in the replace box) |
+| `Option+Cmd+C` / `W` / `R` | Find options: match case / whole word / regex |
+| `Shift+Cmd+F` / `Shift+Cmd+H` | Search / replace across all files (`…` → files to include / exclude) |
 | `Ctrl+G` | Go to line number |
 | `Cmd+Z` / `Cmd+Shift+Z` | Undo / redo |
 

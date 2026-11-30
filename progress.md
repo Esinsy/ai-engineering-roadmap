@@ -13,9 +13,9 @@ Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
 
 - [x] `01-the-window/` — 0.1 The VS Code window: your desk (10 steps)
 - [x] `02-files-and-explorer/` — 0.2 Files and folders in the Explorer (8 steps)
-- [~] `03-editor-and-tabs/` — 0.3 The editor, tabs and editor groups (8 steps)
-- [ ] `04-editing-text/` — 0.4 Editing text fast (9 steps)
-- [ ] `05-command-palette-and-navigation/` — 0.5 Command Palette and moving around (5 steps)
+- [x] `03-editor-and-tabs/` — 0.3 The editor, tabs and editor groups (8 steps)
+- [x] `04-editing-text/` — 0.4 Editing text fast (9 steps)
+- [x] `05-command-palette-and-navigation/` — 0.5 Command Palette and moving around (5 steps)
 - [ ] `06-settings-themes-extensions/` — 0.6 Settings, themes, extensions and shortcuts (5 steps)
 - [ ] `07-terminal-panel/` — 0.7 The terminal inside VS Code (8 steps)
 - [ ] `08-running-python/` — 0.8 Four ways to run Python (6 steps)

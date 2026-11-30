@@ -2,7 +2,7 @@
 
 Start in Claude Code with `teach 0.3`. Claude teaches every step hands-on, one at a time, and waits for you (feynman-teacher skill). At the end it writes a Turkish cheat sheet `lesson.tr.md` here (local only).
 
-Status: In progress
+Status: Done
 
 ## Steps
 
@@ -11,6 +11,6 @@ Status: In progress
 - [x] Switch tabs: Ctrl+Tab, Cmd+Option+→/←, Ctrl+1…9; open editors list
 - [x] Close: Cmd+W, Close Others, Close All; reopen a closed tab (Shift+Cmd+T)
 - [x] Split the editor (Split Editor button, Option+click in Explorer, drag a tab); move focus between groups (Cmd+1, Cmd+2); move a tab to the other group
-- [ ] Breadcrumbs (path above the file) and the minimap (right edge)
-- [ ] Word wrap (View → Word Wrap / Option+Z), line numbers, Go to Line (Ctrl+G)
-- [ ] Markdown preview: Cmd+Shift+V (in place), Cmd+K then V (to the side)
+- [x] Breadcrumbs (path above the file) and the minimap (right edge)
+- [x] Word wrap (View → Word Wrap / Option+Z), line numbers, Go to Line (Ctrl+G)
+- [x] Markdown preview: Cmd+Shift+V (in place), Cmd+K then V (to the side)
