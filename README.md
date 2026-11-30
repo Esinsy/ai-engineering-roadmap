@@ -72,4 +72,4 @@ python3 -m venv .venv && source .venv/bin/activate && pip install -r requirement
 
 ## About me
 
-Data scientist and data engineer with 9 years in industrial AI, predictive maintenance and customer analytics, now building toward LLMOps and AI engineering. [GitHub](https://github.com/Esinsy) · [LinkedIn](https://www.linkedin.com/in/esinscomak/)
+Data scientist and data engineer with 9 years in industrial AI, predictive maintenance and customer analytics, now building toward LLMOps and AI engineering. [GitHub](https://github.com/Esinsy) · [LinkedIn](https://www.linkedin.com/in/esinscomak/) · [ORCID](https://orcid.org/0009-0008-7007-6496)
