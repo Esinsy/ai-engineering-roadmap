@@ -10,7 +10,7 @@ Status: Not started
 
 ## Lessons
 
-- [ ] streaming + Learning Spark 8 Structured Streaming
+- [ ] streaming + Spark Structured Streaming programming guide
 
 ## Files
 

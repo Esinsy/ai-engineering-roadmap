@@ -57,10 +57,20 @@ German keyboard: `\` = Option+Shift+7 · `|` = Option+7 · `[ ]` = Option+5 / 6 
 | `Cmd+B` | Show / hide the sidebar |
 | `Cmd+J` | Show / hide the bottom panel |
 | ``Ctrl+` `` | Open / focus the integrated terminal |
+| `Ctrl+Shift+´` | Same as ``Ctrl+` `` on a German keyboard (´ is the key right of ß): toggle the terminal |
+| `Cmd+↑` / `Cmd+↓` (terminal) | Jump to the previous / next command in a long output |
+| `Cmd+F` (terminal) | Search the terminal output |
+| `Cmd+Click` a path (terminal) | Open that file in the editor |
+| `Option+Click` (terminal) | Move the cursor to the clicked position |
 | `Cmd+Shift+E` | Explorer (files) |
 | `Cmd+Shift+F` | Search across all files |
 | `Cmd+Shift+G` | Source Control (git) |
 | `Cmd+Shift+X` | Extensions |
+| `Cmd+K Cmd+S` | Keyboard Shortcuts editor (read the **When** column to see where a shortcut works) |
+| `Cmd+K Cmd+T` | Pick a color theme (arrows preview, Enter keeps, Esc cancels) |
+| `Shift+Cmd+U` | Output panel: extension logs (pick the source from the dropdown) |
+| `Cmd+Shift+P` → "Reload Window" | Restart VS Code without closing it |
+| `Cmd+Shift+P` → "Open User Settings (JSON)" | Open settings.json |
 | `Cmd+\` | Split the editor side by side (German keyboard: `Cmd+Shift+P` → "View: Split Editor", or the Split Editor button) |
 | `Cmd+W` | Close the current tab |
 | `Ctrl+Tab` | Switch between open tabs |

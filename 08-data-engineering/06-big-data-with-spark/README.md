@@ -4,17 +4,19 @@ Start with `teach 08.6`. Claude teaches each chapter Feynman-style (simple pictu
 
 Status: Not started
 
-**Source:** Learning Spark 1–5, 7, 9
+**Source:** Introduction to pyspark (free book) + Spark docs
 
 **You learn:** PySpark, Parquet, lakehouse tables
 
 ## Lessons
 
-- [ ] basics
-- [ ] Spark SQL
-- [ ] data sources
-- [ ] performance
-- [ ] Delta Lake
+- [ ] Spark basics and the SparkSession (Introduction to pyspark ch. Spark, DataFrames)
+- [ ] Columns, transformations, SQL on DataFrames
+- [ ] Importing and exporting data (Parquet, CSV)
+- [ ] Strings, dates and window functions
+- [ ] Spark SQL and performance tuning (Spark docs)
+- [ ] Delta Lake tables (Delta Lake docs)
+- [ ] Practice at scale in Databricks Free Edition
 
 ## Files
 
