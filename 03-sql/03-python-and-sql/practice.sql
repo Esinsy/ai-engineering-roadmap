@@ -1,0 +1,2 @@
+-- 03.3 Python + SQL — practice
+-- Queries are added during `teach 03.3`. Run with DuckDB.

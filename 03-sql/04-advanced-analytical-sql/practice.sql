@@ -1,0 +1,2 @@
+-- 03.4 Advanced analytical SQL — practice
+-- Queries are added during `teach 03.4`. Run with DuckDB.

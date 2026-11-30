@@ -8,3 +8,11 @@ Status: Not started
 
 - [ ] `anthropic-academy/` — Anthropic's official courses
 - [ ] `claude-code-lab/` — The lab where you apply what you learn
+
+## Also in this folder
+
+- [`readings.md`](readings.md)
+- [`practice.md`](practice.md)
+- [`projects.md`](projects.md)
+
+Book PDFs go in `_books/` (git-ignored).
