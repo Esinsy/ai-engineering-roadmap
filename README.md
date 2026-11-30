@@ -2,7 +2,7 @@
 
 ![status](https://img.shields.io/badge/status-active-brightgreen) ![focus](https://img.shields.io/badge/focus-DS%20%C2%B7%20MLOps%20%C2%B7%20LLMOps-blue) ![method](https://img.shields.io/badge/method-Feynman%20%2B%20Claude%20Code-orange)
 
-A public, structured learning journey by a data scientist with ~10 years of industry experience, deepening into **production ML, data engineering and AI/LLM engineering**. Every topic is studied from a primary book or open-source course, practiced hands-on, tested with interview-style problems, and closed with a portfolio project.
+A public, structured learning journey by a data scientist and data engineer with 9 years of industry experience (industrial AI, predictive maintenance, MLOps), deepening into **production ML, data engineering and AI/LLM engineering**. Every topic is studied from a primary book or open-source course, practiced hands-on, tested with interview-style problems, and closed with a portfolio project.
 
 ## How I learn
 
@@ -72,4 +72,4 @@ python3 -m venv .venv && source .venv/bin/activate && pip install -r requirement
 
 ## About me
 
-Data scientist with ~10 years of experience in machine learning, deep learning and NLP, building toward end-to-end ML and AI engineering. [GitHub](https://github.com/Esinsy)
+Data scientist and data engineer with 9 years in industrial AI, predictive maintenance and customer analytics, now building toward LLMOps and AI engineering. [GitHub](https://github.com/Esinsy) · [LinkedIn](https://www.linkedin.com/in/esinscomak/)
