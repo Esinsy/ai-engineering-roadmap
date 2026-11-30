@@ -48,12 +48,23 @@ Detailed progress: [`progress.md`](progress.md) · Full plan: [`learning-plan.md
 | Folder | Contents |
 | --- | --- |
 | `00-vscode-and-tools/` | Hands-on lessons: editor, terminal, Python, Git, GitHub, Claude Code |
-| `01-python/` | Practical Python, Python Mastery, Python Data Science Handbook |
-| `02-kodekloud/` | Hands-on labs (Linux, Docker, AWS, …) |
-| `03-machine-learning/` | Machine learning (Géron) |
-| `04-llm/` | LLM foundations (Raschka) |
-| `05-claude/` | Claude Code lab |
-| `06-projects/` | Projects |
+| `01-linux-shell-git/` | Linux, shell scripting, Git, GitHub in depth |
+| `02-python/` | Practical Python, Python Mastery, Python Data Science Handbook |
+| `03-sql/` | SQL with DuckDB on public data |
+| `04-statistics-and-causal/` | Statistics and causal inference |
+| `05-machine-learning/` | Classical ML (ISLP, Géron ch. 1–9) |
+| `06-time-series/` | Forecasting (FPP) |
+| `07-docker-and-kubernetes/` | Containers |
+| `08-data-engineering/` | Pipelines, warehousing, Spark, orchestration |
+| `09-mlops-and-ml-system-design/` | ML system design, MLOps |
+| `10-aws/` | AWS for data and ML |
+| `11-deep-learning-and-nlp/` | Deep learning and NLP (Géron ch. 10–19, UDL) |
+| `12-llm-foundations/` | LLMs from scratch (Raschka) |
+| `13-llm-applications/` | Prompting, RAG, tools, agents, MCP |
+| `14-llmops/` | Evaluation, monitoring, cost |
+| `15-claude-code/` | Claude Code, Anthropic Academy |
+| `16-portfolio-projects/` | Capstone projects |
+| `interview-practice/` | SQL/Python live coding, concepts, cases, mocks |
 | `tools/` | Small helper scripts |
 
 Each lesson folder: `practice.py` (exercises and my solutions, `# %%` cells), `notes.md` (key ideas, errors and fixes).
@@ -67,7 +78,7 @@ python3 -m venv .venv && source .venv/bin/activate && pip install -r requirement
 ## Content and licenses
 
 - My code in this repository is under the [MIT License](LICENSE); my notes are under CC BY 4.0.
-- Exercises adapted from David Beazley's *Practical Python* and *Python Mastery* are restated in my own words and remain under the courses' [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. The sample data in `01-python/01-practical-python/Work/Data/` comes from *Practical Python* (CC BY-SA 4.0).
+- Exercises adapted from David Beazley's *Practical Python* and *Python Mastery* are restated in my own words and remain under the courses' [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. The sample data in `02-python/01-practical-python/Work/Data/` comes from *Practical Python* (CC BY-SA 4.0).
 - No book text, book translations, paid course material or platform question text is published here; sources are credited and linked.
 
 ## About me

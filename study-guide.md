@@ -10,17 +10,17 @@ If VS Code is new to you, do Stage 0 first (`00-vscode-and-tools/`, `teach 0.1` 
 
 Each step builds on the previous one. Skip one and you get stuck on the next.
 
-1. **The Python language** (`01-python/01-practical-python/`, Beazley's Practical Python taught by Claude Code): data, functions, modules, classes, the object model, generators, decorators, testing, packages. Later, Advanced Python Mastery (`01-python/02-python-mastery/`) goes deeper.
-2. **Python for data** (`01-python/03-python-data-science-handbook/`, VanderPlas's Python Data Science Handbook taught by Claude Code): NumPy, pandas, Matplotlib, Seaborn.
-3. **Classical ML** (`03-machine-learning/`, Géron Chapters 1–9): scikit-learn, an end-to-end project, classification, trees, ensembles, dimensionality reduction, clustering.
+1. **The Python language** (`02-python/01-practical-python/`, Beazley's Practical Python taught by Claude Code): data, functions, modules, classes, the object model, generators, decorators, testing, packages. Later, Advanced Python Mastery (`02-python/02-python-mastery/`) goes deeper.
+2. **Python for data** (`02-python/03-python-data-science-handbook/`, VanderPlas's Python Data Science Handbook taught by Claude Code): NumPy, pandas, Matplotlib, Seaborn.
+3. **Classical ML** (`05-machine-learning/`, Géron Chapters 1–9): scikit-learn, an end-to-end project, classification, trees, ensembles, dimensionality reduction, clustering.
 4. **Deep learning** (Géron Chapters 10–13): PyTorch, training deep nets, CNNs, RNNs.
-5. **LLMs from the inside** (`04-llm/`, Raschka): tokenizer, attention, GPT, pretraining, fine-tuning, LoRA.
+5. **LLMs from the inside** (`12-llm-foundations/`, Raschka): tokenizer, attention, GPT, pretraining, fine-tuning, LoRA.
 6. **Advanced deep learning** (Géron Chapters 14–19): transformers with Hugging Face, speed-ups, generative models, RL.
-7. **Using LLMs** (`05-claude/`: Claude API, MCP, agents, evals): building and measuring a real product. This is where the Data Scientist–PM role gets its edge.
+7. **Using LLMs** (`15-claude-code/`: Claude API, MCP, agents, evals): building and measuring a real product. This is where the Data Scientist–PM role gets its edge.
 
 Two lanes run alongside:
-- **KodeKloud** (`02-kodekloud/`): Linux, shell and git first, then Docker; Claude Code, prompt engineering, MCP, agent and (optionally) Kubernetes courses as their stage comes up.
-- **Claude Code** (`05-claude/`): in each stage you learn one feature and apply it to your own project in `claude-code-lab/`.
+- **KodeKloud** (`kodekloud-*/` folders inside each topic): Linux, shell and git first, then Docker; Claude Code, prompt engineering, MCP, agent and (optionally) Kubernetes courses as their stage comes up.
+- **Claude Code** (`15-claude-code/`): in each stage you learn one feature and apply it to your own project in `claude-code-lab/`.
 
 ## 2. Source order (summary)
 
@@ -65,8 +65,8 @@ For lessons about code that must run as a script or module (a module or package,
 ### Differences by source
 
 - **Books (Géron, Raschka):** read the section first, then write the code yourself without opening the repo's notebooks. When stuck, look at the reference repo (`_reference-repo/`, ignored by git). End-of-chapter exercises go into `exercise.py`. Raschka's `bonus/` folders are optional; Appendix C (solutions) only after your own attempt.
-- **KodeKloud (`02-kodekloud/`):** watch a lesson, then solve its lab; the lab is the core, not the video. A topic isn't done until you've solved its lab. After each lab, write the important commands and what each one does (one line each) in the module's `practice.md`; this becomes your own cheat sheet. Try them in your own Mac terminal too. In `notes.md`, don't transcribe the video; write 3 bullets answering "why?" (e.g. how is a container different from a VM?). After the Docker course, write a `Dockerfile` for your EDA project.
-- **Claude courses:** each section's `notes.md` lists its lessons. Apply the feature you learned the same day in the matching task in `05-claude/claude-code-lab/`. In the API and MCP courses, write code in `lesson.py`.
+- **KodeKloud (`kodekloud-*/` folders):** watch a lesson, then solve its lab; the lab is the core, not the video. A topic isn't done until you've solved its lab. After each lab, write the important commands and what each one does (one line each) in the module's `practice.md`; this becomes your own cheat sheet. Try them in your own Mac terminal too. In `notes.md`, don't transcribe the video; write 3 bullets answering "why?" (e.g. how is a container different from a VM?). After the Docker course, write a `Dockerfile` for your EDA project.
+- **Claude courses:** each section's `notes.md` lists its lessons. Apply the feature you learned the same day in the matching task in `15-claude-code/claude-code-lab/`. In the API and MCP courses, write code in `lesson.py`.
 
 ## 4. Ready-made prompts for Claude Code
 

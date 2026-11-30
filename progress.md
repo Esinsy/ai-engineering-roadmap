@@ -16,7 +16,7 @@ Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
 - [x] `03-editor-and-tabs/` — 0.3 The editor, tabs and editor groups (8 steps)
 - [x] `04-editing-text/` — 0.4 Editing text fast (9 steps)
 - [x] `05-command-palette-and-navigation/` — 0.5 Command Palette and moving around (5 steps)
-- [ ] `06-settings-themes-extensions/` — 0.6 Settings, themes, extensions and shortcuts (5 steps)
+- [~] `06-settings-themes-extensions/` — 0.6 Settings, themes, extensions and shortcuts (5 steps)
 - [ ] `07-terminal-panel/` — 0.7 The terminal inside VS Code (8 steps)
 - [ ] `08-running-python/` — 0.8 Four ways to run Python (6 steps)
 - [ ] `09-python-extension/` — 0.9 The Python extension in depth (7 steps)
@@ -28,7 +28,7 @@ Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
 
 ## Stage 1: Python fundamentals (Practical Python) + Linux/shell/Git side lane
 
-### Main lane: Practical Python Programming — David Beazley (`01-python/01-practical-python/`)
+### Main lane: Practical Python Programming — David Beazley (`02-python/01-practical-python/`)
 
 Taught by Claude Code: `teach <lesson>` → exercises in `practice.py` and `Work/` → `check` → `done`. Lesson-level checklist in each section's `README.md`.
 
@@ -42,16 +42,16 @@ Taught by Claude Code: `teach <lesson>` → exercises in `practice.py` and `Work
 - [ ] 8. Testing, Logging, and Debugging — 3 lessons, 4 exercises · `08-testing-logging-and-debugging/`
 - [ ] 9. Packages — 3 lessons, 5 exercises · `09-packages/`
 
-Earlier work (before switching to Practical Python): `01-python/01-practical-python/Work/early-practice/`.
+Earlier work (before switching to Practical Python): `02-python/01-practical-python/Work/early-practice/`.
 
 ### Side lane (run in parallel)
 
-- [ ] Claude 101 — Anthropic Academy · `05-claude/anthropic-academy/01-claude-101/`
-- [ ] Learning Linux Basics Course & Labs — KodeKloud · `02-kodekloud/01-linux-basics/`
-- [ ] Shell Scripts for Beginners — KodeKloud · `02-kodekloud/02-shell-scripts-for-beginners/`
-- [ ] GIT for Beginners — KodeKloud · `02-kodekloud/03-git-for-beginners/`
+- [ ] Claude 101 — Anthropic Academy · `15-claude-code/anthropic-academy/01-claude-101/`
+- [ ] Learning Linux Basics Course & Labs — KodeKloud · `01-linux-shell-git/kodekloud-linux-basics/`
+- [ ] Shell Scripts for Beginners — KodeKloud · `01-linux-shell-git/kodekloud-shell-scripts/`
+- [ ] GIT for Beginners — KodeKloud · `01-linux-shell-git/kodekloud-git/`
 
-### GitHub in depth (`07-github-in-depth/`) — after GIT for Beginners
+### GitHub in depth (`01-linux-shell-git/github-in-depth/`) — after GIT for Beginners
 
 Theory + practice, `teach G.1` … Each lesson uses your real repo plus a GitHub Skills exercise (private, delete after).
 
@@ -67,20 +67,20 @@ Theory + practice, `teach G.1` … Each lesson uses your real repo plus a GitHub
 
 ## Stage 2: Python for data (NumPy, pandas, Matplotlib) + Claude Code basics + Docker
 
-- [ ] Python Data Science Handbook — 2. NumPy (9 sections) · `01-python/03-python-data-science-handbook/02-numpy/`
-- [ ] Python Data Science Handbook — 3. Pandas (12 sections) · `01-python/03-python-data-science-handbook/03-pandas/`
-- [ ] Python Data Science Handbook — 4. Matplotlib and Seaborn (13 sections) · `01-python/03-python-data-science-handbook/04-matplotlib-and-seaborn/`
-- [ ] Python Data Science Handbook — 1. Jupyter and IPython (optional; 1.6–1.7 recommended) · `01-python/03-python-data-science-handbook/01-jupyter-and-ipython/`
-- [ ] Claude Code 101 — Anthropic Academy · `05-claude/anthropic-academy/02-claude-code-101/`
-- [ ] Claude Code For Beginners: Introduction → Working with Claude Code (modules 1–3) — KodeKloud · `02-kodekloud/04-claude-code-for-beginners/`
-- [ ] Lab: CLAUDE.md and permission modes · `05-claude/claude-code-lab/01-claude-md/`, `02-permissions-and-plan-mode/`
-- [ ] Claude Code For Beginners: Code Review (module 4) — KodeKloud · `02-kodekloud/04-claude-code-for-beginners/`
-- [ ] Docker Training Course for the Absolute Beginner — KodeKloud · `02-kodekloud/05-docker-for-the-absolute-beginner/`
-- [ ] Mini project: end-to-end EDA (with a `Dockerfile`) · `06-projects/01-eda-project/`
+- [ ] Python Data Science Handbook — 2. NumPy (9 sections) · `02-python/03-python-data-science-handbook/02-numpy/`
+- [ ] Python Data Science Handbook — 3. Pandas (12 sections) · `02-python/03-python-data-science-handbook/03-pandas/`
+- [ ] Python Data Science Handbook — 4. Matplotlib and Seaborn (13 sections) · `02-python/03-python-data-science-handbook/04-matplotlib-and-seaborn/`
+- [ ] Python Data Science Handbook — 1. Jupyter and IPython (optional; 1.6–1.7 recommended) · `02-python/03-python-data-science-handbook/01-jupyter-and-ipython/`
+- [ ] Claude Code 101 — Anthropic Academy · `15-claude-code/anthropic-academy/02-claude-code-101/`
+- [ ] Claude Code For Beginners: Introduction → Working with Claude Code (modules 1–3) — KodeKloud · `15-claude-code/kodekloud-claude-code/`
+- [ ] Lab: CLAUDE.md and permission modes · `15-claude-code/claude-code-lab/01-claude-md/`, `02-permissions-and-plan-mode/`
+- [ ] Claude Code For Beginners: Code Review (module 4) — KodeKloud · `15-claude-code/kodekloud-claude-code/`
+- [ ] Docker Training Course for the Absolute Beginner — KodeKloud · `07-docker-and-kubernetes/kodekloud-docker/`
+- [ ] Mini project: end-to-end EDA (with a `Dockerfile`) · `16-portfolio-projects/01-eda-project/`
 
 ## Stage 3: Classical ML (Géron Chapters 1–9) + skills and subagents
 
-Book: `03-machine-learning/hands-on-ml/`
+Book: `05-machine-learning/hands-on-ml/`
 - [ ] Prerequisites (NumPy, Matplotlib, Pandas, linear algebra, calculus) — as needed · `00-prerequisites/`
 - [ ] Chapter 1: The Machine Learning Landscape
 - [ ] Chapter 2: End-to-End Machine Learning Project
@@ -94,34 +94,34 @@ Book: `03-machine-learning/hands-on-ml/`
 - [ ] Chapter 8: Unsupervised Learning Techniques
 - [ ] Appendix C: Support Vector Machines (can also follow Chapter 5)
 - [ ] Chapter 9: Introduction to Artificial Neural Networks
-- [ ] Python Data Science Handbook — 5. Machine Learning (optional second view on Géron 1–9) · `01-python/03-python-data-science-handbook/05-machine-learning-with-scikit-learn/`
+- [ ] Python Data Science Handbook — 5. Machine Learning (optional second view on Géron 1–9) · `02-python/03-python-data-science-handbook/05-machine-learning-with-scikit-learn/`
 
 ## Stage 4: Deep learning and PyTorch (Géron 10–13) + LLM foundations + hooks
 
 - [ ] Chapter 10: Building Neural Networks with PyTorch
 - [ ] Appendix A: Autodiff
 - [ ] Chapter 11: Training Deep Neural Networks
-- [ ] Karpathy — Intro to Large Language Models · `04-llm/01-foundations/01-karpathy-intro-to-llms/`
-- [ ] Prompt Engineering 101 — KodeKloud · `02-kodekloud/06-prompt-engineering-101/`
+- [ ] Karpathy — Intro to Large Language Models · `12-llm-foundations/01-foundations/01-karpathy-intro-to-llms/`
+- [ ] Prompt Engineering 101 — KodeKloud · `13-llm-applications/kodekloud-prompt-engineering/`
 - [ ] Chapter 12: Deep Computer Vision Using CNNs
 - [ ] Chapter 13: Processing Sequences Using RNNs and CNNs
-- [ ] Claude Code For Beginners: Security Auditing + Advanced Features (modules 5–6) — KodeKloud · `02-kodekloud/04-claude-code-for-beginners/`
-- [ ] Loop Engineering — KodeKloud · `02-kodekloud/07-loop-engineering/`
-- [ ] Lab: hooks · `05-claude/claude-code-lab/05-hooks/`
-- [ ] Claude Code in Action — Anthropic Academy · `05-claude/anthropic-academy/05-claude-code-in-action/`
+- [ ] Claude Code For Beginners: Security Auditing + Advanced Features (modules 5–6) — KodeKloud · `15-claude-code/kodekloud-claude-code/`
+- [ ] Loop Engineering — KodeKloud · `15-claude-code/kodekloud-loop-engineering/`
+- [ ] Lab: hooks · `15-claude-code/claude-code-lab/05-hooks/`
+- [ ] Claude Code in Action — Anthropic Academy · `15-claude-code/anthropic-academy/05-claude-code-in-action/`
 
 ## Stage 5: Building an LLM from scratch (Raschka) + Claude API + MCP
 
-Book: `04-llm/02-llms-from-scratch/`
+Book: `12-llm-foundations/02-llms-from-scratch/`
 - [ ] Setup
 - [ ] Appendix A: Introduction to PyTorch (go fast after Géron Chapter 10)
 - [ ] Chapter 1: Understanding Large Language Models
 - [ ] Chapter 2: Working with Text Data
 - [ ] Chapter 3: Coding Attention Mechanisms
-- [ ] Building with the Claude API — Anthropic Academy · `05-claude/anthropic-academy/06-building-with-the-claude-api/`
+- [ ] Building with the Claude API — Anthropic Academy · `15-claude-code/anthropic-academy/06-building-with-the-claude-api/`
 - [ ] Chapter 4: Implementing a GPT Model from Scratch
-- [ ] Introduction to Model Context Protocol — Anthropic Academy · `05-claude/anthropic-academy/07-introduction-to-model-context-protocol/`
-- [ ] MCP For Beginners — KodeKloud · `02-kodekloud/08-mcp-for-beginners/` + Lab `06-mcp/`
+- [ ] Introduction to Model Context Protocol — Anthropic Academy · `15-claude-code/anthropic-academy/07-introduction-to-model-context-protocol/`
+- [ ] MCP For Beginners — KodeKloud · `13-llm-applications/kodekloud-mcp/` + Lab `06-mcp/`
 - [ ] Chapter 5: Pretraining on Unlabeled Data
 - [ ] Appendix D: Adding Bells and Whistles to the Training Loop
 - [ ] Chapter 6: Finetuning for Text Classification
@@ -137,19 +137,19 @@ Book: `04-llm/02-llms-from-scratch/`
 - [ ] Chapter 16: Vision and Multimodal Transformers
 - [ ] Chapter 17: Speeding Up Transformers
 - [ ] Appendix B (Géron): Mixed Precision and Quantization
-- [ ] AI Agents Fundamentals — KodeKloud · `02-kodekloud/09-ai-agents-fundamentals/`
-- [ ] Lab: plugins and headless · `05-claude/claude-code-lab/07-plugins/`, `08-headless-and-automation/`
-- [ ] Kubernetes for the Absolute Beginners — KodeKloud (optional) · `02-kodekloud/10-kubernetes-for-the-absolute-beginners/`
-- [ ] Portfolio project (with evals) · `06-projects/02-portfolio-llm-assistant/`
+- [ ] AI Agents Fundamentals — KodeKloud · `13-llm-applications/kodekloud-ai-agents/`
+- [ ] Lab: plugins and headless · `15-claude-code/claude-code-lab/07-plugins/`, `08-headless-and-automation/`
+- [ ] Kubernetes for the Absolute Beginners — KodeKloud (optional) · `07-docker-and-kubernetes/kodekloud-kubernetes/`
+- [ ] Portfolio project (with evals) · `16-portfolio-projects/02-portfolio-llm-assistant/`
 - [ ] Chapter 18: Autoencoders, GANs, and Diffusion Models
 - [ ] Chapter 19: Reinforcement Learning
 - [ ] Appendix E (Géron): State-Space Models · Appendix F: Other Popular NN Architectures
 
-## Stage 7: Advanced Python Mastery — David Beazley (`01-python/02-python-mastery/`)
+## Stage 7: Advanced Python Mastery — David Beazley (`02-python/02-python-mastery/`)
 
 Start any time after Stage 2; it deepens how Python itself works (objects, descriptors, decorators, metaclasses, generators, coroutines, packages). Same teacher loop.
 
-- [ ] 1. Python Review — 6 exercises · `01-python-review/` (optional if Practical Python is done)
+- [ ] 1. Python Review — 6 exercises · `02-python-review/` (optional if Practical Python is done)
 - [ ] 2. Idiomatic Data Handling — 6 exercises · `02-idiomatic-data-handling/`
 - [ ] 3. Classes and Objects — 8 exercises · `03-classes-and-objects/`
 - [ ] 4. Inside Python Objects — 4 exercises · `04-inside-python-objects/`
@@ -166,3 +166,28 @@ Start any time after Stage 2; it deepens how Python itself works (objects, descr
 ## What I learned (1–3 bullets per session)
 
 -
+
+## Topic map (16 topics)
+
+Planned topics get lesson folders when they start. Status: ⚪ planned · 🟡 in progress · ✅ done
+
+| # | Topic | Folder | Status |
+|---|---|---|---|
+| 00 | VS Code and tools | `00-vscode-and-tools/` | 🟡 |
+| 01 | Linux, shell, Git, GitHub | `01-linux-shell-git/` | ⚪ |
+| 02 | Python | `02-python/` | 🟡 |
+| 03 | SQL | `03-sql/` | ⚪ |
+| 04 | Statistics and causal inference | `04-statistics-and-causal/` | ⚪ |
+| 05 | Classical ML | `05-machine-learning/` | ⚪ |
+| 06 | Time series | `06-time-series/` | ⚪ |
+| 07 | Docker and Kubernetes | `07-docker-and-kubernetes/` | ⚪ |
+| 08 | Data engineering | `08-data-engineering/` | ⚪ |
+| 09 | ML system design and MLOps | `09-mlops-and-ml-system-design/` | ⚪ |
+| 10 | AWS | `10-aws/` | ⚪ |
+| 11 | Deep learning and NLP | `11-deep-learning-and-nlp/` | ⚪ |
+| 12 | LLM foundations | `12-llm-foundations/` | ⚪ |
+| 13 | LLM applications | `13-llm-applications/` | ⚪ |
+| 14 | LLMOps | `14-llmops/` | ⚪ |
+| 15 | Claude Code | `15-claude-code/` | ⚪ |
+| 16 | Portfolio projects | `16-portfolio-projects/` | ⚪ |
+| — | Interview practice (runs alongside) | `interview-practice/` | ⚪ |
