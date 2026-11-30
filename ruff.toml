@@ -1,0 +1,5 @@
+# Ruff settings for this study repo.
+[lint]
+# B018 "useless expression": in `# %%` cells a bare name on the last line
+# (e.g. `prices`) is how the Interactive Window shows a value, so it is not useless here.
+extend-ignore = ["B018"]

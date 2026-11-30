@@ -18,8 +18,9 @@ Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
 - [x] `05-command-palette-and-navigation/` — 0.5 Command Palette and moving around (5 steps)
 - [x] `06-settings-themes-extensions/` — 0.6 Settings, themes, extensions and shortcuts (5 steps)
 - [x] `07-terminal-panel/` — 0.7 The terminal inside VS Code (8 steps)
-- [~] `08-running-python/` — 0.8 Four ways to run Python (6 steps)
-- [ ] `09-python-extension/` — 0.9 The Python extension in depth (7 steps)
+- [x] `08-running-python/` — 0.8 Four ways to run Python (6 steps)
+- [~] `09-python-extension/` — 0.9 The Python extension in depth (7 steps)
+  - Paused 2026-12-01 at step 5 (Debugger). Steps 1–4 done. Resume with `teach 0.9`: create `playground/debug_sales.py`, set a breakpoint, F5, then Step Over / Step Into, Variables, Watch, Debug Console.
 - [ ] `10-git-in-vscode/` — 0.10 Git inside VS Code (7 steps)
 - [ ] `11-github/` — 0.11 GitHub: what it is, and your repo online (9 steps)
 - [ ] `12-github-copilot/` — 0.12 GitHub Copilot (6 steps)
