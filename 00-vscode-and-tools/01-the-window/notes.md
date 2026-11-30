@@ -2,7 +2,7 @@
 
 ## In my own words (3 bullets)
 
-- VS Code opens a whole folder (the workspace), not single files. The terminal, Python and `.venv` all start from that folder, so I always open `ai-learning` with File → Open Folder.
+- VS Code opens a whole folder (the workspace), not single files. The terminal, Python and `.venv` all start from that folder, so I always open `ai-engineering-roadmap` with File → Open Folder.
 - The window is a desk: Activity Bar icons on the left open "drawers" in the Primary Side Bar, files open as tabs in the Editor, the Panel at the bottom holds the Terminal and Problems, and the Secondary Side Bar on the right can hold Claude Code.
 - The Status Bar is the dashboard: Git branch (`*` = uncommitted changes), error/warning counts, encoding, line endings, language mode and the Python interpreter. It must say `.venv`, or `import pandas` fails.
 

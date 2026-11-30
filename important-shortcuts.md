@@ -40,7 +40,7 @@ German keyboard: `\` = Option+Shift+7 · `|` = Option+7 · `[ ]` = Option+5 / 6 
 
 | Command | What it does |
 |---|---|
-| `cd ~/Desktop/DE_2026/ai-learning` | Go to the repo |
+| `cd ~/Desktop/DE_2026/ai-engineering-roadmap` | Go to the repo |
 | `source .venv/bin/activate` | Activate the virtual environment (`deactivate` to leave) |
 | `git status` | What changed since the last commit |
 | `git add .` then `git commit -m "message"` | Save a snapshot |

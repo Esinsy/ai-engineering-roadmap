@@ -12,7 +12,7 @@ Give all of this before I start:
 
 1. **Goal** in one sentence, and the real business question behind it (Turkish + English).
 2. **Dataset** link and how to download it (Kaggle CLI with my own token, or a direct link).
-3. **Where:** folder in `ai-learning/` for small projects, or a new repo name for portfolio projects (`<short-descriptive-name>`, English).
+3. **Where:** folder in `ai-engineering-roadmap/` for small projects, or a new repo name for portfolio projects (`<short-descriptive-name>`, English).
 4. **MVP** (smallest working version, 1–3 sessions) and **extensions** (in order).
 5. **Acceptance criteria:** what must run, which metrics, which tests.
 6. **README template:** Problem → Data → Approach → Results (chart + metrics) → Business summary → How to run → What I learned → Next steps.

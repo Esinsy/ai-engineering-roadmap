@@ -51,6 +51,20 @@ Earlier work (before switching to Practical Python): `01-python/01-practical-pyt
 - [ ] Shell Scripts for Beginners — KodeKloud · `02-kodekloud/02-shell-scripts-for-beginners/`
 - [ ] GIT for Beginners — KodeKloud · `02-kodekloud/03-git-for-beginners/`
 
+### GitHub in depth (`07-github-in-depth/`) — after GIT for Beginners
+
+Theory + practice, `teach G.1` … Each lesson uses your real repo plus a GitHub Skills exercise (private, delete after).
+
+- [ ] G.1 How Git talks to GitHub: remotes and sign-in · `01-remotes-and-authentication/`
+- [ ] G.2 Markdown and a README that sells the work · `02-markdown-and-readme/`
+- [ ] G.3 Branches and pull requests · `03-branches-and-pull-requests/`
+- [ ] G.4 Reviewing pull requests · `04-reviewing-pull-requests/`
+- [ ] G.5 Merge conflicts · `05-merge-conflicts/`
+- [ ] G.6 Fixing mistakes and leaked secrets · `06-fixing-history-and-secrets/`
+- [ ] G.7 Issues, milestones and Projects · `07-issues-and-projects/`
+- [ ] G.8 GitHub Actions CI — **only after Practical Python ch. 8 (testing)** · `08-github-actions-ci/`
+- [ ] G.9 Releases, Pages and a professional profile · `09-releases-pages-and-profile/`
+
 ## Stage 2: Python for data (NumPy, pandas, Matplotlib) + Claude Code basics + Docker
 
 - [ ] Python Data Science Handbook — 2. NumPy (9 sections) · `01-python/03-python-data-science-handbook/02-numpy/`

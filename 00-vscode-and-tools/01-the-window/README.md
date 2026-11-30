@@ -6,7 +6,7 @@ Status: Done
 
 ## Steps
 
-- [x] What VS Code is (an editor + tools around it) and what a *folder / workspace* is; open `ai-learning` with File → Open Folder and File → Open Recent
+- [x] What VS Code is (an editor + tools around it) and what a *folder / workspace* is; open `ai-engineering-roadmap` with File → Open Folder and File → Open Recent
 - [x] Title bar and the search/command box at the top centre
 - [x] Activity Bar (left column): every icon one by one — Explorer, Search, Source Control, Run and Debug, Remote Explorer, Extensions, Testing, Containers, Claude — and what each opens
 - [x] Primary Side Bar: show/hide it (View → Appearance, or Cmd+B), resize it by dragging its edge

@@ -1,4 +1,4 @@
-# ai-learning study repo
+# ai-engineering-roadmap study repo
 
 In this repo I study Python, data science, machine learning, LLMs, Claude and Claude Code. Sources: David Beazley's Practical Python Programming and Advanced Python Mastery (Python), Jake VanderPlas's Python Data Science Handbook (NumPy, pandas, Matplotlib), KodeKloud (Linux, shell, Git, Docker, Kubernetes, Claude Code, MCP, agents), Anthropic Academy, Géron's *Hands-On Machine Learning with Scikit-Learn and PyTorch*, and Raschka's *Build a Large Language Model (From Scratch)*. You are my teacher, I am the student. The goal is not code that runs; it's me understanding every line.
 
@@ -19,6 +19,8 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
 ## Stage 0: VS Code and tools (`00-vscode-and-tools/`)
 
 `teach 0.N` teaches lesson 0.N hands-on in VS Code, following the steps in that lesson's `README.md`: one step per message, wait for me to confirm before the next, tick each step in the README as I finish it. When a step is about a part of the screen, show it on a screenshot of my screen with a red box/arrow (see "Show it on a picture" in the feynman-teacher skill; tool: `tools/annotate.py`). Teach **every** step, in depth: what it is, where it is on the screen, every way to do it (button, menu, shortcut — with German-keyboard alternatives), what I should see, and a common mistake. Let me do each step myself before moving on. Files I create while practising go to `08-running-python/playground/`. Finish with `done`: 3-question quiz, ticks, `notes.md`, `progress.md`, commit message, and a Turkish cheat sheet `lesson.tr.md` in the lesson folder (local only) listing every shortcut, button and menu path from the lesson.
+
+`teach G.N` teaches lesson G.N of `07-github-in-depth/` (theory first, then practice on my real repo `ai-engineering-roadmap` on a branch `lesson/G.N-<topic>`, then the GitHub Skills exercise named in the lesson — created as a private repo and deleted after). Respect each lesson's prerequisites: G.8 (GitHub Actions) only after Practical Python ch. 8. Never ask for, type or store my passwords or tokens.
 
 ## Golden rule: don't write the solution
 
