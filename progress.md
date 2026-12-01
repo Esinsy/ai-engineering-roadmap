@@ -7,9 +7,20 @@ Marks: `[ ]` not started · `[~]` in progress · `[x]` done · `[-]` skipped (pa
 
 Lesson-level detail lives in each folder's `README.md`. Mark items here at course/path/chapter level.
 
-## Diagnosed order
+## Order (chosen)
 
-Not diagnosed yet. Run `/diagnose` in Claude Code: a skill map of all topics; the weakest, most job-relevant topics come first (prerequisites still respected). Until then, Stage 1 below applies.
+Strong core first, then the rest. `/teach next` follows this order; I say "bu bölümü geçelim" for anything I already know and it is skipped (`[-]`).
+
+**Phase 1 — core muscles (Python, SQL, statistics, ML) + StrataScratch**
+1. 02 Python — Practical Python → Python Data Science Handbook (NumPy, pandas, Matplotlib). StrataScratch Python/pandas questions after each group (target: 40+).
+2. 03 SQL — basics to window functions and the warehouse project. StrataScratch SQL after each group (target: 100+).
+3. 04 Statistics and causal inference — taught through Python: simulate and compute every idea in `practice.py` before the formula. StrataScratch statistics questions.
+4. 05 Machine learning — taught through Python (scikit-learn, NumPy from scratch). Interview ML coding + concept questions.
+Capstone 1 (warehouse + automation) and the topic projects of 02–05.
+
+**Phase 2 — engineering:** 01 Linux, shell, Git (incl. GitHub in depth) → 06 Time series → 07 Docker → 08 Data engineering → 09 MLOps → 10 AWS.
+
+**Phase 3 — deep learning and LLMs:** 11 → 12 → 13 → 14 → 15, then capstones 3–4.
 
 ## Stage 0: VS Code and tools (`00-vscode-and-tools/`)
 
@@ -30,11 +41,9 @@ Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
 - [x] `13-claude-code/` — 0.13 Claude Code inside VS Code (6 steps)
 - [~] `14-course-workflow/` — 0.14 How a course lesson works (5 steps) — done live in the next Practical Python lesson (`teach 1.1`)
 
-## Stage 1: Topic 02 Python (lane A) + Topic 01 Linux, shell and Git (lane B), in parallel
+## Stage 1: Topic 02 Python (Phase 1). Topic 01 Linux, shell and Git is listed here but done in Phase 2
 
-**Rhythm:** `/teach next` picks lane A. After every 3 lane-A lessons, the next lesson comes from lane B (or whenever I ask, e.g. `/teach 01.1`). Lane B is short sessions; finish 01.1–01.4 before topic 03 SQL ends, and 01.5 + G.1–G.7 before topic 07.
-
-### Lane A (main) — Topic 02 Python: Practical Python, David Beazley (`02-python/01-practical-python/`)
+### Topic 02 Python: Practical Python, David Beazley (`02-python/01-practical-python/`)
 
 Taught by Claude Code: `teach <lesson>` → exercises in `practice.py` and `Work/` → `check` → `done`. Lesson-level checklist in each section's `README.md`.
 
@@ -50,7 +59,7 @@ Taught by Claude Code: `teach <lesson>` → exercises in `practice.py` and `Work
 
 Earlier work (before switching to Practical Python): `02-python/01-practical-python/Work/early-practice/`.
 
-### Lane B — Topic 01 Linux, shell and Git (`01-linux-shell-git/`)
+### Topic 01 Linux, shell and Git (`01-linux-shell-git/`) — Phase 2
 
 The Linux Command Line (Shotts) + Pro Git; KodeKloud labs as extra practice after each group.
 
@@ -187,7 +196,7 @@ Planned topics get lesson folders when they start. Status: ⚪ planned · 🟡 i
 | # | Topic | Folder | Status |
 |---|---|---|---|
 | 00 | VS Code and tools | `00-vscode-and-tools/` | 🟡 |
-| 01 | Linux, shell, Git, GitHub | `01-linux-shell-git/` | 🟡 (lane B) |
+| 01 | Linux, shell, Git, GitHub | `01-linux-shell-git/` | ⚪ (Phase 2) |
 | 02 | Python | `02-python/` | 🟡 |
 | 03 | SQL | `03-sql/` | ⚪ |
 | 04 | Statistics and causal inference | `04-statistics-and-causal/` | ⚪ |
