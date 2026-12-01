@@ -2,7 +2,7 @@
 
 Start in Claude Code with `teach 0.14`. Claude teaches every step hands-on, one at a time, and waits for you (feynman-teacher skill). At the end it writes a Turkish cheat sheet `lesson.tr.md` here (local only).
 
-Status: Not started
+Status: In progress — done live during the next Practical Python lesson
 
 ## Steps
 

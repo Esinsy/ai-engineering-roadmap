@@ -66,6 +66,9 @@ German keyboard: `\` = Option+Shift+7 · `|` = Option+7 · `[ ]` = Option+5 / 6 
 | `Cmd+Shift+F` | Search across all files |
 | `Cmd+Shift+G` | Source Control (git) |
 | `Cmd+Shift+X` | Extensions |
+| `Cmd+.` | Quick Fix (read the option before pressing Enter) |
+| `Shift+Option+F` | Format Document (Ruff) |
+| `F9` / `F5` / `F10` / `F11` / `Shift+F5` | Debugger: breakpoint / start-continue / step over / step into / stop (add `fn` on a MacBook) |
 | `Cmd+K Cmd+S` | Keyboard Shortcuts editor (read the **When** column to see where a shortcut works) |
 | `Cmd+K Cmd+T` | Pick a color theme (arrows preview, Enter keeps, Esc cancels) |
 | `Shift+Cmd+U` | Output panel: extension logs (pick the source from the dropdown) |
