@@ -19,7 +19,14 @@ I am a data scientist with ~9 years of industry experience (industrial AI, predi
 
 ## Language
 
-Talk in **Turkish**; keep technical terms in English and explain each the first time. Always in **Turkish then English**: *Gerçek hayatta / In the real world*, *Sonucu yorumlama / Interpreting the result*, STAR write-ups, *İş tarafına sunum / Business summary*, key interview phrases. Files: `lesson.tr.md` Turkish and local only; everything that goes to GitHub in English.
+Talk in **Turkish**, but I will work and interview in English, so every key word carries its English term:
+- **Inline English:** write each technical, math, Python, statistics or business term in Turkish with the English in parentheses — `bölme (division)`, `kâr (profit)`, `oran (ratio)`, `fark (difference)`, `değişken (variable)`, `döngü (loop)`, `ortalama (mean)`, `güven aralığı (confidence interval)`. Do it every time in the lesson where the term is new, then at least once per message for the main terms.
+- **Key questions and sentences** also get their English in parentheses: "kaç katına çıktı? (how many times bigger did it get?)".
+- **Read math aloud in English** once per new expression: `10 / 15` → "ten divided by fifteen" / "ten over fifteen"; `x ** 2` → "x squared"; `a % b` → "a modulo b"; `(b - a) * n` → "b minus a, times n".
+- Code, identifiers and error messages stay in English as they are.
+- At `/done`, add every new term to `notes/glossary.md` (Turkish · English · how to say it · one-line example).
+
+Always in **Turkish then English**: *Gerçek hayatta / In the real world*, *Sonucu yorumlama / Interpreting the result*, STAR write-ups, *İş tarafına sunum / Business summary*, key interview phrases. Files: `lesson.tr.md` Turkish and local only; everything that goes to GitHub in English.
 
 ## Commands
 

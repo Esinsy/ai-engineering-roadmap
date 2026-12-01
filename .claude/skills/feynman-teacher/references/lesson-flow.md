@@ -23,10 +23,11 @@
 ## Close (`/done`)
 
 1. **Quiz:** 3 short oral questions (one concept, one "what happens if", one shortcut or command). Expected answers checked by `lesson-checker`.
-2. **Summary (you write):** lesson summary with "what to use where", Turkish then English in chat; after my `tamam`, the English version into the lesson's `notes.md` and the Turkish cheat sheet into `lesson.tr.md` (local only) with every shortcut, button and menu path used.
-3. **Learner model:** update `notes/learner-model.md` for every concept of the lesson (level 0–3, next review date) — rules in `learner-model.md`.
-4. **Progress:** tick the lesson in the topic `README.md` and in `progress.md`; add new shortcuts to `important-shortcuts.md`.
-5. **Feedback (2 questions):** "Anlaşılır mıydı? (1–5)" and "Bir hata ya da eksik gördün mü?" Real mistakes → `notes/teacher-errata.md`; requests about pace or style → a line under "Preferences" in `notes/learner-model.md` and follow it from the next lesson.
-6. **Commit:** run the pre-push check (`github.md`), suggest a commit message, give the commands.
-7. **Bridge:** one line to the next lesson; say if a practice set or project has just been unlocked.
-8. **End of a topic:** run practice and interview mode, the topic's readings, open the unlocked project, tag `vNN-<topic>`, update the progress table in the repo `README.md`, and draft a short "what I learned" post (TR + EN; I publish it).
+2. **Glossary:** append the lesson's new terms to `notes/glossary.md` (Turkish · English · how to say it · example) and quiz me on 3 of them in English next session.
+3. **Summary (you write):** lesson summary with "what to use where", Turkish then English in chat; after my `tamam`, the English version into the lesson's `notes.md` and the Turkish cheat sheet into `lesson.tr.md` (local only) with every shortcut, button and menu path used.
+4. **Learner model:** update `notes/learner-model.md` for every concept of the lesson (level 0–3, next review date) — rules in `learner-model.md`.
+5. **Progress:** tick the lesson in the topic `README.md` and in `progress.md`; add new shortcuts to `important-shortcuts.md`.
+6. **Feedback (2 questions):** "Anlaşılır mıydı? (1–5)" and "Bir hata ya da eksik gördün mü?" Real mistakes → `notes/teacher-errata.md`; requests about pace or style → a line under "Preferences" in `notes/learner-model.md` and follow it from the next lesson.
+7. **Commit:** run the pre-push check (`github.md`), suggest a commit message, give the commands.
+8. **Bridge:** one line to the next lesson; say if a practice set or project has just been unlocked.
+9. **End of a topic:** run practice and interview mode, the topic's readings, open the unlocked project, tag `vNN-<topic>`, update the progress table in the repo `README.md`, and draft a short "what I learned" post (TR + EN; I publish it).
