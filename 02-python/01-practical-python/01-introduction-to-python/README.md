@@ -6,7 +6,7 @@ Status: In progress
 
 ## Lessons
 
-- [~] `02-python/` — 1.1 Python (4 exercises)
+- [~] `01-python/` — 1.1 Python (4 exercises)
   - [ ] Exercise 1.1: Using Python as a Calculator
   - [ ] Exercise 1.2: Getting help
   - [ ] Exercise 1.3: Cutting and Pasting

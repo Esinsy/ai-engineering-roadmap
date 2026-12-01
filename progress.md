@@ -7,6 +7,10 @@ Marks: `[ ]` not started · `[~]` in progress · `[x]` done · `[-]` skipped (pa
 
 Lesson-level detail lives in each folder's `README.md`. Mark items here at course/path/chapter level.
 
+## Diagnosed order
+
+Not diagnosed yet. Run `/diagnose` in Claude Code: a skill map of all topics; the weakest, most job-relevant topics come first (prerequisites still respected). Until then, Stage 1 below applies.
+
 ## Stage 0: VS Code and tools (`00-vscode-and-tools/`)
 
 Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
@@ -26,9 +30,11 @@ Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
 - [x] `13-claude-code/` — 0.13 Claude Code inside VS Code (6 steps)
 - [~] `14-course-workflow/` — 0.14 How a course lesson works (5 steps) — done live in the next Practical Python lesson (`teach 1.1`)
 
-## Stage 1: Python fundamentals (Practical Python) + Linux/shell/Git side lane
+## Stage 1: Topic 02 Python (lane A) + Topic 01 Linux, shell and Git (lane B), in parallel
 
-### Main lane: Practical Python Programming — David Beazley (`02-python/01-practical-python/`)
+**Rhythm:** `/teach next` picks lane A. After every 3 lane-A lessons, the next lesson comes from lane B (or whenever I ask, e.g. `/teach 01.1`). Lane B is short sessions; finish 01.1–01.4 before topic 03 SQL ends, and 01.5 + G.1–G.7 before topic 07.
+
+### Lane A (main) — Topic 02 Python: Practical Python, David Beazley (`02-python/01-practical-python/`)
 
 Taught by Claude Code: `teach <lesson>` → exercises in `practice.py` and `Work/` → `check` → `done`. Lesson-level checklist in each section's `README.md`.
 
@@ -44,14 +50,21 @@ Taught by Claude Code: `teach <lesson>` → exercises in `practice.py` and `Work
 
 Earlier work (before switching to Practical Python): `02-python/01-practical-python/Work/early-practice/`.
 
-### Side lane (run in parallel)
+### Lane B — Topic 01 Linux, shell and Git (`01-linux-shell-git/`)
+
+The Linux Command Line (Shotts) + Pro Git; KodeKloud labs as extra practice after each group.
+
+- [ ] 01.1 Learning the shell — TLCL ch. 1–10 · `01-learning-the-shell/` (lab: KodeKloud Linux Basics)
+- [ ] 01.2 Configuration and environment — TLCL ch. 11–13 · `02-configuration-and-environment/`
+- [ ] 01.3 Common tasks and tools — TLCL ch. 14, 16–21 · `03-common-tasks-and-tools/`
+- [ ] 01.4 Writing shell scripts — TLCL ch. 24–35 · `04-writing-shell-scripts/` (lab: KodeKloud Shell Scripts)
+- [ ] 01.5 Git in depth — Pro Git ch. 1–3, 6 · `05-pro-git/` (lab: KodeKloud GIT for Beginners)
+
+### Side lane
 
 - [ ] Claude 101 — Anthropic Academy · `15-claude-code/anthropic-academy/01-claude-101/`
-- [ ] Learning Linux Basics Course & Labs — KodeKloud · `01-linux-shell-git/kodekloud-linux-basics/`
-- [ ] Shell Scripts for Beginners — KodeKloud · `01-linux-shell-git/kodekloud-shell-scripts/`
-- [ ] GIT for Beginners — KodeKloud · `01-linux-shell-git/kodekloud-git/`
 
-### GitHub in depth (`01-linux-shell-git/github-in-depth/`) — after GIT for Beginners
+### GitHub in depth (`01-linux-shell-git/github-in-depth/`) — after 01.5 (lane B)
 
 Theory + practice, `teach G.1` … Each lesson uses your real repo plus a GitHub Skills exercise (private, delete after).
 
@@ -174,7 +187,7 @@ Planned topics get lesson folders when they start. Status: ⚪ planned · 🟡 i
 | # | Topic | Folder | Status |
 |---|---|---|---|
 | 00 | VS Code and tools | `00-vscode-and-tools/` | 🟡 |
-| 01 | Linux, shell, Git, GitHub | `01-linux-shell-git/` | ⚪ |
+| 01 | Linux, shell, Git, GitHub | `01-linux-shell-git/` | 🟡 (lane B) |
 | 02 | Python | `02-python/` | 🟡 |
 | 03 | SQL | `03-sql/` | ⚪ |
 | 04 | Statistics and causal inference | `04-statistics-and-causal/` | ⚪ |
