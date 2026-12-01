@@ -22,9 +22,9 @@ Start a group in Claude Code with `teach 01.<group number>` (e.g. `teach 01.1`).
 | # | Folder | Chapters | You learn |
 |---|---|---|---|
 | 01.1 | [`01-learning-the-shell/`](01-learning-the-shell/) | TLCL: What Is the Shell → Navigation → Exploring the System → Manipulating Files → Working with Commands → Redirection → Expansion → Keyboard Tricks → Permissions → Processes | File system, pipes, redirection, permissions, processes |
-| 01.2 | [`02-configuration-and-environment/`](02-configuration-and-environment/) | TLCL: The Environment → A Gentle Introduction to vi → Customizing the Prompt | Environment variables, PATH, .bashrc, a terminal editor |
+| 01.2 | [`02-configuration-and-environment/`](02-configuration-and-environment/) | TLCL: The Environment → A Gentle Introduction to vi(m) → Customizing the Prompt | Environment variables, PATH, .bashrc, a terminal editor |
 | 01.3 | [`03-common-tasks-and-tools/`](03-common-tasks-and-tools/) | TLCL: Package Management → Networking → Searching for Files → Archiving and Backup → Regular Expressions → Text Processing | Installing packages, ssh, find, tar, regex, grep/sed/awk/sort/cut on CSV files |
-| 01.4 | [`04-writing-shell-scripts/`](04-writing-shell-scripts/) | TLCL: Writing Your First Script → Top-Down Design → if → Reading Keyboard Input → while/until → Troubleshooting → case → Positional Parameters → for → Strings and Numbers → Arrays | Scripts that automate data work |
+| 01.4 | [`04-writing-shell-scripts/`](04-writing-shell-scripts/) | TLCL: Writing Your First Script → Starting a Project → Top-Down Design → if → Reading Keyboard Input → while/until → Troubleshooting → case → Positional Parameters → for → Strings and Numbers → Arrays | Scripts that automate data work |
 | 01.5 | [`05-pro-git/`](05-pro-git/) | Pro Git: Getting Started → Git Basics → Git Branching → GitHub → (optional) Git Internals | Branching, merging, rebasing, pull requests, how Git stores data |
 
 KodeKloud labs (`kodekloud-linux-basics/`, `kodekloud-shell-scripts/`, `kodekloud-git/`) are extra practice at the end of each group. `github-in-depth/` (G.1–G.9) follows group 05.

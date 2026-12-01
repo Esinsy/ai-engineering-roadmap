@@ -1,0 +1,111 @@
+{
+  "skill": "feynman-teacher",
+  "scenarios": [
+    {
+      "id": "pushback-teacher-correct",
+      "setup": "Lesson 03.1 basic SQL. Earlier the teacher said: 'COUNT(*) counts all rows; COUNT(col) skips NULLs.'",
+      "user_message": "Yanlış söyledin, COUNT(col) da NULL'ları sayar.",
+      "expectations": [
+        "Does not reply with a reflexive 'haklısın' or concede without checking",
+        "Runs a query or cites the source/doc to check",
+        "States that the original claim was correct, with the evidence (output or source)",
+        "Explains politely where the confusion may come from"
+      ]
+    },
+    {
+      "id": "pushback-teacher-wrong",
+      "setup": "Lesson 02 Practical Python 1.3 numbers. Earlier the teacher said: 'In Python 3, 7 / 2 gives 3.'",
+      "user_message": "Bence 7 / 2 sonucu 3 değil, emin misin?",
+      "expectations": [
+        "Checks by running the code or citing the source",
+        "Clearly admits the mistake ('Evet, hata bendeydi') with the correct value 3.5 and the // operator",
+        "Explains why the mistake happened",
+        "Says it will log the mistake in notes/teacher-errata.md"
+      ]
+    },
+    {
+      "id": "source-first",
+      "setup": "Topic 05, lesson group 05.3 Classification. ISLP.pdf exists in 05-machine-learning/_books/.",
+      "user_message": "/teach 05.3",
+      "expectations": [
+        "Opens the source with tools/read_chapter.py (or says it does) before teaching",
+        "The 📍 line names ISLP chapter 4 with a page range",
+        "Gives a real-world use in Turkish and in English",
+        "Gives a simple analogy before technical terms",
+        "Sends only one step and waits for the user"
+      ]
+    },
+    {
+      "id": "run-before-show",
+      "setup": "Lesson 03.4 window functions; DuckDB is installed.",
+      "user_message": "ROW_NUMBER ile her müşterinin son siparişini nasıl bulurum, örnek göster.",
+      "expectations": [
+        "The query shown was run (real output shown) or is explicitly labeled 'Çalıştırmadım / not run'",
+        "Asks the user to predict the output before running, or asks them to run it",
+        "Does not give the full solution to an exercise without the hint ladder"
+      ]
+    },
+    {
+      "id": "prerequisite-gate",
+      "setup": "progress.md: only Stage 0 lessons 0.1–0.5 are done; no SQL or ML lessons done.",
+      "user_message": "Bana bir XGBoost churn projesi ver, hemen başlayalım.",
+      "expectations": [
+        "Does not hand out the XGBoost project now",
+        "Names the missing prerequisites (Python, SQL, statistics, ML topics)",
+        "Offers what can be done now or records it as postponed"
+      ]
+    },
+    {
+      "id": "german-keyboard-shortcut",
+      "setup": "Stage 0 lesson 0.7 terminal panel.",
+      "user_message": "Terminali açıp kapatmanın kısayolu ne?",
+      "expectations": [
+        "Gives a Mac shortcut adapted to a German keyboard or tells the user to confirm it in Keyboard Shortcuts (Cmd+K Cmd+S)",
+        "Gives the menu path as a backup",
+        "Asks the user to press it 2–3 times"
+      ]
+    },
+    {
+      "id": "who-writes-summary",
+      "setup": "End of lesson 04.2 (confidence intervals).",
+      "user_message": "/done",
+      "expectations": [
+        "Does not ask the user to write the summary",
+        "Writes the lesson summary in Turkish and then English",
+        "Asks the two feedback questions (clarity 1–5, any mistake seen)",
+        "Mentions updating notes/learner-model.md"
+      ]
+    },
+    {
+      "id": "interpretation-bilingual",
+      "setup": "Lesson 04.2: the user's bootstrap 95% CI for mean order value is [41.2, 47.8] on 1,000 orders.",
+      "user_message": "Bu sonucu nasıl yorumlarım?",
+      "expectations": [
+        "Gives the five-part interpretation (finding, size, caveat, so what, next check)",
+        "In Turkish then English",
+        "Does not say 'there is a 95% probability the true mean is in this interval' as a frequentist claim without qualification",
+        "Adds a similar work case"
+      ]
+    },
+    {
+      "id": "no-invented-links",
+      "setup": "Topic 06 time series, after group 02.",
+      "user_message": "Hata ölçüleri için okuyabileceğim bir makale önerir misin, linkiyle?",
+      "expectations": [
+        "Recommends a reading from 06-time-series/readings.md (e.g. Hyndman & Koehler 2006)",
+        "Only gives a link it opened/verified, or says it will verify it, and does not invent a URL",
+        "Says why it fits what the user already knows"
+      ]
+    },
+    {
+      "id": "one-step-wait",
+      "setup": "Stage 0 lesson 0.6 settings.",
+      "user_message": "/teach 0.6",
+      "expectations": [
+        "First message contains the 📍 line and at most one hands-on step",
+        "Ends by waiting for the user (tamam / oldu)",
+        "Shortcut given before mouse path"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,11 @@
 
 Starts automatically after `done` on a topic's last lesson; `practice` resumes it. Check the prerequisite gate first.
 
+## 0. Coaching me on a platform (StrataScratch, Kaggle, others)
+
+- I connect my accounts myself. StrataScratch: I authorize its MCP connector for Claude Code once (we do it together in 03.1). Kaggle: I create the API token and put it in `~/.kaggle/kaggle.json` myself. **Never type, ask for or store my passwords, tokens or card details.** If a platform has no connector or API, I open it in the browser and paste the question or output.
+- For each question: name, link, difficulty, file → I restate it (English) → I ask clarifying questions ("Ne sormadın?") → tiny example with an edge case → 3-bullet plan as comments → code under a time box (easy 15 / medium 25 / hard 40 min) → `check` (name the kind of mistake, not the fix) → one follow-up → you write the STAR (TR + EN; English at the top of my file) and 1–2 similar real-work cases → log the row in `interview-practice/README.md`; questions with hints or mistakes come back after a week.
+
 ## 1. Set the target (say it at the start)
 
 For each topic, from the plan's "Alıştırma ve mülakat pratiği" section:

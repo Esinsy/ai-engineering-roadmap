@@ -1,0 +1,5518 @@
+{
+ "tlcl": {
+  "title": "The Linux Command Line (Shotts), 25.12A",
+  "type": "pdf",
+  "path": "01-linux-shell-git/_books/TLCL-25.12A.pdf",
+  "pages": 597,
+  "chapter_level": 1,
+  "outline": [
+   {
+    "level": 0,
+    "title": "Introduction",
+    "start": 18,
+    "end": 24
+   },
+   {
+    "level": 1,
+    "title": "Why Use the Command Line?",
+    "start": 19,
+    "end": 19
+   },
+   {
+    "level": 1,
+    "title": "What This Book Is About",
+    "start": 19,
+    "end": 19
+   },
+   {
+    "level": 1,
+    "title": "Who Should Read This Book",
+    "start": 19,
+    "end": 19
+   },
+   {
+    "level": 1,
+    "title": "What's in This Book",
+    "start": 20,
+    "end": 20
+   },
+   {
+    "level": 1,
+    "title": "How To Read This Book",
+    "start": 21,
+    "end": 21
+   },
+   {
+    "level": 2,
+    "title": "Prerequisites",
+    "start": 21,
+    "end": 21
+   },
+   {
+    "level": 1,
+    "title": "What's New in the Seventh Internet Edition",
+    "start": 22,
+    "end": 22
+   },
+   {
+    "level": 1,
+    "title": "Acknowledgments",
+    "start": 22,
+    "end": 22
+   },
+   {
+    "level": 2,
+    "title": "Seventh Internet Edition",
+    "start": 23,
+    "end": 23
+   },
+   {
+    "level": 2,
+    "title": "Previous Editions",
+    "start": 23,
+    "end": 23
+   },
+   {
+    "level": 1,
+    "title": "Your Feedback Is Needed!",
+    "start": 23,
+    "end": 23
+   },
+   {
+    "level": 1,
+    "title": "Further Reading",
+    "start": 24,
+    "end": 24
+   },
+   {
+    "level": 0,
+    "title": "Part 1 – Learning the Shell",
+    "start": 25,
+    "end": 156
+   },
+   {
+    "level": 1,
+    "title": "1 – What Is the Shell?",
+    "start": 26,
+    "end": 30
+   },
+   {
+    "level": 2,
+    "title": "Terminal Emulators",
+    "start": 26,
+    "end": 26
+   },
+   {
+    "level": 2,
+    "title": "Making Your First Keystrokes",
+    "start": 26,
+    "end": 27
+   },
+   {
+    "level": 2,
+    "title": "Try Some Simple Commands",
+    "start": 28,
+    "end": 28
+   },
+   {
+    "level": 2,
+    "title": "Ending a Terminal Session",
+    "start": 29,
+    "end": 29
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 29,
+    "end": 29
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 30,
+    "end": 30
+   },
+   {
+    "level": 1,
+    "title": "2 – Navigation",
+    "start": 31,
+    "end": 36
+   },
+   {
+    "level": 2,
+    "title": "Understanding the Filesystem Tree",
+    "start": 31,
+    "end": 31
+   },
+   {
+    "level": 2,
+    "title": "The Current Working Directory",
+    "start": 31,
+    "end": 31
+   },
+   {
+    "level": 2,
+    "title": "Listing the Contents of a Directory",
+    "start": 32,
+    "end": 32
+   },
+   {
+    "level": 2,
+    "title": "Changing the Current Working Directory",
+    "start": 33,
+    "end": 35
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 36,
+    "end": 36
+   },
+   {
+    "level": 1,
+    "title": "3 – Exploring the System",
+    "start": 37,
+    "end": 49
+   },
+   {
+    "level": 2,
+    "title": "More Fun with ls",
+    "start": 37,
+    "end": 39
+   },
+   {
+    "level": 2,
+    "title": "Determining a File's Type with file",
+    "start": 40,
+    "end": 40
+   },
+   {
+    "level": 2,
+    "title": "Viewing File Contents with less",
+    "start": 41,
+    "end": 42
+   },
+   {
+    "level": 2,
+    "title": "Taking a Guided Tour",
+    "start": 43,
+    "end": 46
+   },
+   {
+    "level": 2,
+    "title": "Symbolic Links",
+    "start": 47,
+    "end": 47
+   },
+   {
+    "level": 2,
+    "title": "Hard Links",
+    "start": 48,
+    "end": 48
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 48,
+    "end": 48
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 49,
+    "end": 49
+   },
+   {
+    "level": 1,
+    "title": "4 – Manipulating Files and Directories",
+    "start": 50,
+    "end": 67
+   },
+   {
+    "level": 2,
+    "title": "Wildcards",
+    "start": 50,
+    "end": 51
+   },
+   {
+    "level": 2,
+    "title": "Dot Files",
+    "start": 52,
+    "end": 52
+   },
+   {
+    "level": 2,
+    "title": "mkdir – Create Directories",
+    "start": 53,
+    "end": 53
+   },
+   {
+    "level": 2,
+    "title": "cp – Copy Files and Directories",
+    "start": 54,
+    "end": 54
+   },
+   {
+    "level": 2,
+    "title": "mv – Move and Rename Files",
+    "start": 55,
+    "end": 56
+   },
+   {
+    "level": 2,
+    "title": "rm – Remove Files and Directories",
+    "start": 57,
+    "end": 57
+   },
+   {
+    "level": 2,
+    "title": "ln – Create Links",
+    "start": 58,
+    "end": 58
+   },
+   {
+    "level": 2,
+    "title": "Let's Build a Playground",
+    "start": 59,
+    "end": 65
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 66,
+    "end": 66
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 67,
+    "end": 67
+   },
+   {
+    "level": 1,
+    "title": "5 – Working with Commands",
+    "start": 68,
+    "end": 79
+   },
+   {
+    "level": 2,
+    "title": "What Exactly Are Commands?",
+    "start": 68,
+    "end": 68
+   },
+   {
+    "level": 2,
+    "title": "Identifying Commands",
+    "start": 69,
+    "end": 69
+   },
+   {
+    "level": 2,
+    "title": "Getting a Command's Documentation",
+    "start": 70,
+    "end": 75
+   },
+   {
+    "level": 2,
+    "title": "Creating Our Own Commands with alias",
+    "start": 76,
+    "end": 77
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 78,
+    "end": 78
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 78,
+    "end": 79
+   },
+   {
+    "level": 1,
+    "title": "6 – Redirection",
+    "start": 80,
+    "end": 94
+   },
+   {
+    "level": 2,
+    "title": "Standard Input, Output, and Error",
+    "start": 80,
+    "end": 80
+   },
+   {
+    "level": 2,
+    "title": "Redirecting Standard Output",
+    "start": 81,
+    "end": 82
+   },
+   {
+    "level": 2,
+    "title": "Group Commands",
+    "start": 83,
+    "end": 83
+   },
+   {
+    "level": 2,
+    "title": "Redirecting Standard Error",
+    "start": 83,
+    "end": 84
+   },
+   {
+    "level": 2,
+    "title": "Redirecting Standard Input",
+    "start": 85,
+    "end": 86
+   },
+   {
+    "level": 2,
+    "title": "Pipelines",
+    "start": 87,
+    "end": 92
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 93,
+    "end": 94
+   },
+   {
+    "level": 1,
+    "title": "7 – Seeing the World as the Shell Sees It",
+    "start": 95,
+    "end": 107
+   },
+   {
+    "level": 2,
+    "title": "Expansion",
+    "start": 95,
+    "end": 101
+   },
+   {
+    "level": 2,
+    "title": "Quoting",
+    "start": 102,
+    "end": 106
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 107,
+    "end": 107
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 107,
+    "end": 107
+   },
+   {
+    "level": 1,
+    "title": "8 – Advanced Keyboard Tricks",
+    "start": 108,
+    "end": 116
+   },
+   {
+    "level": 2,
+    "title": "Command Line Editing",
+    "start": 108,
+    "end": 109
+   },
+   {
+    "level": 2,
+    "title": "Completion",
+    "start": 110,
+    "end": 111
+   },
+   {
+    "level": 2,
+    "title": "Using History",
+    "start": 112,
+    "end": 115
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 116,
+    "end": 116
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 116,
+    "end": 116
+   },
+   {
+    "level": 1,
+    "title": "9 – Permissions",
+    "start": 117,
+    "end": 136
+   },
+   {
+    "level": 2,
+    "title": "Users, Group Members, and Everybody Else",
+    "start": 118,
+    "end": 118
+   },
+   {
+    "level": 2,
+    "title": "Reading, Writing, and Executing",
+    "start": 119,
+    "end": 127
+   },
+   {
+    "level": 2,
+    "title": "Changing Identities",
+    "start": 128,
+    "end": 132
+   },
+   {
+    "level": 2,
+    "title": "Exercising Our Privileges",
+    "start": 133,
+    "end": 134
+   },
+   {
+    "level": 2,
+    "title": "Changing Your Password",
+    "start": 135,
+    "end": 135
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 136,
+    "end": 136
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 136,
+    "end": 136
+   },
+   {
+    "level": 1,
+    "title": "10 – Processes",
+    "start": 137,
+    "end": 156
+   },
+   {
+    "level": 2,
+    "title": "How a Process Works",
+    "start": 137,
+    "end": 137
+   },
+   {
+    "level": 2,
+    "title": "Viewing Processes",
+    "start": 138,
+    "end": 142
+   },
+   {
+    "level": 2,
+    "title": "Controlling Processes",
+    "start": 143,
+    "end": 147
+   },
+   {
+    "level": 2,
+    "title": "Signals",
+    "start": 148,
+    "end": 152
+   },
+   {
+    "level": 2,
+    "title": "Shutting Down the System",
+    "start": 153,
+    "end": 153
+   },
+   {
+    "level": 2,
+    "title": "More Process-Related Commands",
+    "start": 153,
+    "end": 153
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 154,
+    "end": 156
+   },
+   {
+    "level": 0,
+    "title": "Part 2 – Configuration and the Environment",
+    "start": 157,
+    "end": 204
+   },
+   {
+    "level": 1,
+    "title": "11 – The Environment",
+    "start": 158,
+    "end": 173
+   },
+   {
+    "level": 2,
+    "title": "What is Stored in the Environment?",
+    "start": 158,
+    "end": 160
+   },
+   {
+    "level": 2,
+    "title": "How Is the Environment Established?",
+    "start": 161,
+    "end": 166
+   },
+   {
+    "level": 2,
+    "title": "Modifying the Environment",
+    "start": 167,
+    "end": 171
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 172,
+    "end": 172
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 173,
+    "end": 173
+   },
+   {
+    "level": 1,
+    "title": "12 – A Gentle Introduction to vi(m)",
+    "start": 174,
+    "end": 194
+   },
+   {
+    "level": 2,
+    "title": "Why We Should Learn vi",
+    "start": 174,
+    "end": 174
+   },
+   {
+    "level": 2,
+    "title": "A Little Background",
+    "start": 174,
+    "end": 174
+   },
+   {
+    "level": 2,
+    "title": "Starting and Stopping vi",
+    "start": 175,
+    "end": 176
+   },
+   {
+    "level": 2,
+    "title": "Editing Modes",
+    "start": 177,
+    "end": 178
+   },
+   {
+    "level": 2,
+    "title": "Moving the Cursor Around",
+    "start": 179,
+    "end": 179
+   },
+   {
+    "level": 2,
+    "title": "Basic Editing",
+    "start": 180,
+    "end": 184
+   },
+   {
+    "level": 2,
+    "title": "Search-and-Replace",
+    "start": 185,
+    "end": 187
+   },
+   {
+    "level": 2,
+    "title": "Editing Multiple Files",
+    "start": 188,
+    "end": 191
+   },
+   {
+    "level": 2,
+    "title": "Saving Our Work",
+    "start": 192,
+    "end": 192
+   },
+   {
+    "level": 2,
+    "title": "Bash Does vi Too.",
+    "start": 193,
+    "end": 193
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 194,
+    "end": 194
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 194,
+    "end": 194
+   },
+   {
+    "level": 1,
+    "title": "13 – Customizing the Prompt",
+    "start": 195,
+    "end": 204
+   },
+   {
+    "level": 2,
+    "title": "Anatomy of a Prompt",
+    "start": 195,
+    "end": 196
+   },
+   {
+    "level": 2,
+    "title": "Trying Some Alternative Prompt Designs",
+    "start": 197,
+    "end": 197
+   },
+   {
+    "level": 2,
+    "title": "Adding Color",
+    "start": 198,
+    "end": 200
+   },
+   {
+    "level": 2,
+    "title": "Moving the Cursor",
+    "start": 201,
+    "end": 201
+   },
+   {
+    "level": 2,
+    "title": "Saving the Prompt",
+    "start": 202,
+    "end": 202
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 203,
+    "end": 203
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 203,
+    "end": 204
+   },
+   {
+    "level": 0,
+    "title": "Part 3 – Common Tasks and Essential Tools",
+    "start": 205,
+    "end": 404
+   },
+   {
+    "level": 1,
+    "title": "14 – Package Management",
+    "start": 206,
+    "end": 216
+   },
+   {
+    "level": 2,
+    "title": "Packaging Systems",
+    "start": 206,
+    "end": 206
+   },
+   {
+    "level": 2,
+    "title": "How a Package System Works",
+    "start": 207,
+    "end": 208
+   },
+   {
+    "level": 2,
+    "title": "Common Package Management Tasks",
+    "start": 209,
+    "end": 214
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 215,
+    "end": 215
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 216,
+    "end": 216
+   },
+   {
+    "level": 1,
+    "title": "15 – Storage Media",
+    "start": 217,
+    "end": 239
+   },
+   {
+    "level": 2,
+    "title": "Mounting and Unmounting Storage Devices",
+    "start": 217,
+    "end": 226
+   },
+   {
+    "level": 2,
+    "title": "Creating New Filesystems",
+    "start": 227,
+    "end": 232
+   },
+   {
+    "level": 2,
+    "title": "Testing and Repairing Filesystems",
+    "start": 233,
+    "end": 233
+   },
+   {
+    "level": 2,
+    "title": "Moving Data Directly to and from Devices",
+    "start": 234,
+    "end": 234
+   },
+   {
+    "level": 2,
+    "title": "Creating CD-ROM Images",
+    "start": 235,
+    "end": 235
+   },
+   {
+    "level": 2,
+    "title": "Writing CD-ROM Images",
+    "start": 236,
+    "end": 236
+   },
+   {
+    "level": 2,
+    "title": "Verifying Data",
+    "start": 237,
+    "end": 237
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 238,
+    "end": 238
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 238,
+    "end": 239
+   },
+   {
+    "level": 1,
+    "title": "16 – Networking",
+    "start": 240,
+    "end": 255
+   },
+   {
+    "level": 2,
+    "title": "Examining and Monitoring a Network",
+    "start": 241,
+    "end": 244
+   },
+   {
+    "level": 2,
+    "title": "Transporting Files Over a Network",
+    "start": 245,
+    "end": 248
+   },
+   {
+    "level": 2,
+    "title": "Secure Communication with Remote Hosts",
+    "start": 249,
+    "end": 254
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 255,
+    "end": 255
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 255,
+    "end": 255
+   },
+   {
+    "level": 1,
+    "title": "17 – Searching for Files",
+    "start": 256,
+    "end": 272
+   },
+   {
+    "level": 2,
+    "title": "locate – Find Files the Easy Way",
+    "start": 256,
+    "end": 257
+   },
+   {
+    "level": 2,
+    "title": "find – Find Files the Hard Way",
+    "start": 258,
+    "end": 271
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 272,
+    "end": 272
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 272,
+    "end": 272
+   },
+   {
+    "level": 1,
+    "title": "18 – Archiving and Backup",
+    "start": 273,
+    "end": 290
+   },
+   {
+    "level": 2,
+    "title": "Compressing Files",
+    "start": 273,
+    "end": 276
+   },
+   {
+    "level": 2,
+    "title": "Archiving Files",
+    "start": 277,
+    "end": 284
+   },
+   {
+    "level": 2,
+    "title": "Synchronizing Files and Directories",
+    "start": 285,
+    "end": 288
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 289,
+    "end": 289
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 289,
+    "end": 290
+   },
+   {
+    "level": 1,
+    "title": "19 – Regular Expressions",
+    "start": 291,
+    "end": 312
+   },
+   {
+    "level": 2,
+    "title": "What are Regular Expressions?",
+    "start": 291,
+    "end": 291
+   },
+   {
+    "level": 2,
+    "title": "grep",
+    "start": 291,
+    "end": 293
+   },
+   {
+    "level": 2,
+    "title": "Metacharacters and Literals",
+    "start": 294,
+    "end": 294
+   },
+   {
+    "level": 2,
+    "title": "The Any Character",
+    "start": 294,
+    "end": 294
+   },
+   {
+    "level": 2,
+    "title": "Anchors",
+    "start": 295,
+    "end": 295
+   },
+   {
+    "level": 2,
+    "title": "Bracket Expressions and Character Classes",
+    "start": 296,
+    "end": 301
+   },
+   {
+    "level": 2,
+    "title": "POSIX Basic vs. Extended Regular Expressions",
+    "start": 302,
+    "end": 302
+   },
+   {
+    "level": 2,
+    "title": "Alternation",
+    "start": 303,
+    "end": 303
+   },
+   {
+    "level": 2,
+    "title": "Quantifiers",
+    "start": 304,
+    "end": 306
+   },
+   {
+    "level": 2,
+    "title": "Putting Regular Expressions to Work",
+    "start": 307,
+    "end": 310
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 311,
+    "end": 311
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 312,
+    "end": 312
+   },
+   {
+    "level": 1,
+    "title": "20 – Text Processing",
+    "start": 313,
+    "end": 356
+   },
+   {
+    "level": 2,
+    "title": "Applications of Text",
+    "start": 313,
+    "end": 314
+   },
+   {
+    "level": 2,
+    "title": "Revisiting Some Old Friends",
+    "start": 315,
+    "end": 325
+   },
+   {
+    "level": 2,
+    "title": "Slicing and Dicing",
+    "start": 326,
+    "end": 334
+   },
+   {
+    "level": 2,
+    "title": "Comparing Text",
+    "start": 335,
+    "end": 339
+   },
+   {
+    "level": 2,
+    "title": "Editing on the Fly",
+    "start": 340,
+    "end": 354
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 355,
+    "end": 355
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 355,
+    "end": 355
+   },
+   {
+    "level": 2,
+    "title": "Extra Credit",
+    "start": 356,
+    "end": 356
+   },
+   {
+    "level": 1,
+    "title": "21 – Formatting Output",
+    "start": 357,
+    "end": 378
+   },
+   {
+    "level": 2,
+    "title": "Simple Formatting Tools",
+    "start": 357,
+    "end": 369
+   },
+   {
+    "level": 2,
+    "title": "Document Formatting Systems",
+    "start": 370,
+    "end": 376
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 377,
+    "end": 377
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 377,
+    "end": 378
+   },
+   {
+    "level": 1,
+    "title": "22 – Printing",
+    "start": 379,
+    "end": 391
+   },
+   {
+    "level": 2,
+    "title": "A Brief History of Printing",
+    "start": 379,
+    "end": 381
+   },
+   {
+    "level": 2,
+    "title": "Printing with Linux",
+    "start": 382,
+    "end": 382
+   },
+   {
+    "level": 2,
+    "title": "Preparing Files for Printing",
+    "start": 382,
+    "end": 383
+   },
+   {
+    "level": 2,
+    "title": "Sending a Print Job to a Printer",
+    "start": 384,
+    "end": 388
+   },
+   {
+    "level": 2,
+    "title": "Monitoring and Controlling Print Jobs",
+    "start": 389,
+    "end": 390
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 391,
+    "end": 391
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 391,
+    "end": 391
+   },
+   {
+    "level": 1,
+    "title": "23 – Compiling Programs",
+    "start": 392,
+    "end": 404
+   },
+   {
+    "level": 2,
+    "title": "What is Compiling?",
+    "start": 392,
+    "end": 393
+   },
+   {
+    "level": 2,
+    "title": "Compiling a C Program",
+    "start": 394,
+    "end": 402
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 403,
+    "end": 403
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 403,
+    "end": 404
+   },
+   {
+    "level": 0,
+    "title": "Part 4 – Writing Shell Scripts",
+    "start": 405,
+    "end": 597
+   },
+   {
+    "level": 1,
+    "title": "24 – Writing Your First Script",
+    "start": 406,
+    "end": 412
+   },
+   {
+    "level": 2,
+    "title": "What are Shell Scripts?",
+    "start": 406,
+    "end": 406
+   },
+   {
+    "level": 2,
+    "title": "How to Write a Shell Script",
+    "start": 406,
+    "end": 406
+   },
+   {
+    "level": 2,
+    "title": "Script File Format",
+    "start": 407,
+    "end": 407
+   },
+   {
+    "level": 2,
+    "title": "Executable Permissions",
+    "start": 408,
+    "end": 408
+   },
+   {
+    "level": 2,
+    "title": "Script File Location",
+    "start": 408,
+    "end": 409
+   },
+   {
+    "level": 2,
+    "title": "More Formatting Tricks",
+    "start": 410,
+    "end": 411
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 412,
+    "end": 412
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 412,
+    "end": 412
+   },
+   {
+    "level": 1,
+    "title": "25 – Starting a Project",
+    "start": 413,
+    "end": 424
+   },
+   {
+    "level": 2,
+    "title": "First Stage: Minimal Document",
+    "start": 413,
+    "end": 414
+   },
+   {
+    "level": 2,
+    "title": "Second Stage: Adding a Little Data",
+    "start": 415,
+    "end": 415
+   },
+   {
+    "level": 2,
+    "title": "Variables and Constants",
+    "start": 416,
+    "end": 420
+   },
+   {
+    "level": 2,
+    "title": "Here Documents",
+    "start": 421,
+    "end": 423
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 424,
+    "end": 424
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 424,
+    "end": 424
+   },
+   {
+    "level": 1,
+    "title": "26 – Top-Down Design",
+    "start": 425,
+    "end": 435
+   },
+   {
+    "level": 2,
+    "title": "Shell Functions",
+    "start": 426,
+    "end": 428
+   },
+   {
+    "level": 2,
+    "title": "Local Variables",
+    "start": 429,
+    "end": 429
+   },
+   {
+    "level": 2,
+    "title": "Shell Functions and Redirection",
+    "start": 430,
+    "end": 431
+   },
+   {
+    "level": 2,
+    "title": "Keep Scripts Running",
+    "start": 432,
+    "end": 434
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 435,
+    "end": 435
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 435,
+    "end": 435
+   },
+   {
+    "level": 1,
+    "title": "27 – Flow Control: Branching with if",
+    "start": 436,
+    "end": 452
+   },
+   {
+    "level": 2,
+    "title": "if",
+    "start": 436,
+    "end": 436
+   },
+   {
+    "level": 2,
+    "title": "Exit Status",
+    "start": 437,
+    "end": 438
+   },
+   {
+    "level": 2,
+    "title": "Using test",
+    "start": 439,
+    "end": 444
+   },
+   {
+    "level": 2,
+    "title": "A More Modern Version of test",
+    "start": 445,
+    "end": 445
+   },
+   {
+    "level": 2,
+    "title": "(( )) - Designed for Integers",
+    "start": 446,
+    "end": 446
+   },
+   {
+    "level": 2,
+    "title": "Combining Expressions",
+    "start": 447,
+    "end": 449
+   },
+   {
+    "level": 2,
+    "title": "Control Operators: Another Way to Branch",
+    "start": 450,
+    "end": 450
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 451,
+    "end": 451
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 452,
+    "end": 452
+   },
+   {
+    "level": 1,
+    "title": "28 – Reading Keyboard Input",
+    "start": 453,
+    "end": 465
+   },
+   {
+    "level": 2,
+    "title": "read – Read Values from Standard Input",
+    "start": 454,
+    "end": 460
+   },
+   {
+    "level": 2,
+    "title": "Validating Input",
+    "start": 461,
+    "end": 461
+   },
+   {
+    "level": 2,
+    "title": "Menus",
+    "start": 462,
+    "end": 463
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 464,
+    "end": 464
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 464,
+    "end": 465
+   },
+   {
+    "level": 1,
+    "title": "29 – Flow Control: Looping with while / until",
+    "start": 466,
+    "end": 476
+   },
+   {
+    "level": 2,
+    "title": "Looping",
+    "start": 466,
+    "end": 474
+   },
+   {
+    "level": 2,
+    "title": "Reading Files with Loops",
+    "start": 475,
+    "end": 475
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 476,
+    "end": 476
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 476,
+    "end": 476
+   },
+   {
+    "level": 1,
+    "title": "30 – Troubleshooting",
+    "start": 477,
+    "end": 492
+   },
+   {
+    "level": 2,
+    "title": "Syntactic Errors",
+    "start": 477,
+    "end": 480
+   },
+   {
+    "level": 2,
+    "title": "Logical Errors",
+    "start": 481,
+    "end": 481
+   },
+   {
+    "level": 2,
+    "title": "Defensive Programming",
+    "start": 482,
+    "end": 485
+   },
+   {
+    "level": 2,
+    "title": "Testing",
+    "start": 486,
+    "end": 486
+   },
+   {
+    "level": 2,
+    "title": "Debugging",
+    "start": 487,
+    "end": 490
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 491,
+    "end": 491
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 491,
+    "end": 492
+   },
+   {
+    "level": 1,
+    "title": "31 – Flow Control: Branching with case",
+    "start": 493,
+    "end": 499
+   },
+   {
+    "level": 2,
+    "title": "case",
+    "start": 493,
+    "end": 498
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 499,
+    "end": 499
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 499,
+    "end": 499
+   },
+   {
+    "level": 1,
+    "title": "32 – Positional Parameters",
+    "start": 500,
+    "end": 516
+   },
+   {
+    "level": 2,
+    "title": "Accessing the Command Line",
+    "start": 500,
+    "end": 504
+   },
+   {
+    "level": 2,
+    "title": "Handling Positional Parameters en Masse",
+    "start": 505,
+    "end": 507
+   },
+   {
+    "level": 2,
+    "title": "A More Complete Application",
+    "start": 508,
+    "end": 512
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 513,
+    "end": 515
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 516,
+    "end": 516
+   },
+   {
+    "level": 1,
+    "title": "33 – Flow Control: Looping with for",
+    "start": 517,
+    "end": 523
+   },
+   {
+    "level": 2,
+    "title": "for: Traditional Shell Form",
+    "start": 517,
+    "end": 519
+   },
+   {
+    "level": 2,
+    "title": "for: C Language Form",
+    "start": 520,
+    "end": 521
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 522,
+    "end": 522
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 523,
+    "end": 523
+   },
+   {
+    "level": 1,
+    "title": "34 – Strings and Numbers",
+    "start": 524,
+    "end": 546
+   },
+   {
+    "level": 2,
+    "title": "Parameter Expansion",
+    "start": 524,
+    "end": 532
+   },
+   {
+    "level": 2,
+    "title": "Arithmetic Evaluation and Expansion",
+    "start": 533,
+    "end": 541
+   },
+   {
+    "level": 2,
+    "title": "bc – An Arbitrary Precision Calculator Language",
+    "start": 542,
+    "end": 544
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 545,
+    "end": 545
+   },
+   {
+    "level": 2,
+    "title": "Extra Credit",
+    "start": 545,
+    "end": 545
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 546,
+    "end": 546
+   },
+   {
+    "level": 1,
+    "title": "35 – Arrays",
+    "start": 547,
+    "end": 561
+   },
+   {
+    "level": 2,
+    "title": "What Are Arrays?",
+    "start": 547,
+    "end": 547
+   },
+   {
+    "level": 2,
+    "title": "Creating an Array",
+    "start": 547,
+    "end": 547
+   },
+   {
+    "level": 2,
+    "title": "Assigning Values to an Array",
+    "start": 548,
+    "end": 548
+   },
+   {
+    "level": 2,
+    "title": "Accessing Array Elements",
+    "start": 549,
+    "end": 550
+   },
+   {
+    "level": 2,
+    "title": "Array Operations",
+    "start": 551,
+    "end": 557
+   },
+   {
+    "level": 2,
+    "title": "Associative Arrays",
+    "start": 558,
+    "end": 560
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 561,
+    "end": 561
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 561,
+    "end": 561
+   },
+   {
+    "level": 1,
+    "title": "36 – Exotica",
+    "start": 562,
+    "end": 583
+   },
+   {
+    "level": 2,
+    "title": "Group Commands and Subshells",
+    "start": 562,
+    "end": 566
+   },
+   {
+    "level": 2,
+    "title": "Process Substitution",
+    "start": 567,
+    "end": 568
+   },
+   {
+    "level": 2,
+    "title": "Constructing Commands with eval",
+    "start": 569,
+    "end": 574
+   },
+   {
+    "level": 2,
+    "title": "Traps",
+    "start": 575,
+    "end": 578
+   },
+   {
+    "level": 2,
+    "title": "Asynchronous Execution",
+    "start": 579,
+    "end": 580
+   },
+   {
+    "level": 2,
+    "title": "Named Pipes",
+    "start": 581,
+    "end": 581
+   },
+   {
+    "level": 2,
+    "title": "Summing Up",
+    "start": 582,
+    "end": 582
+   },
+   {
+    "level": 2,
+    "title": "Further Reading",
+    "start": 582,
+    "end": 583
+   },
+   {
+    "level": 1,
+    "title": "Index",
+    "start": 584,
+    "end": 596
+   },
+   {
+    "level": 1,
+    "title": "Colophon",
+    "start": 597,
+    "end": 597
+   }
+  ]
+ },
+ "progit": {
+  "title": "Pro Git 2e",
+  "type": "pdf",
+  "path": "01-linux-shell-git/_books/progit.pdf",
+  "pages": 501,
+  "chapter_level": 0,
+  "outline": [
+   {
+    "level": 0,
+    "title": "Pro Git",
+    "start": 2,
+    "end": 2
+   },
+   {
+    "level": 0,
+    "title": "Table of Contents",
+    "start": 3,
+    "end": 6
+   },
+   {
+    "level": 0,
+    "title": "License",
+    "start": 7,
+    "end": 7
+   },
+   {
+    "level": 0,
+    "title": "Preface by Scott Chacon",
+    "start": 8,
+    "end": 8
+   },
+   {
+    "level": 0,
+    "title": "Preface by Ben Straub",
+    "start": 9,
+    "end": 9
+   },
+   {
+    "level": 0,
+    "title": "Dedications",
+    "start": 10,
+    "end": 10
+   },
+   {
+    "level": 0,
+    "title": "Contributors",
+    "start": 11,
+    "end": 13
+   },
+   {
+    "level": 0,
+    "title": "Introduction",
+    "start": 14,
+    "end": 15
+   },
+   {
+    "level": 0,
+    "title": "Getting Started",
+    "start": 16,
+    "end": 31
+   },
+   {
+    "level": 1,
+    "title": "About Version Control",
+    "start": 16,
+    "end": 19
+   },
+   {
+    "level": 1,
+    "title": "A Short History of Git",
+    "start": 20,
+    "end": 20
+   },
+   {
+    "level": 1,
+    "title": "What is Git?",
+    "start": 20,
+    "end": 23
+   },
+   {
+    "level": 1,
+    "title": "The Command Line",
+    "start": 24,
+    "end": 24
+   },
+   {
+    "level": 1,
+    "title": "Installing Git",
+    "start": 24,
+    "end": 26
+   },
+   {
+    "level": 1,
+    "title": "First-Time Git Setup",
+    "start": 27,
+    "end": 29
+   },
+   {
+    "level": 1,
+    "title": "Getting Help",
+    "start": 30,
+    "end": 30
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 31,
+    "end": 31
+   },
+   {
+    "level": 0,
+    "title": "Git Basics",
+    "start": 32,
+    "end": 68
+   },
+   {
+    "level": 1,
+    "title": "Getting a Git Repository",
+    "start": 32,
+    "end": 33
+   },
+   {
+    "level": 1,
+    "title": "Recording Changes to the Repository",
+    "start": 34,
+    "end": 45
+   },
+   {
+    "level": 1,
+    "title": "Viewing the Commit History",
+    "start": 46,
+    "end": 51
+   },
+   {
+    "level": 1,
+    "title": "Undoing Things",
+    "start": 52,
+    "end": 55
+   },
+   {
+    "level": 1,
+    "title": "Working with Remotes",
+    "start": 56,
+    "end": 60
+   },
+   {
+    "level": 1,
+    "title": "Tagging",
+    "start": 61,
+    "end": 65
+   },
+   {
+    "level": 1,
+    "title": "Git Aliases",
+    "start": 66,
+    "end": 67
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 68,
+    "end": 68
+   },
+   {
+    "level": 0,
+    "title": "Git Branching",
+    "start": 69,
+    "end": 110
+   },
+   {
+    "level": 1,
+    "title": "Branches in a Nutshell",
+    "start": 69,
+    "end": 75
+   },
+   {
+    "level": 1,
+    "title": "Basic Branching and Merging",
+    "start": 76,
+    "end": 84
+   },
+   {
+    "level": 1,
+    "title": "Branch Management",
+    "start": 85,
+    "end": 87
+   },
+   {
+    "level": 1,
+    "title": "Branching Workflows",
+    "start": 88,
+    "end": 90
+   },
+   {
+    "level": 1,
+    "title": "Remote Branches",
+    "start": 91,
+    "end": 100
+   },
+   {
+    "level": 1,
+    "title": "Rebasing",
+    "start": 101,
+    "end": 109
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 110,
+    "end": 110
+   },
+   {
+    "level": 0,
+    "title": "Git on the Server",
+    "start": 111,
+    "end": 131
+   },
+   {
+    "level": 1,
+    "title": "The Protocols",
+    "start": 111,
+    "end": 115
+   },
+   {
+    "level": 1,
+    "title": "Getting Git on a Server",
+    "start": 116,
+    "end": 117
+   },
+   {
+    "level": 1,
+    "title": "Generating Your SSH Public Key",
+    "start": 118,
+    "end": 118
+   },
+   {
+    "level": 1,
+    "title": "Setting Up the Server",
+    "start": 119,
+    "end": 121
+   },
+   {
+    "level": 1,
+    "title": "Git Daemon",
+    "start": 122,
+    "end": 122
+   },
+   {
+    "level": 1,
+    "title": "Smart HTTP",
+    "start": 123,
+    "end": 124
+   },
+   {
+    "level": 1,
+    "title": "GitWeb",
+    "start": 125,
+    "end": 126
+   },
+   {
+    "level": 1,
+    "title": "GitLab",
+    "start": 127,
+    "end": 129
+   },
+   {
+    "level": 1,
+    "title": "Third Party Hosted Options",
+    "start": 130,
+    "end": 130
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 131,
+    "end": 131
+   },
+   {
+    "level": 0,
+    "title": "Distributed Git",
+    "start": 132,
+    "end": 171
+   },
+   {
+    "level": 1,
+    "title": "Distributed Workflows",
+    "start": 132,
+    "end": 134
+   },
+   {
+    "level": 1,
+    "title": "Contributing to a Project",
+    "start": 135,
+    "end": 155
+   },
+   {
+    "level": 1,
+    "title": "Maintaining a Project",
+    "start": 156,
+    "end": 170
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 171,
+    "end": 171
+   },
+   {
+    "level": 0,
+    "title": "GitHub",
+    "start": 172,
+    "end": 223
+   },
+   {
+    "level": 1,
+    "title": "Account Setup and Configuration",
+    "start": 172,
+    "end": 176
+   },
+   {
+    "level": 1,
+    "title": "Contributing to a Project",
+    "start": 177,
+    "end": 196
+   },
+   {
+    "level": 1,
+    "title": "Maintaining a Project",
+    "start": 197,
+    "end": 210
+   },
+   {
+    "level": 1,
+    "title": "Managing an organization",
+    "start": 211,
+    "end": 213
+   },
+   {
+    "level": 1,
+    "title": "Scripting GitHub",
+    "start": 214,
+    "end": 222
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 223,
+    "end": 223
+   },
+   {
+    "level": 0,
+    "title": "Git Tools",
+    "start": 224,
+    "end": 341
+   },
+   {
+    "level": 1,
+    "title": "Revision Selection",
+    "start": 224,
+    "end": 231
+   },
+   {
+    "level": 1,
+    "title": "Interactive Staging",
+    "start": 232,
+    "end": 235
+   },
+   {
+    "level": 1,
+    "title": "Stashing and Cleaning",
+    "start": 236,
+    "end": 241
+   },
+   {
+    "level": 1,
+    "title": "Signing Your Work",
+    "start": 242,
+    "end": 244
+   },
+   {
+    "level": 1,
+    "title": "Searching",
+    "start": 245,
+    "end": 248
+   },
+   {
+    "level": 1,
+    "title": "Rewriting History",
+    "start": 249,
+    "end": 256
+   },
+   {
+    "level": 1,
+    "title": "Reset Demystified",
+    "start": 257,
+    "end": 276
+   },
+   {
+    "level": 1,
+    "title": "Advanced Merging",
+    "start": 277,
+    "end": 293
+   },
+   {
+    "level": 1,
+    "title": "Rerere",
+    "start": 294,
+    "end": 300
+   },
+   {
+    "level": 1,
+    "title": "Debugging with Git",
+    "start": 301,
+    "end": 303
+   },
+   {
+    "level": 1,
+    "title": "Submodules",
+    "start": 304,
+    "end": 323
+   },
+   {
+    "level": 1,
+    "title": "Bundling",
+    "start": 324,
+    "end": 327
+   },
+   {
+    "level": 1,
+    "title": "Replace",
+    "start": 328,
+    "end": 335
+   },
+   {
+    "level": 1,
+    "title": "Credential Storage",
+    "start": 336,
+    "end": 340
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 341,
+    "end": 341
+   },
+   {
+    "level": 0,
+    "title": "Customizing Git",
+    "start": 342,
+    "end": 372
+   },
+   {
+    "level": 1,
+    "title": "Git Configuration",
+    "start": 342,
+    "end": 351
+   },
+   {
+    "level": 1,
+    "title": "Git Attributes",
+    "start": 352,
+    "end": 359
+   },
+   {
+    "level": 1,
+    "title": "Git Hooks",
+    "start": 360,
+    "end": 362
+   },
+   {
+    "level": 1,
+    "title": "An Example Git-Enforced Policy",
+    "start": 363,
+    "end": 371
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 372,
+    "end": 372
+   },
+   {
+    "level": 0,
+    "title": "Git and Other Systems",
+    "start": 373,
+    "end": 419
+   },
+   {
+    "level": 1,
+    "title": "Git as a Client",
+    "start": 373,
+    "end": 404
+   },
+   {
+    "level": 1,
+    "title": "Migrating to Git",
+    "start": 405,
+    "end": 418
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 419,
+    "end": 419
+   },
+   {
+    "level": 0,
+    "title": "Git Internals",
+    "start": 420,
+    "end": 458
+   },
+   {
+    "level": 1,
+    "title": "Plumbing and Porcelain",
+    "start": 420,
+    "end": 420
+   },
+   {
+    "level": 1,
+    "title": "Git Objects",
+    "start": 421,
+    "end": 430
+   },
+   {
+    "level": 1,
+    "title": "Git References",
+    "start": 431,
+    "end": 434
+   },
+   {
+    "level": 1,
+    "title": "Packfiles",
+    "start": 435,
+    "end": 437
+   },
+   {
+    "level": 1,
+    "title": "The Refspec",
+    "start": 438,
+    "end": 440
+   },
+   {
+    "level": 1,
+    "title": "Transfer Protocols",
+    "start": 441,
+    "end": 445
+   },
+   {
+    "level": 1,
+    "title": "Maintenance and Data Recovery",
+    "start": 446,
+    "end": 452
+   },
+   {
+    "level": 1,
+    "title": "Environment Variables",
+    "start": 453,
+    "end": 457
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 458,
+    "end": 458
+   },
+   {
+    "level": 0,
+    "title": "Appendix A: Git in Other Environments",
+    "start": 459,
+    "end": 471
+   },
+   {
+    "level": 1,
+    "title": "Graphical Interfaces",
+    "start": 459,
+    "end": 463
+   },
+   {
+    "level": 1,
+    "title": "Git in Visual Studio",
+    "start": 464,
+    "end": 464
+   },
+   {
+    "level": 1,
+    "title": "Git in Visual Studio Code",
+    "start": 465,
+    "end": 465
+   },
+   {
+    "level": 1,
+    "title": "Git in IntelliJ / PyCharm / WebStorm / PhpStorm / RubyMine",
+    "start": 465,
+    "end": 465
+   },
+   {
+    "level": 1,
+    "title": "Git in Sublime Text",
+    "start": 466,
+    "end": 466
+   },
+   {
+    "level": 1,
+    "title": "Git in Bash",
+    "start": 466,
+    "end": 466
+   },
+   {
+    "level": 1,
+    "title": "Git in Zsh",
+    "start": 467,
+    "end": 468
+   },
+   {
+    "level": 1,
+    "title": "Git in PowerShell",
+    "start": 469,
+    "end": 470
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 471,
+    "end": 471
+   },
+   {
+    "level": 0,
+    "title": "Appendix B: Embedding Git in your Applications",
+    "start": 472,
+    "end": 483
+   },
+   {
+    "level": 1,
+    "title": "Command-line Git",
+    "start": 472,
+    "end": 472
+   },
+   {
+    "level": 1,
+    "title": "Libgit2",
+    "start": 472,
+    "end": 476
+   },
+   {
+    "level": 1,
+    "title": "JGit",
+    "start": 477,
+    "end": 479
+   },
+   {
+    "level": 1,
+    "title": "go-git",
+    "start": 480,
+    "end": 481
+   },
+   {
+    "level": 1,
+    "title": "Dulwich",
+    "start": 482,
+    "end": 483
+   },
+   {
+    "level": 0,
+    "title": "Appendix C: Git Commands",
+    "start": 484,
+    "end": 498
+   },
+   {
+    "level": 1,
+    "title": "Setup and Config",
+    "start": 484,
+    "end": 485
+   },
+   {
+    "level": 1,
+    "title": "Getting and Creating Projects",
+    "start": 486,
+    "end": 486
+   },
+   {
+    "level": 1,
+    "title": "Basic Snapshotting",
+    "start": 487,
+    "end": 488
+   },
+   {
+    "level": 1,
+    "title": "Branching and Merging",
+    "start": 489,
+    "end": 490
+   },
+   {
+    "level": 1,
+    "title": "Sharing and Updating Projects",
+    "start": 491,
+    "end": 492
+   },
+   {
+    "level": 1,
+    "title": "Inspection and Comparison",
+    "start": 493,
+    "end": 493
+   },
+   {
+    "level": 1,
+    "title": "Debugging",
+    "start": 494,
+    "end": 494
+   },
+   {
+    "level": 1,
+    "title": "Patching",
+    "start": 495,
+    "end": 495
+   },
+   {
+    "level": 1,
+    "title": "Email",
+    "start": 495,
+    "end": 496
+   },
+   {
+    "level": 1,
+    "title": "External Systems",
+    "start": 497,
+    "end": 497
+   },
+   {
+    "level": 1,
+    "title": "Administration",
+    "start": 497,
+    "end": 497
+   },
+   {
+    "level": 1,
+    "title": "Plumbing Commands",
+    "start": 498,
+    "end": 498
+   },
+   {
+    "level": 0,
+    "title": "Index",
+    "start": 499,
+    "end": 501
+   }
+  ]
+ },
+ "islp": {
+  "title": "An Introduction to Statistical Learning with Python",
+  "type": "pdf",
+  "path": "05-machine-learning/_books/ISLP.pdf",
+  "pages": 613,
+  "chapter_level": 0,
+  "outline": [
+   {
+    "level": 0,
+    "title": "Preface",
+    "start": 3,
+    "end": 4
+   },
+   {
+    "level": 0,
+    "title": "Contents",
+    "start": 5,
+    "end": 11
+   },
+   {
+    "level": 0,
+    "title": "1 Introduction",
+    "start": 12,
+    "end": 24
+   },
+   {
+    "level": 1,
+    "title": "An Overview of Statistical Learning",
+    "start": 12,
+    "end": 15
+   },
+   {
+    "level": 1,
+    "title": "A Brief History of Statistical Learning",
+    "start": 16,
+    "end": 16
+   },
+   {
+    "level": 1,
+    "title": "This Book",
+    "start": 17,
+    "end": 18
+   },
+   {
+    "level": 1,
+    "title": "Who Should Read This Book?",
+    "start": 19,
+    "end": 19
+   },
+   {
+    "level": 1,
+    "title": "Notation and Simple Matrix Algebra",
+    "start": 19,
+    "end": 21
+   },
+   {
+    "level": 1,
+    "title": "Organization of This Book",
+    "start": 22,
+    "end": 22
+   },
+   {
+    "level": 1,
+    "title": "Data Sets Used in Labs and Exercises",
+    "start": 23,
+    "end": 23
+   },
+   {
+    "level": 1,
+    "title": "Book Website",
+    "start": 24,
+    "end": 24
+   },
+   {
+    "level": 1,
+    "title": "Acknowledgements",
+    "start": 24,
+    "end": 24
+   },
+   {
+    "level": 0,
+    "title": "2 Statistical Learning",
+    "start": 25,
+    "end": 77
+   },
+   {
+    "level": 1,
+    "title": "2.1 What Is Statistical Learning?",
+    "start": 25,
+    "end": 36
+   },
+   {
+    "level": 1,
+    "title": "2.2 Assessing Model Accuracy",
+    "start": 37,
+    "end": 49
+   },
+   {
+    "level": 1,
+    "title": "2.3 Lab: Introduction to Python",
+    "start": 50,
+    "end": 72
+   },
+   {
+    "level": 1,
+    "title": "2.4 Exercises",
+    "start": 73,
+    "end": 77
+   },
+   {
+    "level": 0,
+    "title": "3 Linear Regression",
+    "start": 78,
+    "end": 143
+   },
+   {
+    "level": 1,
+    "title": "3.1 Simple Linear Regression",
+    "start": 79,
+    "end": 88
+   },
+   {
+    "level": 1,
+    "title": "3.2 Multiple Linear Regression",
+    "start": 89,
+    "end": 99
+   },
+   {
+    "level": 1,
+    "title": "3.3 Other Considerations in the Regression Model",
+    "start": 100,
+    "end": 117
+   },
+   {
+    "level": 1,
+    "title": "3.4 The Marketing Plan",
+    "start": 118,
+    "end": 119
+   },
+   {
+    "level": 1,
+    "title": "3.5 Comparison of Linear Regression with K-Nearest Neighbors",
+    "start": 120,
+    "end": 124
+   },
+   {
+    "level": 1,
+    "title": "3.6 Lab: Linear Regression",
+    "start": 125,
+    "end": 135
+   },
+   {
+    "level": 1,
+    "title": "3.7 Exercises",
+    "start": 136,
+    "end": 143
+   },
+   {
+    "level": 0,
+    "title": "4 Classification",
+    "start": 144,
+    "end": 208
+   },
+   {
+    "level": 1,
+    "title": "4.1 An Overview of Classification",
+    "start": 144,
+    "end": 144
+   },
+   {
+    "level": 1,
+    "title": "4.2 Why Not Linear Regression?",
+    "start": 145,
+    "end": 146
+   },
+   {
+    "level": 1,
+    "title": "4.3 Logistic Regression",
+    "start": 147,
+    "end": 154
+   },
+   {
+    "level": 1,
+    "title": "4.4 Generative Models for Classification",
+    "start": 155,
+    "end": 169
+   },
+   {
+    "level": 1,
+    "title": "4.5 A Comparison of Classification Methods",
+    "start": 170,
+    "end": 175
+   },
+   {
+    "level": 1,
+    "title": "4.6 Generalized Linear Models",
+    "start": 176,
+    "end": 181
+   },
+   {
+    "level": 1,
+    "title": "4.7 Lab: Logistic Regression, LDA, QDA, and KNN",
+    "start": 182,
+    "end": 201
+   },
+   {
+    "level": 1,
+    "title": "4.8 Exercises",
+    "start": 202,
+    "end": 208
+   },
+   {
+    "level": 0,
+    "title": "5 Resampling Methods",
+    "start": 209,
+    "end": 236
+   },
+   {
+    "level": 1,
+    "title": "5.1 Cross-Validation",
+    "start": 210,
+    "end": 219
+   },
+   {
+    "level": 1,
+    "title": "5.2 The Bootstrap",
+    "start": 220,
+    "end": 222
+   },
+   {
+    "level": 1,
+    "title": "5.3 Lab: Cross-Validation and the Bootstrap",
+    "start": 223,
+    "end": 231
+   },
+   {
+    "level": 1,
+    "title": "5.4 Exercises",
+    "start": 232,
+    "end": 236
+   },
+   {
+    "level": 0,
+    "title": "6 Linear Model Selection and Regularization",
+    "start": 237,
+    "end": 296
+   },
+   {
+    "level": 1,
+    "title": "6.1 Subset Selection",
+    "start": 239,
+    "end": 247
+   },
+   {
+    "level": 1,
+    "title": "6.2 Shrinkage Methods",
+    "start": 248,
+    "end": 260
+   },
+   {
+    "level": 1,
+    "title": "6.3 Dimension Reduction Methods",
+    "start": 261,
+    "end": 269
+   },
+   {
+    "level": 1,
+    "title": "6.4 Considerations in High Dimensions",
+    "start": 270,
+    "end": 274
+   },
+   {
+    "level": 1,
+    "title": "6.5 Lab: Linear Models and Regularization Methods",
+    "start": 275,
+    "end": 290
+   },
+   {
+    "level": 1,
+    "title": "6.6 Exercises",
+    "start": 291,
+    "end": 296
+   },
+   {
+    "level": 0,
+    "title": "7 Moving Beyond Linearity",
+    "start": 297,
+    "end": 337
+   },
+   {
+    "level": 1,
+    "title": "7.1 Polynomial Regression",
+    "start": 298,
+    "end": 299
+   },
+   {
+    "level": 1,
+    "title": "7.2 Step Functions",
+    "start": 300,
+    "end": 300
+   },
+   {
+    "level": 1,
+    "title": "7.3 Basis Functions",
+    "start": 301,
+    "end": 301
+   },
+   {
+    "level": 1,
+    "title": "7.4 Regression Splines",
+    "start": 302,
+    "end": 307
+   },
+   {
+    "level": 1,
+    "title": "7.5 Smoothing Splines",
+    "start": 308,
+    "end": 310
+   },
+   {
+    "level": 1,
+    "title": "7.6 Local Regression",
+    "start": 311,
+    "end": 312
+   },
+   {
+    "level": 1,
+    "title": "7.7 Generalized Additive Models",
+    "start": 313,
+    "end": 316
+   },
+   {
+    "level": 1,
+    "title": "7.8 Lab: Non-Linear Modeling",
+    "start": 317,
+    "end": 332
+   },
+   {
+    "level": 1,
+    "title": "7.9 Exercises",
+    "start": 333,
+    "end": 337
+   },
+   {
+    "level": 0,
+    "title": "8 Tree-Based Methods",
+    "start": 338,
+    "end": 373
+   },
+   {
+    "level": 1,
+    "title": "8.1 The Basics of Decision Trees",
+    "start": 338,
+    "end": 349
+   },
+   {
+    "level": 1,
+    "title": "8.2 Bagging, Random Forests, Boosting, and Bayesian Additive Regression Trees",
+    "start": 350,
+    "end": 360
+   },
+   {
+    "level": 1,
+    "title": "8.3 Lab: Tree-Based Methods",
+    "start": 361,
+    "end": 369
+   },
+   {
+    "level": 1,
+    "title": "8.4 Exercises",
+    "start": 370,
+    "end": 373
+   },
+   {
+    "level": 0,
+    "title": "9 Support Vector Machines",
+    "start": 374,
+    "end": 405
+   },
+   {
+    "level": 1,
+    "title": "9.1 Maximal Margin Classifier",
+    "start": 374,
+    "end": 379
+   },
+   {
+    "level": 1,
+    "title": "9.2 Support Vector Classifiers",
+    "start": 380,
+    "end": 383
+   },
+   {
+    "level": 1,
+    "title": "9.3 Support Vector Machines",
+    "start": 384,
+    "end": 389
+   },
+   {
+    "level": 1,
+    "title": "9.4 SVMs with More than Two Classes",
+    "start": 390,
+    "end": 390
+   },
+   {
+    "level": 1,
+    "title": "9.5 Relationship to Logistic Regression",
+    "start": 391,
+    "end": 393
+   },
+   {
+    "level": 1,
+    "title": "9.6 Lab: Support Vector Machines",
+    "start": 394,
+    "end": 401
+   },
+   {
+    "level": 1,
+    "title": "9.7 Exercises",
+    "start": 402,
+    "end": 405
+   },
+   {
+    "level": 0,
+    "title": "10 Deep Learning",
+    "start": 406,
+    "end": 474
+   },
+   {
+    "level": 1,
+    "title": "10.1 Single Layer Neural Networks",
+    "start": 407,
+    "end": 408
+   },
+   {
+    "level": 1,
+    "title": "10.2 Multilayer Neural Networks",
+    "start": 409,
+    "end": 412
+   },
+   {
+    "level": 1,
+    "title": "10.3 Convolutional Neural Networks",
+    "start": 413,
+    "end": 419
+   },
+   {
+    "level": 1,
+    "title": "10.4 Document Classification",
+    "start": 420,
+    "end": 422
+   },
+   {
+    "level": 1,
+    "title": "10.5 Recurrent Neural Networks",
+    "start": 423,
+    "end": 431
+   },
+   {
+    "level": 1,
+    "title": "10.6 When to Use Deep Learning",
+    "start": 432,
+    "end": 433
+   },
+   {
+    "level": 1,
+    "title": "10.7 Fitting a Neural Network",
+    "start": 434,
+    "end": 438
+   },
+   {
+    "level": 1,
+    "title": "10.8 Interpolation and Double Descent",
+    "start": 439,
+    "end": 441
+   },
+   {
+    "level": 1,
+    "title": "10.9 Lab: Deep Learning",
+    "start": 442,
+    "end": 471
+   },
+   {
+    "level": 1,
+    "title": "10.10 Exercises",
+    "start": 472,
+    "end": 474
+   },
+   {
+    "level": 0,
+    "title": "11 Survival Analysis and Censored Data",
+    "start": 475,
+    "end": 508
+   },
+   {
+    "level": 1,
+    "title": "11.1 Survival and Censoring Times",
+    "start": 476,
+    "end": 476
+   },
+   {
+    "level": 1,
+    "title": "11.2 A Closer Look at Censoring",
+    "start": 476,
+    "end": 477
+   },
+   {
+    "level": 1,
+    "title": "11.3 The Kaplan–Meier Survival Curve",
+    "start": 478,
+    "end": 479
+   },
+   {
+    "level": 1,
+    "title": "11.4 The Log-Rank Test",
+    "start": 480,
+    "end": 481
+   },
+   {
+    "level": 1,
+    "title": "11.5 Regression Models With a Survival Response",
+    "start": 482,
+    "end": 489
+   },
+   {
+    "level": 1,
+    "title": "11.6 Shrinkage for the Cox Model",
+    "start": 490,
+    "end": 491
+   },
+   {
+    "level": 1,
+    "title": "11.7 Additional Topics",
+    "start": 492,
+    "end": 494
+   },
+   {
+    "level": 1,
+    "title": "11.8 Lab: Survival Analysis",
+    "start": 495,
+    "end": 503
+   },
+   {
+    "level": 1,
+    "title": "11.9 Exercises",
+    "start": 504,
+    "end": 508
+   },
+   {
+    "level": 0,
+    "title": "12 Unsupervised Learning",
+    "start": 509,
+    "end": 562
+   },
+   {
+    "level": 1,
+    "title": "12.1 The Challenge of Unsupervised Learning",
+    "start": 509,
+    "end": 509
+   },
+   {
+    "level": 1,
+    "title": "12.2 Principal Components Analysis",
+    "start": 510,
+    "end": 520
+   },
+   {
+    "level": 1,
+    "title": "12.3 Missing Values and Matrix Completion",
+    "start": 521,
+    "end": 525
+   },
+   {
+    "level": 1,
+    "title": "12.4 Clustering Methods",
+    "start": 526,
+    "end": 540
+   },
+   {
+    "level": 1,
+    "title": "12.5 Lab: Unsupervised Learning",
+    "start": 541,
+    "end": 557
+   },
+   {
+    "level": 1,
+    "title": "12.6 Exercises",
+    "start": 558,
+    "end": 562
+   },
+   {
+    "level": 0,
+    "title": "13 Multiple Testing",
+    "start": 563,
+    "end": 602
+   },
+   {
+    "level": 1,
+    "title": "13.1 A Quick Review of Hypothesis Testing",
+    "start": 564,
+    "end": 568
+   },
+   {
+    "level": 1,
+    "title": "13.2 The Challenge of Multiple Testing",
+    "start": 569,
+    "end": 570
+   },
+   {
+    "level": 1,
+    "title": "13.3 The Family-Wise Error Rate",
+    "start": 571,
+    "end": 578
+   },
+   {
+    "level": 1,
+    "title": "13.4 The False Discovery Rate",
+    "start": 579,
+    "end": 582
+   },
+   {
+    "level": 1,
+    "title": "13.5 A Re-Sampling Approach to p-Values and False Discovery Rates",
+    "start": 583,
+    "end": 588
+   },
+   {
+    "level": 1,
+    "title": "13.6 Lab: Multiple Testing",
+    "start": 589,
+    "end": 598
+   },
+   {
+    "level": 1,
+    "title": "13.7 Exercises",
+    "start": 599,
+    "end": 602
+   },
+   {
+    "level": 0,
+    "title": "Index",
+    "start": 603,
+    "end": 613
+   }
+  ]
+ },
+ "udl": {
+  "title": "Understanding Deep Learning (Prince)",
+  "type": "pdf",
+  "path": "11-deep-learning-and-nlp/_books/UnderstandingDeepLearning.pdf",
+  "pages": 541,
+  "chapter_level": 0,
+  "outline": [
+   {
+    "level": 0,
+    "title": "Preface",
+    "start": 5,
+    "end": 10
+   },
+   {
+    "level": 0,
+    "title": "Acknowledgements",
+    "start": 11,
+    "end": 14
+   },
+   {
+    "level": 0,
+    "title": "Introduction",
+    "start": 15,
+    "end": 30
+   },
+   {
+    "level": 1,
+    "title": "Supervised learning",
+    "start": 15,
+    "end": 20
+   },
+   {
+    "level": 1,
+    "title": "Unsupervised learning",
+    "start": 21,
+    "end": 24
+   },
+   {
+    "level": 1,
+    "title": "Reinforcement learning",
+    "start": 25,
+    "end": 25
+   },
+   {
+    "level": 1,
+    "title": "Ethics",
+    "start": 26,
+    "end": 28
+   },
+   {
+    "level": 1,
+    "title": "Structure of book",
+    "start": 29,
+    "end": 29
+   },
+   {
+    "level": 1,
+    "title": "Other books",
+    "start": 29,
+    "end": 29
+   },
+   {
+    "level": 1,
+    "title": "How to read this book",
+    "start": 30,
+    "end": 30
+   },
+   {
+    "level": 0,
+    "title": "Supervised learning",
+    "start": 31,
+    "end": 38
+   },
+   {
+    "level": 1,
+    "title": "Supervised learning overview",
+    "start": 31,
+    "end": 31
+   },
+   {
+    "level": 1,
+    "title": "Linear regression example",
+    "start": 32,
+    "end": 35
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 36,
+    "end": 38
+   },
+   {
+    "level": 0,
+    "title": "Shallow neural networks",
+    "start": 39,
+    "end": 54
+   },
+   {
+    "level": 1,
+    "title": "Neural network example",
+    "start": 39,
+    "end": 42
+   },
+   {
+    "level": 1,
+    "title": "Universal approximation theorem",
+    "start": 43,
+    "end": 43
+   },
+   {
+    "level": 1,
+    "title": "Multivariate inputs and outputs",
+    "start": 44,
+    "end": 46
+   },
+   {
+    "level": 1,
+    "title": "Shallow neural networks: general case",
+    "start": 47,
+    "end": 48
+   },
+   {
+    "level": 1,
+    "title": "Terminology",
+    "start": 49,
+    "end": 49
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 50,
+    "end": 54
+   },
+   {
+    "level": 0,
+    "title": "Deep neural networks",
+    "start": 55,
+    "end": 69
+   },
+   {
+    "level": 1,
+    "title": "Composing neural networks",
+    "start": 55,
+    "end": 56
+   },
+   {
+    "level": 1,
+    "title": "From composing networks to deep networks",
+    "start": 57,
+    "end": 58
+   },
+   {
+    "level": 1,
+    "title": "Deep neural networks",
+    "start": 59,
+    "end": 61
+   },
+   {
+    "level": 1,
+    "title": "Matrix notation",
+    "start": 62,
+    "end": 62
+   },
+   {
+    "level": 1,
+    "title": "Shallow vs. deep neural networks",
+    "start": 63,
+    "end": 65
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 66,
+    "end": 69
+   },
+   {
+    "level": 0,
+    "title": "Loss functions",
+    "start": 70,
+    "end": 90
+   },
+   {
+    "level": 1,
+    "title": "Maximum likelihood",
+    "start": 70,
+    "end": 73
+   },
+   {
+    "level": 1,
+    "title": "Recipe for constructing loss functions",
+    "start": 74,
+    "end": 74
+   },
+   {
+    "level": 1,
+    "title": "Example 1: univariate regression",
+    "start": 75,
+    "end": 77
+   },
+   {
+    "level": 1,
+    "title": "Example 2: binary classification",
+    "start": 78,
+    "end": 80
+   },
+   {
+    "level": 1,
+    "title": "Example 3: multiclass classification",
+    "start": 81,
+    "end": 82
+   },
+   {
+    "level": 1,
+    "title": "Multiple outputs",
+    "start": 83,
+    "end": 84
+   },
+   {
+    "level": 1,
+    "title": "Cross-entropy loss",
+    "start": 85,
+    "end": 85
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 86,
+    "end": 90
+   },
+   {
+    "level": 0,
+    "title": "Fitting models",
+    "start": 91,
+    "end": 109
+   },
+   {
+    "level": 1,
+    "title": "Gradient descent",
+    "start": 91,
+    "end": 96
+   },
+   {
+    "level": 1,
+    "title": "Stochastic gradient descent",
+    "start": 97,
+    "end": 99
+   },
+   {
+    "level": 1,
+    "title": "Momentum",
+    "start": 100,
+    "end": 101
+   },
+   {
+    "level": 1,
+    "title": "Adam",
+    "start": 102,
+    "end": 104
+   },
+   {
+    "level": 1,
+    "title": "Training algorithm hyperparameters",
+    "start": 105,
+    "end": 105
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 105,
+    "end": 109
+   },
+   {
+    "level": 0,
+    "title": "Gradients and initialization",
+    "start": 110,
+    "end": 131
+   },
+   {
+    "level": 1,
+    "title": "Problem definitions",
+    "start": 110,
+    "end": 110
+   },
+   {
+    "level": 1,
+    "title": "Computing derivatives",
+    "start": 111,
+    "end": 113
+   },
+   {
+    "level": 1,
+    "title": "Toy example",
+    "start": 114,
+    "end": 116
+   },
+   {
+    "level": 1,
+    "title": "Backpropagation algorithm",
+    "start": 117,
+    "end": 120
+   },
+   {
+    "level": 1,
+    "title": "Parameter initialization",
+    "start": 121,
+    "end": 124
+   },
+   {
+    "level": 1,
+    "title": "Example training code",
+    "start": 125,
+    "end": 125
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 125,
+    "end": 131
+   },
+   {
+    "level": 0,
+    "title": "Measuring performance",
+    "start": 132,
+    "end": 151
+   },
+   {
+    "level": 1,
+    "title": "Training a simple model",
+    "start": 132,
+    "end": 133
+   },
+   {
+    "level": 1,
+    "title": "Sources of error",
+    "start": 134,
+    "end": 137
+   },
+   {
+    "level": 1,
+    "title": "Reducing error",
+    "start": 138,
+    "end": 140
+   },
+   {
+    "level": 1,
+    "title": "Double descent",
+    "start": 141,
+    "end": 145
+   },
+   {
+    "level": 1,
+    "title": "Choosing hyperparameters",
+    "start": 146,
+    "end": 146
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 147,
+    "end": 151
+   },
+   {
+    "level": 0,
+    "title": "Regularization",
+    "start": 152,
+    "end": 174
+   },
+   {
+    "level": 1,
+    "title": "Explicit regularization",
+    "start": 152,
+    "end": 154
+   },
+   {
+    "level": 1,
+    "title": "Implicit regularization",
+    "start": 155,
+    "end": 156
+   },
+   {
+    "level": 1,
+    "title": "Heuristics to improve performance",
+    "start": 157,
+    "end": 167
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 168,
+    "end": 174
+   },
+   {
+    "level": 0,
+    "title": "Convolutional networks",
+    "start": 175,
+    "end": 199
+   },
+   {
+    "level": 1,
+    "title": "Invariance and equivariance",
+    "start": 175,
+    "end": 176
+   },
+   {
+    "level": 1,
+    "title": "Convolutional networks for 1D inputs",
+    "start": 177,
+    "end": 183
+   },
+   {
+    "level": 1,
+    "title": "Convolutional networks for 2D inputs",
+    "start": 184,
+    "end": 184
+   },
+   {
+    "level": 1,
+    "title": "Downsampling and upsampling",
+    "start": 185,
+    "end": 187
+   },
+   {
+    "level": 1,
+    "title": "Applications",
+    "start": 188,
+    "end": 192
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 193,
+    "end": 199
+   },
+   {
+    "level": 0,
+    "title": "Residual networks",
+    "start": 200,
+    "end": 220
+   },
+   {
+    "level": 1,
+    "title": "Sequential processing",
+    "start": 200,
+    "end": 202
+   },
+   {
+    "level": 1,
+    "title": "Residual connections and residual blocks",
+    "start": 203,
+    "end": 205
+   },
+   {
+    "level": 1,
+    "title": "Exploding gradients in residual networks",
+    "start": 206,
+    "end": 206
+   },
+   {
+    "level": 1,
+    "title": "Batch normalization",
+    "start": 206,
+    "end": 208
+   },
+   {
+    "level": 1,
+    "title": "Common residual architectures",
+    "start": 209,
+    "end": 212
+   },
+   {
+    "level": 1,
+    "title": "Why do nets with residual connections perform so well?",
+    "start": 213,
+    "end": 213
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 213,
+    "end": 220
+   },
+   {
+    "level": 0,
+    "title": "Transformers",
+    "start": 221,
+    "end": 253
+   },
+   {
+    "level": 1,
+    "title": "Processing text data",
+    "start": 221,
+    "end": 221
+   },
+   {
+    "level": 1,
+    "title": "Dot-product self-attention",
+    "start": 222,
+    "end": 226
+   },
+   {
+    "level": 1,
+    "title": "Extensions to dot-product self-attention",
+    "start": 227,
+    "end": 228
+   },
+   {
+    "level": 1,
+    "title": "Transformer layers",
+    "start": 229,
+    "end": 229
+   },
+   {
+    "level": 1,
+    "title": "Transformers for natural language processing",
+    "start": 230,
+    "end": 232
+   },
+   {
+    "level": 1,
+    "title": "Encoder model example: BERT",
+    "start": 233,
+    "end": 235
+   },
+   {
+    "level": 1,
+    "title": "Decoder model example: GPT3",
+    "start": 236,
+    "end": 239
+   },
+   {
+    "level": 1,
+    "title": "Encoder-decoder model example: machine translation",
+    "start": 240,
+    "end": 240
+   },
+   {
+    "level": 1,
+    "title": "Transformers for long sequences",
+    "start": 241,
+    "end": 241
+   },
+   {
+    "level": 1,
+    "title": "Transformers for images",
+    "start": 242,
+    "end": 245
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 246,
+    "end": 253
+   },
+   {
+    "level": 0,
+    "title": "Graph neural networks",
+    "start": 254,
+    "end": 282
+   },
+   {
+    "level": 1,
+    "title": "What is a graph?",
+    "start": 254,
+    "end": 256
+   },
+   {
+    "level": 1,
+    "title": "Graph representation",
+    "start": 257,
+    "end": 258
+   },
+   {
+    "level": 1,
+    "title": "Graph neural networks, tasks, and loss functions",
+    "start": 259,
+    "end": 261
+   },
+   {
+    "level": 1,
+    "title": "Graph convolutional networks",
+    "start": 262,
+    "end": 264
+   },
+   {
+    "level": 1,
+    "title": "Example: graph classification",
+    "start": 265,
+    "end": 265
+   },
+   {
+    "level": 1,
+    "title": "Inductive vs. transductive models",
+    "start": 266,
+    "end": 266
+   },
+   {
+    "level": 1,
+    "title": "Example: node classification",
+    "start": 267,
+    "end": 269
+   },
+   {
+    "level": 1,
+    "title": "Layers for graph convolutional networks",
+    "start": 270,
+    "end": 273
+   },
+   {
+    "level": 1,
+    "title": "Edge graphs",
+    "start": 274,
+    "end": 274
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 275,
+    "end": 282
+   },
+   {
+    "level": 0,
+    "title": "Unsupervised learning",
+    "start": 283,
+    "end": 289
+   },
+   {
+    "level": 1,
+    "title": "Taxonomy of unsupervised learning models",
+    "start": 283,
+    "end": 283
+   },
+   {
+    "level": 1,
+    "title": "What makes a good generative model?",
+    "start": 284,
+    "end": 285
+   },
+   {
+    "level": 1,
+    "title": "Quantifying performance",
+    "start": 286,
+    "end": 287
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 288,
+    "end": 289
+   },
+   {
+    "level": 0,
+    "title": "Generative adversarial networks",
+    "start": 290,
+    "end": 317
+   },
+   {
+    "level": 1,
+    "title": "Discrimination as a signal",
+    "start": 290,
+    "end": 294
+   },
+   {
+    "level": 1,
+    "title": "Improving stability",
+    "start": 295,
+    "end": 300
+   },
+   {
+    "level": 1,
+    "title": "Progressive growing, minibatch discrimination, and truncation",
+    "start": 301,
+    "end": 302
+   },
+   {
+    "level": 1,
+    "title": "Conditional generation",
+    "start": 303,
+    "end": 304
+   },
+   {
+    "level": 1,
+    "title": "Image translation",
+    "start": 305,
+    "end": 309
+   },
+   {
+    "level": 1,
+    "title": "StyleGAN",
+    "start": 310,
+    "end": 311
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 312,
+    "end": 317
+   },
+   {
+    "level": 0,
+    "title": "Normalizing flows",
+    "start": 318,
+    "end": 340
+   },
+   {
+    "level": 1,
+    "title": "1D example",
+    "start": 318,
+    "end": 320
+   },
+   {
+    "level": 1,
+    "title": "General case",
+    "start": 321,
+    "end": 322
+   },
+   {
+    "level": 1,
+    "title": "Invertible network layers",
+    "start": 323,
+    "end": 330
+   },
+   {
+    "level": 1,
+    "title": "Multi-scale flows",
+    "start": 331,
+    "end": 331
+   },
+   {
+    "level": 1,
+    "title": "Applications",
+    "start": 332,
+    "end": 334
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 335,
+    "end": 340
+   },
+   {
+    "level": 0,
+    "title": "Variational autoencoders",
+    "start": 341,
+    "end": 362
+   },
+   {
+    "level": 1,
+    "title": "Latent variable models",
+    "start": 341,
+    "end": 341
+   },
+   {
+    "level": 1,
+    "title": "Nonlinear latent variable model",
+    "start": 342,
+    "end": 344
+   },
+   {
+    "level": 1,
+    "title": "Training",
+    "start": 345,
+    "end": 347
+   },
+   {
+    "level": 1,
+    "title": "ELBO properties",
+    "start": 348,
+    "end": 349
+   },
+   {
+    "level": 1,
+    "title": "Variational approximation",
+    "start": 350,
+    "end": 350
+   },
+   {
+    "level": 1,
+    "title": "The variational autoencoder",
+    "start": 350,
+    "end": 352
+   },
+   {
+    "level": 1,
+    "title": "The reparameterization trick",
+    "start": 353,
+    "end": 353
+   },
+   {
+    "level": 1,
+    "title": "Applications",
+    "start": 354,
+    "end": 356
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 357,
+    "end": 362
+   },
+   {
+    "level": 0,
+    "title": "Diffusion models",
+    "start": 363,
+    "end": 387
+   },
+   {
+    "level": 1,
+    "title": "Overview",
+    "start": 363,
+    "end": 363
+   },
+   {
+    "level": 1,
+    "title": "Encoder (forward process)",
+    "start": 364,
+    "end": 369
+   },
+   {
+    "level": 1,
+    "title": "Decoder model (reverse process)",
+    "start": 370,
+    "end": 370
+   },
+   {
+    "level": 1,
+    "title": "Training",
+    "start": 371,
+    "end": 374
+   },
+   {
+    "level": 1,
+    "title": "Reparameterization of loss function",
+    "start": 375,
+    "end": 376
+   },
+   {
+    "level": 1,
+    "title": "Implementation",
+    "start": 377,
+    "end": 381
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 382,
+    "end": 387
+   },
+   {
+    "level": 0,
+    "title": "Reinforcement learning",
+    "start": 388,
+    "end": 415
+   },
+   {
+    "level": 1,
+    "title": "Markov decision processes, returns, and policies",
+    "start": 388,
+    "end": 391
+   },
+   {
+    "level": 1,
+    "title": "Expected return",
+    "start": 392,
+    "end": 395
+   },
+   {
+    "level": 1,
+    "title": "Tabular reinforcement learning",
+    "start": 396,
+    "end": 399
+   },
+   {
+    "level": 1,
+    "title": "Fitted Q-learning",
+    "start": 400,
+    "end": 402
+   },
+   {
+    "level": 1,
+    "title": "Policy gradient methods",
+    "start": 403,
+    "end": 407
+   },
+   {
+    "level": 1,
+    "title": "Actor-critic methods",
+    "start": 408,
+    "end": 408
+   },
+   {
+    "level": 1,
+    "title": "Offline reinforcement learning",
+    "start": 409,
+    "end": 409
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 410,
+    "end": 415
+   },
+   {
+    "level": 0,
+    "title": "Why does deep learning work?",
+    "start": 416,
+    "end": 434
+   },
+   {
+    "level": 1,
+    "title": "The case against deep learning",
+    "start": 416,
+    "end": 416
+   },
+   {
+    "level": 1,
+    "title": "Factors that influence fitting performance",
+    "start": 417,
+    "end": 420
+   },
+   {
+    "level": 1,
+    "title": "Properties of loss functions",
+    "start": 421,
+    "end": 424
+   },
+   {
+    "level": 1,
+    "title": "Factors that determine generalization",
+    "start": 425,
+    "end": 428
+   },
+   {
+    "level": 1,
+    "title": "Do we need so many parameters?",
+    "start": 429,
+    "end": 431
+   },
+   {
+    "level": 1,
+    "title": "Do networks have to be deep?",
+    "start": 432,
+    "end": 432
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 433,
+    "end": 434
+   },
+   {
+    "level": 0,
+    "title": "Deep learning and ethics",
+    "start": 435,
+    "end": 450
+   },
+   {
+    "level": 1,
+    "title": "Value alignment",
+    "start": 435,
+    "end": 440
+   },
+   {
+    "level": 1,
+    "title": "Intentional misuse",
+    "start": 441,
+    "end": 442
+   },
+   {
+    "level": 1,
+    "title": "Other social, ethical, and professional issues",
+    "start": 443,
+    "end": 444
+   },
+   {
+    "level": 1,
+    "title": "Case study",
+    "start": 445,
+    "end": 445
+   },
+   {
+    "level": 1,
+    "title": "The value-free ideal of science",
+    "start": 446,
+    "end": 446
+   },
+   {
+    "level": 1,
+    "title": "Responsible AI research as a collective action problem",
+    "start": 447,
+    "end": 447
+   },
+   {
+    "level": 1,
+    "title": "Ways forward",
+    "start": 448,
+    "end": 448
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 449,
+    "end": 450
+   },
+   {
+    "level": 0,
+    "title": "Notation",
+    "start": 451,
+    "end": 453
+   },
+   {
+    "level": 0,
+    "title": "Mathematics",
+    "start": 454,
+    "end": 462
+   },
+   {
+    "level": 1,
+    "title": "Functions",
+    "start": 454,
+    "end": 455
+   },
+   {
+    "level": 1,
+    "title": "Binomial coefficients",
+    "start": 456,
+    "end": 456
+   },
+   {
+    "level": 1,
+    "title": "Vector, matrices, and tensors",
+    "start": 457,
+    "end": 459
+   },
+   {
+    "level": 1,
+    "title": "Special types of matrix",
+    "start": 460,
+    "end": 461
+   },
+   {
+    "level": 1,
+    "title": "Matrix calculus",
+    "start": 462,
+    "end": 462
+   },
+   {
+    "level": 0,
+    "title": "Probability",
+    "start": 463,
+    "end": 476
+   },
+   {
+    "level": 1,
+    "title": "Random variables and probability distributions",
+    "start": 463,
+    "end": 466
+   },
+   {
+    "level": 1,
+    "title": "Expectation",
+    "start": 467,
+    "end": 470
+   },
+   {
+    "level": 1,
+    "title": "Normal probability distribution",
+    "start": 471,
+    "end": 473
+   },
+   {
+    "level": 1,
+    "title": "Sampling",
+    "start": 474,
+    "end": 474
+   },
+   {
+    "level": 1,
+    "title": "Distances between probability distributions",
+    "start": 474,
+    "end": 476
+   },
+   {
+    "level": 0,
+    "title": "Bibliography",
+    "start": 477,
+    "end": 526
+   },
+   {
+    "level": 0,
+    "title": "Index",
+    "start": 527,
+    "end": 541
+   }
+  ]
+ },
+ "mlsysbook": {
+  "title": "Machine Learning Systems, Vol. 1 (Harvard)",
+  "type": "pdf",
+  "path": "09-mlops-and-ml-system-design/_books/Machine-Learning-Systems-Vol1.pdf",
+  "pages": 1089,
+  "chapter_level": 0,
+  "outline": [
+   {
+    "level": 0,
+    "title": "Foreword",
+    "start": 14,
+    "end": 14
+   },
+   {
+    "level": 0,
+    "title": "Author's Note",
+    "start": 14,
+    "end": 14
+   },
+   {
+    "level": 0,
+    "title": "Preface",
+    "start": 14,
+    "end": 26
+   },
+   {
+    "level": 0,
+    "title": "Acknowledgments",
+    "start": 27,
+    "end": 27
+   },
+   {
+    "level": 0,
+    "title": "A Note on AI Assistance",
+    "start": 27,
+    "end": 27
+   },
+   {
+    "level": 0,
+    "title": "Notation",
+    "start": 27,
+    "end": 45
+   },
+   {
+    "level": 0,
+    "title": "Introduction",
+    "start": 46,
+    "end": 73
+   },
+   {
+    "level": 1,
+    "title": "The AI Systems Moment",
+    "start": 47,
+    "end": 47
+   },
+   {
+    "level": 1,
+    "title": "From Code-Defined Logic to Data-Defined Behavior",
+    "start": 47,
+    "end": 49
+   },
+   {
+    "level": 1,
+    "title": "The Evolution of AI Bottlenecks",
+    "start": 50,
+    "end": 54
+   },
+   {
+    "level": 1,
+    "title": "The Bitter Lesson",
+    "start": 55,
+    "end": 55
+   },
+   {
+    "level": 1,
+    "title": "Defining ML Systems",
+    "start": 56,
+    "end": 58
+   },
+   {
+    "level": 1,
+    "title": "When ML Systems Fail Silently",
+    "start": 59,
+    "end": 59
+   },
+   {
+    "level": 1,
+    "title": "Iron Law of ML Systems",
+    "start": 60,
+    "end": 65
+   },
+   {
+    "level": 1,
+    "title": "Three Dimensions of ML Efficiency",
+    "start": 66,
+    "end": 68
+   },
+   {
+    "level": 1,
+    "title": "AI Engineering as a Discipline",
+    "start": 69,
+    "end": 70
+   },
+   {
+    "level": 1,
+    "title": "Book Organization",
+    "start": 71,
+    "end": 71
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 72,
+    "end": 72
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 73,
+    "end": 73
+   },
+   {
+    "level": 0,
+    "title": "Foundation Principles",
+    "start": 74,
+    "end": 79
+   },
+   {
+    "level": 0,
+    "title": "System Paradigms",
+    "start": 80,
+    "end": 123
+   },
+   {
+    "level": 1,
+    "title": "Four Deployment Regimes Across Nine Orders of Magnitude",
+    "start": 81,
+    "end": 81
+   },
+   {
+    "level": 1,
+    "title": "Physical Constraints on Deployment",
+    "start": 82,
+    "end": 84
+   },
+   {
+    "level": 1,
+    "title": "Analyzing Workloads",
+    "start": 85,
+    "end": 87
+   },
+   {
+    "level": 1,
+    "title": "System Balance and Hardware",
+    "start": 88,
+    "end": 91
+   },
+   {
+    "level": 1,
+    "title": "Cloud ML: Computational Power",
+    "start": 92,
+    "end": 95
+   },
+   {
+    "level": 1,
+    "title": "Edge ML: Latency and Privacy",
+    "start": 96,
+    "end": 102
+   },
+   {
+    "level": 1,
+    "title": "Mobile ML: Offline Intelligence",
+    "start": 103,
+    "end": 105
+   },
+   {
+    "level": 1,
+    "title": "TinyML: Ubiquitous Sensing",
+    "start": 106,
+    "end": 108
+   },
+   {
+    "level": 1,
+    "title": "Choosing a Deployment Paradigm",
+    "start": 109,
+    "end": 112
+   },
+   {
+    "level": 1,
+    "title": "Hybrid Architectures",
+    "start": 113,
+    "end": 116
+   },
+   {
+    "level": 1,
+    "title": "What Every Tier Shares",
+    "start": 117,
+    "end": 118
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 119,
+    "end": 119
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 120,
+    "end": 123
+   },
+   {
+    "level": 0,
+    "title": "ML Lifecycle",
+    "start": 124,
+    "end": 153
+   },
+   {
+    "level": 1,
+    "title": "The Lifecycle as a Loop",
+    "start": 125,
+    "end": 127
+   },
+   {
+    "level": 1,
+    "title": "How Decisions Cascade: The Constraint Propagation Principle",
+    "start": 128,
+    "end": 129
+   },
+   {
+    "level": 1,
+    "title": "Where the Hours Go: Quantifying the ML Lifecycle",
+    "start": 130,
+    "end": 130
+   },
+   {
+    "level": 1,
+    "title": "Stage Ownership and Hand-offs",
+    "start": 131,
+    "end": 133
+   },
+   {
+    "level": 1,
+    "title": "Stage 1: Problem Definition",
+    "start": 134,
+    "end": 135
+   },
+   {
+    "level": 1,
+    "title": "Stage 2: Data Collection and Preparation",
+    "start": 136,
+    "end": 138
+   },
+   {
+    "level": 1,
+    "title": "Stage 3: Model Development and Training",
+    "start": 139,
+    "end": 141
+   },
+   {
+    "level": 1,
+    "title": "Stage 4: Evaluation and Validation",
+    "start": 142,
+    "end": 144
+   },
+   {
+    "level": 1,
+    "title": "Stage 5: Deployment and Integration",
+    "start": 145,
+    "end": 146
+   },
+   {
+    "level": 1,
+    "title": "Stage 6: Monitoring and Maintenance",
+    "start": 147,
+    "end": 148
+   },
+   {
+    "level": 1,
+    "title": "Systems Thinking Across the Lifecycle",
+    "start": 149,
+    "end": 150
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 151,
+    "end": 151
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 152,
+    "end": 153
+   },
+   {
+    "level": 0,
+    "title": "Data Engineering",
+    "start": 154,
+    "end": 217
+   },
+   {
+    "level": 1,
+    "title": "Data as Code",
+    "start": 155,
+    "end": 156
+   },
+   {
+    "level": 1,
+    "title": "How Data Fails",
+    "start": 157,
+    "end": 160
+   },
+   {
+    "level": 1,
+    "title": "Requirements and Data Budget",
+    "start": 161,
+    "end": 165
+   },
+   {
+    "level": 1,
+    "title": "Data Acquisition",
+    "start": 166,
+    "end": 170
+   },
+   {
+    "level": 1,
+    "title": "Ingestion and Validation",
+    "start": 171,
+    "end": 178
+   },
+   {
+    "level": 1,
+    "title": "Data Labeling",
+    "start": 179,
+    "end": 187
+   },
+   {
+    "level": 1,
+    "title": "Data Processing",
+    "start": 188,
+    "end": 194
+   },
+   {
+    "level": 1,
+    "title": "Dataset Release",
+    "start": 195,
+    "end": 197
+   },
+   {
+    "level": 1,
+    "title": "Physics of Data",
+    "start": 198,
+    "end": 200
+   },
+   {
+    "level": 1,
+    "title": "Storage and Delivery",
+    "start": 201,
+    "end": 207
+   },
+   {
+    "level": 1,
+    "title": "Accepting the Pipeline",
+    "start": 208,
+    "end": 208
+   },
+   {
+    "level": 1,
+    "title": "Operational Data Health",
+    "start": 209,
+    "end": 213
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 214,
+    "end": 215
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 216,
+    "end": 217
+   },
+   {
+    "level": 0,
+    "title": "Development Principles",
+    "start": 218,
+    "end": 223
+   },
+   {
+    "level": 0,
+    "title": "Neural Computation",
+    "start": 224,
+    "end": 279
+   },
+   {
+    "level": 1,
+    "title": "From Logic to Arithmetic",
+    "start": 226,
+    "end": 227
+   },
+   {
+    "level": 1,
+    "title": "Computing with Patterns",
+    "start": 228,
+    "end": 232
+   },
+   {
+    "level": 1,
+    "title": "Neural Network Fundamentals",
+    "start": 233,
+    "end": 244
+   },
+   {
+    "level": 1,
+    "title": "Learning Process",
+    "start": 245,
+    "end": 269
+   },
+   {
+    "level": 1,
+    "title": "Inference Pipeline",
+    "start": 270,
+    "end": 271
+   },
+   {
+    "level": 1,
+    "title": "Handwritten Digit Recognition",
+    "start": 272,
+    "end": 275
+   },
+   {
+    "level": 1,
+    "title": "D·A·M Reading of Neural Computation",
+    "start": 276,
+    "end": 276
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 276,
+    "end": 277
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 278,
+    "end": 279
+   },
+   {
+    "level": 0,
+    "title": "Network Architectures",
+    "start": 280,
+    "end": 341
+   },
+   {
+    "level": 1,
+    "title": "Architectural Principles",
+    "start": 281,
+    "end": 282
+   },
+   {
+    "level": 1,
+    "title": "MLPs: Dense Pattern Processing",
+    "start": 283,
+    "end": 287
+   },
+   {
+    "level": 1,
+    "title": "CNNs: Spatial Pattern Processing",
+    "start": 288,
+    "end": 299
+   },
+   {
+    "level": 1,
+    "title": "Skip Connections and Normalization",
+    "start": 300,
+    "end": 302
+   },
+   {
+    "level": 1,
+    "title": "RNNs: Sequential Pattern Processing",
+    "start": 303,
+    "end": 307
+   },
+   {
+    "level": 1,
+    "title": "Attention: Dynamic Processing",
+    "start": 308,
+    "end": 313
+   },
+   {
+    "level": 1,
+    "title": "Transformers: Parallel Sequence Processing",
+    "start": 314,
+    "end": 321
+   },
+   {
+    "level": 1,
+    "title": "Sparse Architectures: Recommendation Systems",
+    "start": 322,
+    "end": 325
+   },
+   {
+    "level": 1,
+    "title": "Comparing and Choosing Architectures",
+    "start": 326,
+    "end": 336
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 337,
+    "end": 338
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 339,
+    "end": 341
+   },
+   {
+    "level": 0,
+    "title": "ML Frameworks",
+    "start": 342,
+    "end": 403
+   },
+   {
+    "level": 1,
+    "title": "Three Framework Problems",
+    "start": 343,
+    "end": 344
+   },
+   {
+    "level": 1,
+    "title": "Evolution of Framework Abstractions",
+    "start": 345,
+    "end": 347
+   },
+   {
+    "level": 1,
+    "title": "Execution: From Graphs to Kernels",
+    "start": 348,
+    "end": 363
+   },
+   {
+    "level": 1,
+    "title": "Differentiation: Automatic Gradient Computation",
+    "start": 364,
+    "end": 374
+   },
+   {
+    "level": 1,
+    "title": "Abstraction: Tensors, Devices, and Operations",
+    "start": 375,
+    "end": 383
+   },
+   {
+    "level": 1,
+    "title": "Modules: From Operations to Models",
+    "start": 384,
+    "end": 388
+   },
+   {
+    "level": 1,
+    "title": "Anatomy of a Training Step",
+    "start": 389,
+    "end": 392
+   },
+   {
+    "level": 1,
+    "title": "Major Frameworks: TensorFlow, PyTorch, and JAX",
+    "start": 393,
+    "end": 397
+   },
+   {
+    "level": 1,
+    "title": "Choosing a Framework",
+    "start": 398,
+    "end": 399
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 400,
+    "end": 400
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 401,
+    "end": 403
+   },
+   {
+    "level": 0,
+    "title": "Model Training",
+    "start": 404,
+    "end": 469
+   },
+   {
+    "level": 1,
+    "title": "From One Step to a Training Run",
+    "start": 405,
+    "end": 406
+   },
+   {
+    "level": 1,
+    "title": "Training-Time Law",
+    "start": 407,
+    "end": 409
+   },
+   {
+    "level": 1,
+    "title": "Computation and Memory Costs of Training",
+    "start": 410,
+    "end": 422
+   },
+   {
+    "level": 1,
+    "title": "Pipeline Architecture",
+    "start": 423,
+    "end": 433
+   },
+   {
+    "level": 1,
+    "title": "Identifying Bottlenecks",
+    "start": 434,
+    "end": 436
+   },
+   {
+    "level": 1,
+    "title": "Pipeline Optimizations",
+    "start": 437,
+    "end": 459
+   },
+   {
+    "level": 1,
+    "title": "Scaling Training Systems",
+    "start": 460,
+    "end": 466
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 467,
+    "end": 467
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 468,
+    "end": 469
+   },
+   {
+    "level": 0,
+    "title": "Optimization Principles",
+    "start": 470,
+    "end": 477
+   },
+   {
+    "level": 0,
+    "title": "Data Selection",
+    "start": 478,
+    "end": 529
+   },
+   {
+    "level": 1,
+    "title": "The Data Wall",
+    "start": 479,
+    "end": 481
+   },
+   {
+    "level": 1,
+    "title": "Measuring Data Value",
+    "start": 482,
+    "end": 489
+   },
+   {
+    "level": 1,
+    "title": "Static Pruning",
+    "start": 490,
+    "end": 497
+   },
+   {
+    "level": 1,
+    "title": "Dynamic Selection",
+    "start": 498,
+    "end": 502
+   },
+   {
+    "level": 1,
+    "title": "Synthetic Data Generation",
+    "start": 503,
+    "end": 505
+   },
+   {
+    "level": 1,
+    "title": "Learning from Unlabeled Data",
+    "start": 506,
+    "end": 508
+   },
+   {
+    "level": 1,
+    "title": "Selection Engineering",
+    "start": 509,
+    "end": 516
+   },
+   {
+    "level": 1,
+    "title": "Choosing a Selection Strategy",
+    "start": 517,
+    "end": 523
+   },
+   {
+    "level": 1,
+    "title": "Cross-Layer Interactions",
+    "start": 524,
+    "end": 524
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 525,
+    "end": 525
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 526,
+    "end": 529
+   },
+   {
+    "level": 0,
+    "title": "Model Compression",
+    "start": 530,
+    "end": 601
+   },
+   {
+    "level": 1,
+    "title": "Fitting the Deployment Budget",
+    "start": 532,
+    "end": 536
+   },
+   {
+    "level": 1,
+    "title": "Structural Optimization: Changing What the Model Computes",
+    "start": 537,
+    "end": 559
+   },
+   {
+    "level": 1,
+    "title": "Numerical Precision: Changing How Values Are Stored",
+    "start": 560,
+    "end": 580
+   },
+   {
+    "level": 1,
+    "title": "Hardware Implementation: Changing How the Model Executes",
+    "start": 581,
+    "end": 585
+   },
+   {
+    "level": 1,
+    "title": "Choosing and Combining Techniques",
+    "start": 586,
+    "end": 593
+   },
+   {
+    "level": 1,
+    "title": "Measuring Compression Gains",
+    "start": 594,
+    "end": 596
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 597,
+    "end": 598
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 599,
+    "end": 601
+   },
+   {
+    "level": 0,
+    "title": "Hardware Acceleration",
+    "start": 602,
+    "end": 683
+   },
+   {
+    "level": 1,
+    "title": "Anatomy of an Accelerator",
+    "start": 603,
+    "end": 607
+   },
+   {
+    "level": 1,
+    "title": "Hardware Specialization",
+    "start": 608,
+    "end": 612
+   },
+   {
+    "level": 1,
+    "title": "Compute Primitives",
+    "start": 613,
+    "end": 619
+   },
+   {
+    "level": 1,
+    "title": "Compute Units",
+    "start": 620,
+    "end": 627
+   },
+   {
+    "level": 1,
+    "title": "Memory Systems",
+    "start": 628,
+    "end": 637
+   },
+   {
+    "level": 1,
+    "title": "Performance Bounds",
+    "start": 638,
+    "end": 649
+   },
+   {
+    "level": 1,
+    "title": "Hardware Mapping",
+    "start": 650,
+    "end": 665
+   },
+   {
+    "level": 1,
+    "title": "Compilers and Runtimes",
+    "start": 666,
+    "end": 672
+   },
+   {
+    "level": 1,
+    "title": "Beyond One Accelerator",
+    "start": 673,
+    "end": 673
+   },
+   {
+    "level": 1,
+    "title": "Heterogeneous SoC Design",
+    "start": 673,
+    "end": 676
+   },
+   {
+    "level": 1,
+    "title": "Choosing an Accelerator",
+    "start": 677,
+    "end": 678
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 679,
+    "end": 680
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 681,
+    "end": 683
+   },
+   {
+    "level": 0,
+    "title": "Benchmarking",
+    "start": 684,
+    "end": 750
+   },
+   {
+    "level": 1,
+    "title": "The Benchmark–Production Gap",
+    "start": 685,
+    "end": 687
+   },
+   {
+    "level": 1,
+    "title": "Benchmark Carpentry",
+    "start": 688,
+    "end": 697
+   },
+   {
+    "level": 1,
+    "title": "Benchmarking Granularity",
+    "start": 698,
+    "end": 705
+   },
+   {
+    "level": 1,
+    "title": "Benchmark Suites",
+    "start": 706,
+    "end": 711
+   },
+   {
+    "level": 1,
+    "title": "Training Benchmarks",
+    "start": 712,
+    "end": 717
+   },
+   {
+    "level": 1,
+    "title": "Inference Benchmarks",
+    "start": 718,
+    "end": 726
+   },
+   {
+    "level": 1,
+    "title": "Power and Energy Measurement",
+    "start": 727,
+    "end": 731
+   },
+   {
+    "level": 1,
+    "title": "Benchmarking Best Practices",
+    "start": 732,
+    "end": 738
+   },
+   {
+    "level": 1,
+    "title": "Model and Data Evaluation",
+    "start": 739,
+    "end": 747
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 748,
+    "end": 749
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 750,
+    "end": 750
+   },
+   {
+    "level": 0,
+    "title": "Deployment Principles",
+    "start": 751,
+    "end": 759
+   },
+   {
+    "level": 0,
+    "title": "Model Serving",
+    "start": 760,
+    "end": 829
+   },
+   {
+    "level": 1,
+    "title": "The Serving Inversion",
+    "start": 761,
+    "end": 762
+   },
+   {
+    "level": 1,
+    "title": "Serving Modes and Placement",
+    "start": 763,
+    "end": 765
+   },
+   {
+    "level": 1,
+    "title": "Serving System Architecture",
+    "start": 766,
+    "end": 768
+   },
+   {
+    "level": 1,
+    "title": "Request Lifecycle",
+    "start": 769,
+    "end": 777
+   },
+   {
+    "level": 1,
+    "title": "Queuing Theory",
+    "start": 778,
+    "end": 784
+   },
+   {
+    "level": 1,
+    "title": "Throughput Optimization",
+    "start": 785,
+    "end": 796
+   },
+   {
+    "level": 1,
+    "title": "Inference Runtime Selection",
+    "start": 797,
+    "end": 801
+   },
+   {
+    "level": 1,
+    "title": "Node-Level Optimization",
+    "start": 802,
+    "end": 805
+   },
+   {
+    "level": 1,
+    "title": "Model Loading and Versioning",
+    "start": 806,
+    "end": 809
+   },
+   {
+    "level": 1,
+    "title": "LLM Serving",
+    "start": 810,
+    "end": 818
+   },
+   {
+    "level": 1,
+    "title": "Economics and Planning",
+    "start": 819,
+    "end": 823
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 824,
+    "end": 824
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 825,
+    "end": 829
+   },
+   {
+    "level": 0,
+    "title": "ML Operations",
+    "start": 830,
+    "end": 899
+   },
+   {
+    "level": 1,
+    "title": "Silent Failure in Production",
+    "start": 831,
+    "end": 834
+   },
+   {
+    "level": 1,
+    "title": "Five Operational Principles",
+    "start": 835,
+    "end": 837
+   },
+   {
+    "level": 1,
+    "title": "Technical Debt",
+    "start": 838,
+    "end": 844
+   },
+   {
+    "level": 1,
+    "title": "Development Infrastructure",
+    "start": 845,
+    "end": 851
+   },
+   {
+    "level": 1,
+    "title": "Releasing Models",
+    "start": 852,
+    "end": 859
+   },
+   {
+    "level": 1,
+    "title": "Production Monitoring",
+    "start": 860,
+    "end": 869
+   },
+   {
+    "level": 1,
+    "title": "Retraining Decisions",
+    "start": 870,
+    "end": 876
+   },
+   {
+    "level": 1,
+    "title": "Incident Response and Governance",
+    "start": 877,
+    "end": 882
+   },
+   {
+    "level": 1,
+    "title": "Operational Maturity",
+    "start": 883,
+    "end": 888
+   },
+   {
+    "level": 1,
+    "title": "Case Studies",
+    "start": 889,
+    "end": 894
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 895,
+    "end": 896
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 897,
+    "end": 899
+   },
+   {
+    "level": 0,
+    "title": "Responsible Engineering",
+    "start": 900,
+    "end": 945
+   },
+   {
+    "level": 1,
+    "title": "Responsibility as Systems Engineering",
+    "start": 901,
+    "end": 902
+   },
+   {
+    "level": 1,
+    "title": "Engineering Responsibility Gap",
+    "start": 903,
+    "end": 908
+   },
+   {
+    "level": 1,
+    "title": "Responsible Engineering Across the Lifecycle",
+    "start": 909,
+    "end": 926
+   },
+   {
+    "level": 1,
+    "title": "Environmental and Cost Awareness",
+    "start": 927,
+    "end": 931
+   },
+   {
+    "level": 1,
+    "title": "Data Governance and Compliance",
+    "start": 932,
+    "end": 939
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 940,
+    "end": 941
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 942,
+    "end": 945
+   },
+   {
+    "level": 0,
+    "title": "Conclusion",
+    "start": 946,
+    "end": 965
+   },
+   {
+    "level": 1,
+    "title": "The System Is the Model",
+    "start": 947,
+    "end": 947
+   },
+   {
+    "level": 1,
+    "title": "Lighthouse Models: Constraint Propagation",
+    "start": 948,
+    "end": 950
+   },
+   {
+    "level": 1,
+    "title": "Thirteen Quantitative Principles",
+    "start": 951,
+    "end": 954
+   },
+   {
+    "level": 1,
+    "title": "The Dual Mandate Revisited",
+    "start": 955,
+    "end": 955
+   },
+   {
+    "level": 1,
+    "title": "Future Directions",
+    "start": 956,
+    "end": 959
+   },
+   {
+    "level": 1,
+    "title": "The Engineering Responsibility",
+    "start": 960,
+    "end": 960
+   },
+   {
+    "level": 1,
+    "title": "Fallacies and Pitfalls",
+    "start": 960,
+    "end": 960
+   },
+   {
+    "level": 1,
+    "title": "Summary",
+    "start": 961,
+    "end": 965
+   },
+   {
+    "level": 0,
+    "title": "Appendices",
+    "start": 966,
+    "end": 1089
+   },
+   {
+    "level": 1,
+    "title": "The D·A·M Taxonomy",
+    "start": 966,
+    "end": 975
+   },
+   {
+    "level": 1,
+    "title": "Data Foundations",
+    "start": 976,
+    "end": 983
+   },
+   {
+    "level": 1,
+    "title": "Algorithm Foundations",
+    "start": 984,
+    "end": 999
+   },
+   {
+    "level": 1,
+    "title": "Machine Foundations",
+    "start": 1000,
+    "end": 1013
+   },
+   {
+    "level": 1,
+    "title": "System Assumptions",
+    "start": 1014,
+    "end": 1027
+   },
+   {
+    "level": 1,
+    "title": "Glossary",
+    "start": 1028,
+    "end": 1028
+   },
+   {
+    "level": 1,
+    "title": "References",
+    "start": 1028,
+    "end": 1071
+   },
+   {
+    "level": 1,
+    "title": "Index",
+    "start": 1072,
+    "end": 1089
+   }
+  ]
+ },
+ "thinkstats": {
+  "title": "Think Stats 3e (Downey) — notebooks",
+  "type": "notebooks",
+  "glob": "04-statistics-and-causal/_books/think-stats-3e/nb/chap*.ipynb"
+ },
+ "facure": {
+  "title": "Causal Inference for the Brave and True (Facure) — notebooks",
+  "type": "notebooks",
+  "glob": "04-statistics-and-causal/_books/causal-inference-brave-and-true/causal-inference-for-the-brave-and-true/[0-9]*.ipynb"
+ },
+ "islp-labs": {
+  "title": "ISLP labs — notebooks",
+  "type": "notebooks",
+  "glob": "05-machine-learning/_books/islp-labs/Ch*.ipynb"
+ },
+ "pyspark": {
+  "title": "Introduction to pyspark (Faria) — Quarto chapters",
+  "type": "text",
+  "glob": "08-data-engineering/_books/introduction-to-pyspark/Chapters/*.qmd"
+ },
+ "practical-python": {
+  "title": "Practical Python Programming (Beazley) — lesson notes",
+  "type": "text",
+  "glob": "02-python/01-practical-python/_reference-repo/Notes/*/*.md"
+ },
+ "python-mastery": {
+  "title": "Python Mastery (Beazley) — exercises",
+  "type": "text",
+  "glob": "02-python/02-python-mastery/_reference-repo/Exercises/*.md"
+ },
+ "pdsh": {
+  "title": "Python Data Science Handbook (VanderPlas) — notebooks",
+  "type": "notebooks",
+  "glob": "02-python/03-python-data-science-handbook/_reference-repo/notebooks/*.ipynb"
+ }
+}

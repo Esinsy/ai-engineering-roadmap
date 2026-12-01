@@ -10,16 +10,16 @@ Status: Not started
 
 ## Lessons
 
-- [ ] What Is the Shell
-- [ ] Navigation
-- [ ] Exploring the System
-- [ ] Manipulating Files
-- [ ] Working with Commands
-- [ ] Redirection
-- [ ] Expansion
-- [ ] Keyboard Tricks
-- [ ] Permissions
-- [ ] Processes
+- [ ] 1 – What Is the Shell? (p. 26–30)
+- [ ] 2 – Navigation (p. 31–36)
+- [ ] 3 – Exploring the System (p. 37–49)
+- [ ] 4 – Manipulating Files and Directories (p. 50–67)
+- [ ] 5 – Working with Commands (p. 68–79)
+- [ ] 6 – Redirection (p. 80–94)
+- [ ] 7 – Seeing the World as the Shell Sees It (p. 95–107)
+- [ ] 8 – Advanced Keyboard Tricks (p. 108–116)
+- [ ] 9 – Permissions (p. 117–136)
+- [ ] 10 – Processes (p. 137–156)
 
 ## Files
 

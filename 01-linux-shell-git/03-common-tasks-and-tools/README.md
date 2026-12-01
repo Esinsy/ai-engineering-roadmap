@@ -10,12 +10,14 @@ Status: Not started
 
 ## Lessons
 
-- [ ] Package Management
-- [ ] Networking
-- [ ] Searching for Files
-- [ ] Archiving and Backup
-- [ ] Regular Expressions
-- [ ] Text Processing
+- [ ] 14 – Package Management (p. 206–216)
+- [ ] 16 – Networking (p. 240–255)
+- [ ] 17 – Searching for Files (p. 256–272)
+- [ ] 18 – Archiving and Backup (p. 273–290)
+- [ ] 19 – Regular Expressions (p. 291–312)
+- [ ] 20 – Text Processing (p. 313–356)
+- [ ] 21 – Formatting Output (p. 357–378)
+- [ ] Optional: 15 – Storage Media, 22 – Printing, 23 – Compiling Programs
 
 ## Files
 

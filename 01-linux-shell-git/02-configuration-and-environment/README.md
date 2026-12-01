@@ -10,9 +10,9 @@ Status: Not started
 
 ## Lessons
 
-- [ ] The Environment
-- [ ] A Gentle Introduction to vi
-- [ ] Customizing the Prompt
+- [ ] 11 – The Environment (p. 158–173)
+- [ ] 12 – A Gentle Introduction to vi(m) (p. 174–194)
+- [ ] 13 – Customizing the Prompt (p. 195–204)
 
 ## Files
 
