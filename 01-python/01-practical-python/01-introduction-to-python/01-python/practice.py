@@ -24,7 +24,10 @@
 #    (`_` only exists in the REPL, so here use the variable names.)
 
 # %%
-
+profit = (711.25-235.14)*75
+print(profit)
+profit_after_fee = profit * 0.80
+profit_after_fee
 
 # %%
 assert round(profit, 2) == 35708.25
@@ -42,8 +45,10 @@ print("Exercise 1.1 passed ✓")
 #    Guess the result of `round(2.5)`, check it in the REPL, and store Python's answer in `round_2_5`.
 
 # %%
+round_2_5 = round(2.5) #round 2 decimal point
 
-
+round(3.5)
+round(4.5)
 # %%
 assert round_2_5 == round(2.5)
 print("Exercise 1.2 passed ✓ — was your guess right?")
@@ -67,7 +72,7 @@ print("Exercise 1.2 passed ✓ — was your guess right?")
 # Note: the basic REPL accepts one statement at a time; paste them one by one.
 #
 # [practice.py — code cell] As comments, answer: what does the `...` prompt mean, and why does the
-# `for` loop need an empty line before it runs?
+# `for` loop need an empty line before it runs? # .... is indented line
 
 # %%
 
@@ -92,8 +97,16 @@ print("Exercise 1.2 passed ✓ — was your guess right?")
 # return, what does `parse` do, what does `findall('.//prdctdn')` look for?
 # Extra exercise 3 lets you try the same idea without an API key.
 
+# u = urllib.request.urlopen(url) -> connects to the URL and returns a file-like object (HTTPResponse);
+#     we can read the server's answer from u like reading a file
+#     u is like an open file-like object that we can read the response from
+# u = urllib.request.urlopen(...) -> url
+# doc = parse(u) -> reads the XML text from u and builds a tree of elements (an ElementTree)
+# print(...) -> prints a header line before the results
+# "Arrival time in minutes"
+# doc.findall('.//prdctdn') -> returns a list of ALL <prdctdn> elements, at any depth in the tree
+#     ('.//' means "search everywhere below here"); the for loop takes them one by one as pt
 # %%
-
 
 # %% [markdown]
 # ## Extra exercises
@@ -116,8 +129,24 @@ print("Exercise 1.2 passed ✓ — was your guess right?")
 # - `pnl_pct`     — `pnl_net` as a percentage of `total_cost`, rounded to 2 decimals
 
 # %%
+aa_cost = 100 * 32.20
+ibm_cost = 50 * 91.10
+cat_cost = 150 * 83.44
+total_cost = aa_cost + ibm_cost + cat_cost
+print(total_cost)
 
+aa_value = 100 * 39.48
+ibm_value = 50 * 106.28
+cat_value = 150 * 35.46
+total_value = aa_value + ibm_value + cat_value
+print(total_value)
 
+pnl = total_value - total_cost
+print(pnl)
+pnl_net = pnl - total_value * 0.005
+print(pnl_net)
+pnl_pct = round(pnl_net / total_cost * 100, 2)
+print(pnl_pct)
 # %%
 assert round(total_cost, 2) == 20291.0
 assert round(total_value, 2) == 14581.0
@@ -136,7 +165,7 @@ print("Extra 1 passed ✓")
 #    (it should equal `Decimal("0.3")`).
 
 # %%
-
+from decimal import Decimal
 
 # %%
 from decimal import Decimal

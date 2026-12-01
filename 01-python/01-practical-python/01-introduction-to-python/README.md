@@ -7,10 +7,10 @@ Status: In progress
 ## Lessons
 
 - [~] `01-python/` — 1.1 Python (4 exercises)
-  - [ ] Exercise 1.1: Using Python as a Calculator
-  - [ ] Exercise 1.2: Getting help
-  - [ ] Exercise 1.3: Cutting and Pasting
-  - [ ] Exercise 1.4: Where is My Bus?
+  - [x] Exercise 1.1: Using Python as a Calculator
+  - [x] Exercise 1.2: Getting help
+  - [-] Exercise 1.3: Cutting and Pasting (skipped)
+  - [x] Exercise 1.4: Where is My Bus? (done live with the ECB exchange-rate XML; the CTA API needs a key)
 - [ ] `02-a-first-program/` — 1.2 A First Program (2 exercises)
   - [ ] Exercise 1.5: The Bouncing Ball
   - [ ] Exercise 1.6: Debugging
