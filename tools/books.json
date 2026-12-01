@@ -5514,5 +5514,20 @@
   "title": "Python Data Science Handbook (VanderPlas) — notebooks",
   "type": "notebooks",
   "glob": "01-python/03-python-data-science-handbook/_reference-repo/notebooks/*.ipynb"
+ },
+ "numpy100": {
+  "title": "numpy-100 (Rougier) — exercises only; never open *with_solutions* unless asked",
+  "type": "text",
+  "glob": "01-python/_books/numpy-100/100_Numpy_exercises.md"
+ },
+ "pandas-ex": {
+  "title": "pandas_exercises (guipsamora) — Exercises.ipynb only; never open Solutions unless asked",
+  "type": "notebooks",
+  "glob": "01-python/_books/pandas_exercises/*/*/Exercises.ipynb"
+ },
+ "handson-mlp": {
+  "title": "Géron, Hands-On ML with Scikit-Learn and PyTorch — official notebooks (ageron/handson-mlp)",
+  "type": "notebooks",
+  "glob": "04-machine-learning/_books/handson-mlp/[0-9]*.ipynb"
  }
 }

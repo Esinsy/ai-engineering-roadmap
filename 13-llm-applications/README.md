@@ -7,7 +7,9 @@ Status: Not started · Prerequisites: 12 LLM foundations
 ## Sources
 
 - [Anthropic — Prompt Engineering Interactive Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) — free notebooks
-- [anthropics/courses](https://github.com/anthropics/courses) — API, real-world prompting, evals, tool use
+- [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) — current API, tool use, RAG and eval recipes (first choice)
+- [Anthropic Academy](https://anthropic.skilljar.com/) — Claude API and MCP courses
+- [anthropics/courses](https://github.com/anthropics/courses) — archived Aug 2026 (read-only); still useful for API basics, prompting, evals, tool use
 - [claude-cookbooks](https://github.com/anthropics/claude-cookbooks) — recipes
 - [Maxime Labonne — llm-course (LLM Engineer part)](https://github.com/mlabonne/llm-course) — free
 

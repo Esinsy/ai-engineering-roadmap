@@ -10,7 +10,9 @@ Live-coding, concept and case practice that runs alongside every topic (see the 
 | `case-studies/` | Business and system-design cases |
 | `mock/` | Mock interviews |
 
-Log every solved question in the table below: date, platform, question link, topic, solved without hints (yes/no), redo date.
+Also: `patterns.md` (pattern notebook) and `katas.md` (speed drills).
 
-| Date | Platform | Question | Topic | No hints | Redo |
-|---|---|---|---|---|---|
+Log every solved question below (Claude fills it). Never copy a platform's question text: link + one-line summary. Targets: easy ≤ 10 min, medium ≤ 20 min, hard ≤ 35 min.
+
+| Date | Platform | Question (link) | Pattern | Difficulty | Minutes | Target | Hint level | Redo |
+|---|---|---|---|---|---|---|---|---|

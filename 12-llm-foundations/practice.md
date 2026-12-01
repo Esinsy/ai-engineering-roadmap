@@ -8,4 +8,4 @@ At the end of every lesson Claude Code tells you which of these to do, in which 
 
 ## Interview prep
 
-- [ ] [SimranAnand1/LLMInterviewQuestions](https://github.com/SimranAnand1/LLMInterviewQuestions) and alirezadir's GenAI section; frequent: attention complexity, KV cache, positional encoding, how LoRA works
+- [ ] [alirezadir/AIMLInterviews](https://github.com/alirezadir/AIMLInterviews) GenAI section; frequent: attention complexity, KV cache, positional encoding, how LoRA works

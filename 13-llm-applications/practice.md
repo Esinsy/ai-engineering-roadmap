@@ -4,7 +4,7 @@ At the end of every lesson Claude Code tells you which of these to do, in which 
 
 ## Practice
 
-- [ ] Exercises in Anthropic's prompt tutorial and the notebook assignments in anthropics/courses
+- [ ] Exercises in Anthropic's prompt tutorial and the notebook assignments in anthropics/courses (archived Aug 2026, read-only) and the eval notebooks in claude-cookbooks
 
 ## Interview prep
 

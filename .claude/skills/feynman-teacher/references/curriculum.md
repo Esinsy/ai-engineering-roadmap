@@ -140,7 +140,7 @@ Read the section of the current topic before every `teach`. Each topic folder's 
 
 ## 13 · LLM applications: prompting, RAG, agents, evals (`13-llm-applications/`)
 
-**Sources:** Anthropic — Prompt Engineering Interactive Tutorial; anthropics/courses; claude-cookbooks; Maxime Labonne — llm-course (LLM Engineer part)
+**Sources:** Anthropic — Prompt Engineering Interactive Tutorial; claude-cookbooks; Anthropic Academy; anthropics/courses (archived Aug 2026, read-only); Maxime Labonne — llm-course (LLM Engineer part)
 
 **Lesson groups:** 13.1 Prompt engineering · 13.2 Claude API · 13.3 Recipes · 13.4 RAG and vector search · 13.5 Agents · 13.6 Production
 
@@ -148,7 +148,7 @@ Read the section of the current topic before every `teach`. Each topic folder's 
 
 **Misconceptions to catch:** RAG chunking and retrieval quality vs the model; evaluating by eyeballing; agents where a workflow is enough; prompt injection through retrieved text.
 
-**Exercises from:** Exercises in Anthropic's prompt tutorial and the notebook assignments in anthropics/courses
+**Exercises from:** Exercises in Anthropic's prompt tutorial and the notebook assignments in anthropics/courses (archived) and claude-cookbooks
 
 ## 14 · LLMOps: evaluation, monitoring, cost (`14-llmops/`)
 
@@ -160,7 +160,7 @@ Read the section of the current topic before every `teach`. Each topic folder's 
 
 **Misconceptions to catch:** Judging with an LLM judge without validating it; no regression evals; token cost blind spots; logging sensitive data.
 
-**Exercises from:** Chapter summaries and notes in aie-book; the prompt evaluation course in anthropics/courses
+**Exercises from:** Chapter summaries and notes in aie-book; the prompt evaluation course in anthropics/courses (archived) and claude-cookbooks
 
 ## 15 · Claude and Claude Code (`15-claude-code/`)
 

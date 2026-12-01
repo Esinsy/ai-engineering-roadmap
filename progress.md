@@ -9,7 +9,7 @@ Lesson-level detail lives in each folder's `README.md`. Mark items here at cours
 
 ## Order (chosen)
 
-Strong core first, then the rest. `/teach next` follows this order; I say "bu bölümü geçelim" for anything I already know and it is skipped (`[-]`).
+The 16-week sprint below sets the order now; the phases are the long-term map. Strong core first, then the rest. `/teach next` follows this order; I say "bu bölümü geçelim" for anything I already know and it is skipped (`[-]`).
 
 **Phase 1 — core muscles (Python, SQL, statistics, ML) + StrataScratch**
 1. 01 Python — Practical Python → Python Data Science Handbook (NumPy, pandas, Matplotlib). StrataScratch Python/pandas questions after each group (target: 40+).
@@ -21,6 +21,59 @@ Topic projects of 01–04. Capstone 1 (warehouse + automation) after 05.4 shell 
 **Phase 2 — engineering:** 05 Linux, shell, Git (incl. GitHub in depth) → 06 Time series → 07 Docker → 08 Data engineering → 09 MLOps → 10 AWS.
 
 **Phase 3 — deep learning and LLMs:** 11 → 12 → 13 → 14 → 15, then capstones 3–4.
+
+## 16-week sprint (current plan)
+
+Goal: a strong technical core and a GitHub portfolio for AI Data Scientist / AI Data Engineer / AI-ML Engineer roles, while applying for jobs. ~20–25 h/week. **ML before data engineering.** `/plan` shows where I am; `/pause` and `/resume` handle interviews (dates shift). How Claude runs it: `.claude/skills/feynman-teacher/references/plan-and-books.md`.
+
+Status: active
+
+| Week | Dates | Focus | Sources | Done when |
+|---|---|---|---|---|
+| 1 | Nov 30 – Dec 6 | Python core: Practical Python ch. 1–2 | practical-python | ch. 1–2 exercises; first katas (CSV, dict counting) |
+| 2 | Dec 7 – 13 | Python: ch. 3 (functions, modules), ch. 6.1–6.2 (generators), ch. 8.1 (pytest); pandas start | practical-python, PDSH ch. 3, pandas_exercises 01–02 | `report.py` works with tests; 10 pandas exercises |
+| 3 | Dec 14 – 20 | NumPy + pandas in depth (groupby, merge, pivot, time series basics); SQL basics → joins | PDSH ch. 2–3, numpy-100 (1–40), pandas_exercises 03–09; topic 02 | 15 StrataScratch pandas (easy/medium) |
+| 4 | Dec 21 – 27 | SQL: CTEs, window functions, date logic; statistics through simulation (distributions, CLT, CI, A/B test) | topic 02, Think Stats 3e | 25 StrataScratch SQL; bootstrap + A/B test katas |
+| 5 | Dec 28 – Jan 3 | ML: Géron ch. 1–2, end-to-end project, scikit-learn `Pipeline` | handson-mlp 01–02 (+ book) | pipeline on a new dataset from scratch |
+| 6 | Jan 4 – 10 | ML: ch. 3 classification metrics, ch. 4 training models (GD, regularization from scratch) | handson-mlp 03–04 | NumPy GD + Ridge from scratch; metrics kata |
+| 7 | Jan 11 – 17 | ML: ch. 5–6 trees and ensembles, ch. 7 dimensionality reduction (light); Practical Python ch. 9 packages | handson-mlp 05–07, practical-python | Géron ch. 2–7 mastery check |
+| 8 | Jan 18 – 24 | **Project 1:** ML service — training pipeline, MLflow tracking, FastAPI endpoint, tests, Docker, README | Made-With-ML (reference) | repo public, README with results and business summary |
+| 9 | Jan 25 – 31 | DE: Docker, Postgres, data modelling (star schema) | Practical Data Engineering, DE zoomcamp | ingestion into Postgres in Docker |
+| 10 | Feb 1 – 7 | DE: dbt (models, tests, docs) | Practical DE, dbt docs | dbt project with tests |
+| 11 | Feb 8 – 14 | DE: Airflow 3 + data quality; **Project 2** start. LLM: Claude API basics | Practical DE, Airflow docs, claude-cookbooks | DAG runs end to end |
+| 12 | Feb 15 – 21 | **Project 2** finish (ingest → dbt → orchestrate → quality → dashboard); embeddings | DE zoomcamp, claude-cookbooks | repo public with architecture diagram |
+| 13 | Feb 22 – 28 | RAG: chunking, embeddings, pgvector, retrieval quality | RAG_Techniques, llm-course | retrieval eval (recall@k) on my own data |
+| 14 | Mar 1 – 7 | Tool use, MCP, evals | claude-cookbooks, Anthropic Academy | eval set + score report |
+| 15 | Mar 8 – 14 | **Project 3:** RAG/agent app with evals; AWS basics (S3, IAM, ECR, Lambda) | — | repo public, deployed or deployable |
+| 16 | Mar 15 – 21 | PySpark / Databricks Free Edition week; portfolio polish (pins, READMEs, profile) | introduction-to-pyspark, Spark docs | Spark notebook project; profile updated |
+
+Cases (business/analytics/system design) start gradually after Project 1 (≈ week 8), 1–2 a month, when I choose.
+
+Pause log:
+- (none yet)
+
+### Purchases
+
+| Book | Buy by | Reminder |
+|---|---|---|
+| Géron, Hands-On ML with Scikit-Learn and PyTorch (2025) — DRM e-book or O'Reilly subscription | week 5 | week 4 |
+| Practical Data Engineering (Leanpub, DRM-free PDF → `08-data-engineering/_books/`) | week 9 | week 8 |
+
+### Book mastery
+
+A chapter is done when: key code written from scratch · end-of-chapter exercises solved · one interview question answered · its common snippet is a kata.
+
+| Book / repo | Chapters done | % | Mastery check |
+|---|---|---|---|
+| Practical Python | 0 / 9 | 0% | — |
+| Python Data Science Handbook (ch. 2–4) | 0 / 3 | 0% | — |
+| Think Stats 3e (selected) | 0 / 6 | 0% | — |
+| Géron, Hands-On ML (ch. 1–7) | 0 / 7 | 0% | — |
+| Practical Data Engineering | 0 / — | 0% | — |
+
+### Park list (after the sprint, or when a job needs it)
+
+Python Mastery · ISLP · causal inference (Facure) · the full Linux book (TLCL beyond the basics) · Kubernetes · deep learning (UDL, Géron ch. 9+) and LLMs from Scratch (Raschka) · time series · AWS certification. These folders are hidden in VS Code by `.vscode/settings.json` (focus view); nothing is deleted.
 
 ## Stage 0: VS Code and tools (`00-vscode-and-tools/`)
 

@@ -1,0 +1,14 @@
+{
+  // Focus view: parked topics are hidden from the Explorer, search and Quick Open.
+  // Nothing is deleted. To show a folder again, set its line to false (or delete the line).
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true,
+    "**/.ipynb_checkpoints": true,
+    "01-python/02-python-mastery": true,
+    "06-time-series": true,
+    "11-deep-learning-and-nlp": true,
+    "12-llm-foundations": true
+  },
+  "editor.wordWrap": "on"
+}

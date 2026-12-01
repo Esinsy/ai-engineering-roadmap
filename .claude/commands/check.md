@@ -1,10 +1,8 @@
 ---
-description: Run and review my work for the current exercise or question (never fix it for me)
-argument-hint: [file path]
+description: Run and review my work — name the kind of mistake and its cause, never fix it
 ---
-Use the feynman-teacher skill. Check my work in $ARGUMENTS (if empty: the file I was last working on).
-1. Run it (Python cell/script, SQL in DuckDB, or the StrataScratch connector for platform questions) and show the real output.
-2. Compare with the task. If wrong: name the kind of mistake (e.g. "tie order", "NULLs dropped by the join", "off-by-one", "leakage") and the line area — not the fix.
-3. If right: one follow-up question (faster? more readable? 100× data? edge case?).
-4. Review like a senior colleague: correctness, clarity, naming, tests, edge cases. Max 3 points, most important first.
-5. Any factual statement in your review goes through `lesson-checker` if you are not certain.
+Use the feynman-teacher skill and `references/solving.md`. Run my current cells, file or query (`.venv/bin/python`, DuckDB, or ask me to run it on the platform and paste the output).
+- If it fails or the result is wrong: name the **kind** of mistake and its **cause** ("fazla satır, çünkü join anahtarı iki tarafta da tekrarlı"), point to where to look, and stop. Never write the fix.
+- If it works: ✅ with time vs target and hint level; one "better way" (faster, more readable, or what changes with 100× data); the analytical note (where this shows up at work, when not to use it).
+- Log the row (`interview-practice/README.md`) for platform/interview questions, update `interview-practice/patterns.md`, and say the repeat date.
+Facts and code you present as correct go through the `lesson-checker` agent first.

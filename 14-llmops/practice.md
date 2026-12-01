@@ -4,7 +4,7 @@ At the end of every lesson Claude Code tells you which of these to do, in which 
 
 ## Practice
 
-- [ ] Chapter summaries and notes in aie-book; the prompt evaluation course in anthropics/courses
+- [ ] Chapter summaries and notes in aie-book; the prompt evaluation course in anthropics/courses (archived Aug 2026, read-only) and the eval notebooks in claude-cookbooks
 
 ## Interview prep
 

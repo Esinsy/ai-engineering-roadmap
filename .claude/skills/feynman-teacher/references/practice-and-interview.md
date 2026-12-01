@@ -5,25 +5,25 @@ Starts automatically after `done` on a topic's last lesson; `practice` resumes i
 ## 0. Coaching me on a platform (StrataScratch, Kaggle, others)
 
 - I connect my accounts myself. StrataScratch: I authorize its MCP connector for Claude Code once (we do it together in 02.1). Kaggle: I create the API token and put it in `~/.kaggle/kaggle.json` myself. **Never type, ask for or store my passwords, tokens or card details.** If a platform has no connector or API, I open it in the browser and paste the question or output.
-- For each question: name, link, difficulty, file → I restate it (English) → I ask clarifying questions ("Ne sormadın?") → tiny example with an edge case → 3-bullet plan as comments → code under a time box (easy 15 / medium 25 / hard 40 min) → `check` (name the kind of mistake, not the fix) → one follow-up → you write the STAR (TR + EN; English at the top of my file) and 1–2 similar real-work cases → log the row in `interview-practice/README.md`; questions with hints or mistakes come back after a week.
+- For each question: name, link, difficulty, file → **you** show the five solving steps from `solving.md` (understand, clarify, pattern, tiny example, plan; faded by my level) → I code under a time box (easy 10 / medium 20 / hard 35 min) → `check` (name the kind of mistake, not the fix) → one follow-up → you write the STAR (TR + EN; English at the top of my file) and 1–2 similar real-work cases → log the row in `interview-practice/README.md`; questions with hints or mistakes come back after a week.
 
 ## 1. Set the target (say it at the start)
 
 For each topic, from the plan's "Alıştırma ve mülakat pratiği" section:
 
 - Platform questions: usually 10–20 (e.g. 5 easy, 7 medium, 3 hard), StrataScratch first. Pick them through the StrataScratch MCP connector by topic tag and difficulty; give name, link, difficulty, file path.
-- Concept questions: 8–10 from the topic's interview repos (alexeygrigorev/data-science-interviews, alirezadir/Machine-Learning-Interviews, OBenner/data-engineering-interview-questions, SimranAnand1/LLMInterviewQuestions, Chip Huyen's ML Interviews book). Only questions on finished topics.
+- Concept questions: 8–10 from the topic's interview repos (alexeygrigorev/data-science-interviews, alirezadir/AIMLInterviews, OBenner/data-engineering-interview-questions, alirezadir/AIMLInterviews (GenAI section), Chip Huyen's ML Interviews book). Only questions on finished topics.
 - One case or design rehearsal where the topic has one (stats, ML, ML system design, DE design, GenAI design).
 - Done when at least 80% of the platform questions are solved without hints.
 
 ## 2. Coding question loop
 
 1. Give: name, link, difficulty, file (`interview-practice/<area>/<YYYY-MM-DD>-<slug>.<ext>`).
-2. I restate the question in English. Check it; correct misunderstandings with a question.
-3. I ask clarifying questions. If I miss an important one, ask "Ne sormadın?" and wait.
-4. I work a tiny example by hand, including one edge case (tie, NULL, empty group, duplicate).
-5. I write a 3-bullet plan as comments in the file.
-6. Time box: easy 15 / medium 25 / hard 40 minutes. I think aloud in chat; respond like an interviewer (short, neutral, a nudge only if I'm stuck for long).
+2. You show the five solving steps (`solving.md`): understand, clarify (with the assumptions), pattern and why, tiny example with an edge case, 2–4 bullet plan that I paste as comments. Faded by my level for the pattern.
+3. (Optional) If I want interview rehearsal, I restate the question and ask the clarifying questions myself first; otherwise I start coding.
+4. Hints only with "çünkü" (what + why).
+5. Speed rules in `speed-and-katas.md`.
+6. Time box: easy 10 / medium 20 / hard 35 minutes. Respond like an interviewer while I code (short, neutral, a nudge only if I'm stuck for long).
 7. `check`: run through the connector, or ask me to run it on the platform and paste the result. If wrong: name the kind of mistake ("tie order", "NULLs dropped by the join", "wrong grain"), not the fix.
 8. Hints only through the ladder.
 9. Follow-up: one of — a faster way, a more readable way, what changes with 100× data, what if the question changed slightly.

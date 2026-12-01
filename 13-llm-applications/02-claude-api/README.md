@@ -20,3 +20,5 @@ Status: Not started
 - `practice.py`: your exercises and solutions (Claude writes the tasks)
 - `notes.md`: summary and interpretation (Claude writes, TR + EN)
 - `reading-notes.md`: created when you read a paper or post for this group
+
+> `anthropics/courses` was archived in Aug 2026 (read-only). Where a notebook is outdated, use the matching recipe in [claude-cookbooks](https://github.com/anthropics/claude-cookbooks).
