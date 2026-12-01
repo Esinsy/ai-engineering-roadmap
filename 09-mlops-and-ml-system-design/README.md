@@ -2,7 +2,7 @@
 
 Turn a model into a reliable system: data, training, testing, serving, monitoring, and design interviews.
 
-Status: Not started · Prerequisites: 05 ML, 07 Docker, 08 Data engineering
+Status: Not started · Prerequisites: 04 ML, 07 Docker, 08 Data engineering
 
 ## Sources
 
@@ -14,7 +14,7 @@ Book PDFs go in `_books/` inside this folder. It is git-ignored: books are never
 
 ## Environment
 
-MLflow, FastAPI, pytest and GitHub Actions; needs 05, 07 and 08.
+MLflow, FastAPI, pytest and GitHub Actions; needs 04, 07 and 08.
 
 ## Lesson groups
 

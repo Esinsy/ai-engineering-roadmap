@@ -1,0 +1,2 @@
+-- 02.5 Warehouse project — practice
+-- Queries are added during `teach 02.5`. Run with DuckDB.

@@ -33,5 +33,5 @@ After each check, set `next review` from the new level: level 0 → tomorrow · 
 ## Concepts
 | Concept | Topic/lesson | Level | Last checked | Next review | Note |
 |---|---|---|---|---|---|
-| SQL window functions: PARTITION BY | 03.4 | 2 | 2026-12-10 | 2026-12-17 | mixed up RANK vs DENSE_RANK |
+| SQL window functions: PARTITION BY | 02.4 | 2 | 2026-12-10 | 2026-12-17 | mixed up RANK vs DENSE_RANK |
 ```

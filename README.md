@@ -16,12 +16,12 @@ A public, structured learning journey by a data scientist and data engineer with
 
 | # | Topic | Main source | Status |
 | --- | --- | --- | --- |
-| 00 | VS Code and developer tools | Hands-on lessons with Claude Code | 🟡 5 / 14 lessons |
-| 01 | Linux, shell and Git | *The Linux Command Line* (Shotts), *Pro Git* | ⚪ Planned |
-| 02 | Python | Beazley — *Practical Python*, *Python Mastery*; VanderPlas — *Python Data Science Handbook* | 🟡 Started |
-| 03 | SQL and data modeling | Software Carpentry *Databases and SQL*, DuckDB | ⚪ Planned |
-| 04 | Statistics and causal inference | Downey — *Think Stats 3e*; Facure — *Causal Inference for the Brave and True* | ⚪ Planned |
-| 05 | Machine learning | *ISLP*; Géron — *Hands-On Machine Learning (Scikit-Learn & PyTorch)* | ⚪ Planned |
+| 00 | VS Code and developer tools | Hands-on lessons with Claude Code | 🟢 13 / 14 lessons |
+| 01 | Python | Beazley — *Practical Python*, *Python Mastery*; VanderPlas — *Python Data Science Handbook* | 🟡 Started |
+| 02 | SQL and data modeling | Software Carpentry *Databases and SQL*, DuckDB | ⚪ Planned |
+| 03 | Statistics and causal inference | Downey — *Think Stats 3e*; Facure — *Causal Inference for the Brave and True* | ⚪ Planned |
+| 04 | Machine learning | *ISLP*; Géron — *Hands-On Machine Learning (Scikit-Learn & PyTorch)* | ⚪ Planned |
+| 05 | Linux, shell and Git | *The Linux Command Line* (Shotts), *Pro Git* | ⚪ Planned |
 | 06 | Time series forecasting | Hyndman et al. — *Forecasting: Principles and Practice, the Pythonic Way* | ⚪ Planned |
 | 07 | Docker | Poulton — *Docker Deep Dive* | ⚪ Planned |
 | 08 | Data engineering | *Practical Data Engineering*; *Learning Spark 2e* | ⚪ Planned |
@@ -48,11 +48,11 @@ Detailed progress: [`progress.md`](progress.md) · Full plan: [`learning-plan.md
 | Folder | Contents |
 | --- | --- |
 | `00-vscode-and-tools/` | Hands-on lessons: editor, terminal, Python, Git, GitHub, Claude Code |
-| `01-linux-shell-git/` | Linux, shell scripting, Git, GitHub in depth |
-| `02-python/` | Practical Python, Python Mastery, Python Data Science Handbook |
-| `03-sql/` | SQL with DuckDB on public data |
-| `04-statistics-and-causal/` | Statistics and causal inference |
-| `05-machine-learning/` | Classical ML (ISLP, Géron ch. 1–9) |
+| `05-linux-shell-git/` | Linux, shell scripting, Git, GitHub in depth |
+| `01-python/` | Practical Python, Python Mastery, Python Data Science Handbook |
+| `02-sql/` | SQL with DuckDB on public data |
+| `03-statistics-and-causal/` | Statistics and causal inference |
+| `04-machine-learning/` | Classical ML (ISLP, Géron ch. 1–9) |
 | `06-time-series/` | Forecasting (FPP) |
 | `07-docker-and-kubernetes/` | Containers |
 | `08-data-engineering/` | Pipelines, warehousing, Spark, orchestration |
@@ -78,7 +78,7 @@ python3 -m venv .venv && source .venv/bin/activate && pip install -r requirement
 ## Content and licenses
 
 - My code in this repository is under the [MIT License](LICENSE); my notes are under CC BY 4.0.
-- Exercises adapted from David Beazley's *Practical Python* and *Python Mastery* are restated in my own words and remain under the courses' [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. The sample data in `02-python/01-practical-python/Work/Data/` comes from *Practical Python* (CC BY-SA 4.0).
+- Exercises adapted from David Beazley's *Practical Python* and *Python Mastery* are restated in my own words and remain under the courses' [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. The sample data in `01-python/01-practical-python/Work/Data/` comes from *Practical Python* (CC BY-SA 4.0).
 - No book text, book translations, paid course material or platform question text is published here; sources are credited and linked.
 
 ## About me

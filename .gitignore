@@ -14,7 +14,7 @@ _reference-repo/
 *.safetensors
 .env
 # Python Mastery course data (large, copied from the reference repo)
-02-python/02-python-mastery/work/Data/
+01-python/02-python-mastery/work/Data/
 # Turkish lesson files (local study notes, not published)
 *.tr.md
 # Screenshots taken while learning (local only)

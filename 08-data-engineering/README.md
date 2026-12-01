@@ -2,7 +2,7 @@
 
 Build an end-to-end, tested, scheduled pipeline: ingestion, warehouse, dbt, Airflow, quality, streaming and Spark.
 
-Status: Not started · Prerequisites: 03 SQL, 07 Docker
+Status: Not started · Prerequisites: 02 SQL, 07 Docker
 
 ## Sources
 
@@ -17,7 +17,7 @@ Book PDFs go in `_books/` inside this folder. It is git-ignored: books are never
 
 ## Environment
 
-DuckDB, dbt and Airflow locally with Docker Compose (needs 03 and 07).
+DuckDB, dbt and Airflow locally with Docker Compose (needs 02 and 07).
 
 ## Lesson groups
 
@@ -31,7 +31,7 @@ Start a group in Claude Code with `teach 08.<group number>` (e.g. `teach 08.1`).
 | 08.4 | [`04-reliability/`](04-reliability/) | Practical DE: data quality → observability → performance | Data tests, monitoring, speed |
 | 08.5 | [`05-streaming/`](05-streaming/) | Practical DE: streaming + Spark Structured Streaming guide | Real-time data |
 | 08.6 | [`06-big-data-with-spark/`](06-big-data-with-spark/) | Introduction to pyspark → Spark SQL guide → performance tuning guide → Delta Lake docs | PySpark, Parquet, lakehouse tables |
-| 08.7 | [`07-pipeline-project/`](07-pipeline-project/) | 03 warehouse + dbt + Airflow + Docker Compose | End-to-end scheduled, tested pipeline |
+| 08.7 | [`07-pipeline-project/`](07-pipeline-project/) | 02 warehouse + dbt + Airflow + Docker Compose | End-to-end scheduled, tested pipeline |
 
 ## Also in this folder
 

@@ -10,9 +10,9 @@ If VS Code is new to you, do Stage 0 first (`00-vscode-and-tools/`, `teach 0.1` 
 
 Each step builds on the previous one. Skip one and you get stuck on the next.
 
-1. **The Python language** (`02-python/01-practical-python/`, Beazley's Practical Python taught by Claude Code): data, functions, modules, classes, the object model, generators, decorators, testing, packages. Later, Advanced Python Mastery (`02-python/02-python-mastery/`) goes deeper.
-2. **Python for data** (`02-python/03-python-data-science-handbook/`, VanderPlas's Python Data Science Handbook taught by Claude Code): NumPy, pandas, Matplotlib, Seaborn.
-3. **Classical ML** (`05-machine-learning/`, Géron Chapters 1–9): scikit-learn, an end-to-end project, classification, trees, ensembles, dimensionality reduction, clustering.
+1. **The Python language** (`01-python/01-practical-python/`, Beazley's Practical Python taught by Claude Code): data, functions, modules, classes, the object model, generators, decorators, testing, packages. Later, Advanced Python Mastery (`01-python/02-python-mastery/`) goes deeper.
+2. **Python for data** (`01-python/03-python-data-science-handbook/`, VanderPlas's Python Data Science Handbook taught by Claude Code): NumPy, pandas, Matplotlib, Seaborn.
+3. **Classical ML** (`04-machine-learning/`, Géron Chapters 1–9): scikit-learn, an end-to-end project, classification, trees, ensembles, dimensionality reduction, clustering.
 4. **Deep learning** (Géron Chapters 10–13): PyTorch, training deep nets, CNNs, RNNs.
 5. **LLMs from the inside** (`12-llm-foundations/`, Raschka): tokenizer, attention, GPT, pretraining, fine-tuning, LoRA.
 6. **Advanced deep learning** (Géron Chapters 14–19): transformers with Hugging Face, speed-ups, generative models, RL.

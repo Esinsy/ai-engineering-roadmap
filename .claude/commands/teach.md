@@ -1,5 +1,5 @@
 ---
-description: Teach a lesson from the real source with the Feynman loop (e.g. /teach 0.6, /teach 04.1, /teach G.3)
+description: Teach a lesson from the real source with the Feynman loop (e.g. /teach 0.6, /teach 03.1, /teach G.3)
 argument-hint: <lesson id, or "next">
 ---
 Use the feynman-teacher skill. Lesson: $ARGUMENTS (if empty or "next": the first lesson that is not done or skipped, following "Order (chosen)" in `progress.md`).

@@ -2,19 +2,7 @@
 
 Read the section of the current topic before every `teach`. Each topic folder's `README.md` has the lesson groups; `readings.md`, `practice.md` and `projects.md` have the rest. Book PDFs and notebooks are in the topic's `_books/` (local only).
 
-## 01 · Linux, shell and Git (`01-linux-shell-git/`)
-
-**Sources:** The Linux Command Line (William Shotts), 7th Internet Edition; Pro Git, 2nd edition (Chacon & Straub)
-
-**Lesson groups:** 01.1 Learning the shell · 01.2 Configuration and environment · 01.3 Common tasks and tools · 01.4 Writing shell scripts · 01.5 Git in depth
-
-**How to teach it:** Run every command in a real Bash (Ubuntu container or KodeKloud lab) before teaching it; macOS BSD tools differ (sed -i, date, grep -P).
-
-**Misconceptions to catch:** Pipes pass text, not files; `>` overwrites, `>>` appends; permissions octal math; `rm` has no trash; rebase rewrites history.
-
-**Exercises from:** learnbyexample grep, sed and awk exercises; [Learn Git Branching](https; KodeKloud Linux Basics and Shell Scripts labs
-
-## 02 · Python (`02-python/`)
+## 01 · Python (`01-python/`)
 
 **How to teach it:** Follow Beazley's lesson order exactly; run each snippet in the `.venv` before showing it.
 
@@ -22,11 +10,11 @@ Read the section of the current topic before every `teach`. Each topic folder's 
 
 **Exercises from:** [rougier/numpy-100](https; [guipsamora/pandas_exercises](https; StrataScratch Comprehensive Python path
 
-## 03 · SQL and data modeling (`03-sql/`)
+## 02 · SQL and data modeling (`02-sql/`)
 
 **Sources:** Software Carpentry — Databases and SQL; DuckDB documentation
 
-**Lesson groups:** 03.1 Basic queries · 03.2 Aggregation and joins · 03.3 Python + SQL · 03.4 Advanced analytical SQL · 03.5 Warehouse project
+**Lesson groups:** 02.1 Basic queries · 02.2 Aggregation and joins · 02.3 Python + SQL · 02.4 Advanced analytical SQL · 02.5 Warehouse project
 
 **How to teach it:** Run every query in DuckDB on the lesson's public dataset and show the real output; say which SQL dialect a feature belongs to.
 
@@ -34,11 +22,11 @@ Read the section of the current topic before every `teach`. Each topic folder's 
 
 **Exercises from:** StrataScratch Comprehensive SQL path; Optional; [SQL Murder Mystery](https
 
-## 04 · Statistics and causal inference (`04-statistics-and-causal/`)
+## 03 · Statistics and causal inference (`03-statistics-and-causal/`)
 
 **Sources:** Think Stats, 3rd edition (Allen Downey, 2025); Causal Inference for the Brave and True (Matheus Facure)
 
-**Lesson groups:** 04.1 Distributions · 04.2 Relationships and inference · 04.3 Regression · 04.4 Introduction to causality · 04.5 Effects from observational data · 04.6 Heterogeneous effects
+**Lesson groups:** 03.1 Distributions · 03.2 Relationships and inference · 03.3 Regression · 03.4 Introduction to causality · 03.5 Effects from observational data · 03.6 Heterogeneous effects
 
 **How to teach it:** Simulate before formulas (Think Stats style); every causal claim names its identification assumption.
 
@@ -46,17 +34,29 @@ Read the section of the current topic before every `teach`. Each topic folder's 
 
 **Exercises from:** Exercises in the Think Stats and Facure notebooks; [Seeing Theory](https
 
-## 05 · Classical machine learning (`05-machine-learning/`)
+## 04 · Classical machine learning (`04-machine-learning/`)
 
 **Sources:** An Introduction to Statistical Learning with Python (ISLP, 2023); Géron — Hands-On Machine Learning with Scikit-Learn and PyTorch (2025)
 
-**Lesson groups:** 05.1 Fundamentals · 05.2 Regression and regularization · 05.3 Classification · 05.4 Validation · 05.5 Non-linear models · 05.6 Trees and ensembles · 05.7 Unsupervised learning · 05.8 Intro to neural networks · 05.9 Optional: survival and multiple testing
+**Lesson groups:** 04.1 Fundamentals · 04.2 Regression and regularization · 04.3 Classification · 04.4 Validation · 04.5 Non-linear models · 04.6 Trees and ensembles · 04.7 Unsupervised learning · 04.8 Intro to neural networks · 04.9 Optional: survival and multiple testing
 
 **How to teach it:** Theory from ISLP, code from Géron; always use a train/validation/test split and show leakage risks.
 
 **Misconceptions to catch:** Fitting the scaler on all data (leakage); accuracy on imbalanced data; overfitting a CV score; feature importance ≠ causality.
 
 **Exercises from:** ISLP end-of-chapter exercises and labs; Géron end-of-chapter exercises; Kaggle Playground Series
+
+## 05 · Linux, shell and Git (`05-linux-shell-git/`)
+
+**Sources:** The Linux Command Line (William Shotts), 7th Internet Edition; Pro Git, 2nd edition (Chacon & Straub)
+
+**Lesson groups:** 05.1 Learning the shell · 05.2 Configuration and environment · 05.3 Common tasks and tools · 05.4 Writing shell scripts · 05.5 Git in depth
+
+**How to teach it:** Run every command in a real Bash (Ubuntu container or KodeKloud lab) before teaching it; macOS BSD tools differ (sed -i, date, grep -P).
+
+**Misconceptions to catch:** Pipes pass text, not files; `>` overwrites, `>>` appends; permissions octal math; `rm` has no trash; rebase rewrites history.
+
+**Exercises from:** learnbyexample grep, sed and awk exercises; [Learn Git Branching](https; KodeKloud Linux Basics and Shell Scripts labs
 
 ## 06 · Time series forecasting (`06-time-series/`)
 

@@ -2,7 +2,7 @@
 
 ## When
 
-- Each topic in the plan lists projects (core projects, extra/Kaggle projects) and four capstones (after 01–03, 04–06, 07–10, 11–15).
+- Each topic in the plan lists projects (core projects, extra/Kaggle projects) and four capstones (after 01–02 + shell scripting 05.4; after 03, 04, 06; after 07–10; after 11–15).
 - Unlock a project only when every topic it needs is done (prerequisite gate). When it unlocks, tell me at `done`: "Proje açıldı: <name>." If a project needs a later topic, split it: do the part I can do now, write `Postponed: <part> — after <topic>` in `progress.md`, and remind me when that topic ends.
 - Use only public datasets downloaded fresh (Kaggle, NYC TLC, M5, Olist, Hillstrom, GH Archive, Wikimedia EventStreams, Hugging Face datasets…). Never use old files from my computer.
 

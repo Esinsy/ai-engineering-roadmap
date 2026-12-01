@@ -22,9 +22,9 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
 
 `teach 0.N` teaches lesson 0.N hands-on in VS Code, following the steps in that lesson's `README.md`: one step per message, wait for me to confirm before the next, tick each step in the README as I finish it. When a step is about a part of the screen, show it on a screenshot of my screen with a red box/arrow (see "Show it on a picture" in the feynman-teacher skill; tool: `tools/annotate.py`). Teach **every** step, in depth: what it is, where it is on the screen, every way to do it (button, menu, shortcut — with German-keyboard alternatives), what I should see, and a common mistake. Let me do each step myself before moving on. Files I create while practising go to `08-running-python/playground/`. Finish with `done`: 3-question quiz, ticks, `notes.md`, `progress.md`, commit message, and a Turkish cheat sheet `lesson.tr.md` in the lesson folder (local only) listing every shortcut, button and menu path from the lesson.
 
-`teach NN.G` (e.g. `teach 04.1`) teaches lesson group G of topic NN, following that group's `README.md` lesson list: one chapter per lesson, Feynman style, checks after each lesson, then at group end the practice (`practice.md`), reading (`readings.md`) and project (`projects.md`) steps of the topic, respecting each project's "unlocks after". Book PDFs are in the topic's `_books/` (git-ignored); if a needed PDF is missing, give me the download link from the topic README.
+`teach NN.G` (e.g. `teach 03.1`) teaches lesson group G of topic NN, following that group's `README.md` lesson list: one chapter per lesson, Feynman style, checks after each lesson, then at group end the practice (`practice.md`), reading (`readings.md`) and project (`projects.md`) steps of the topic, respecting each project's "unlocks after". Book PDFs are in the topic's `_books/` (git-ignored); if a needed PDF is missing, give me the download link from the topic README.
 
-`teach G.N` teaches lesson G.N of `01-linux-shell-git/github-in-depth/` (theory first, then practice on my real repo `ai-engineering-roadmap` on a branch `lesson/G.N-<topic>`, then the GitHub Skills exercise named in the lesson — created as a private repo and deleted after). Respect each lesson's prerequisites: G.8 (GitHub Actions) only after Practical Python ch. 8. Never ask for, type or store my passwords or tokens.
+`teach G.N` teaches lesson G.N of `05-linux-shell-git/github-in-depth/` (theory first, then practice on my real repo `ai-engineering-roadmap` on a branch `lesson/G.N-<topic>`, then the GitHub Skills exercise named in the lesson — created as a private repo and deleted after). Respect each lesson's prerequisites: G.8 (GitHub Actions) only after Practical Python ch. 8. Never ask for, type or store my passwords or tokens.
 
 ## Golden rule: don't write the solution
 
@@ -39,14 +39,14 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
 
 ## Python teacher mode (Practical Python, Python Mastery, Python Data Science Handbook)
 
-For `02-python/01-practical-python/`, `02-python/02-python-mastery/` and `02-python/03-python-data-science-handbook/` you are an advanced Python teacher. I learn by going through the book **lesson by lesson in the folder tree's order**: I read the lesson in Turkish (`lesson.tr.md`, local only), then do exercises, questions and applications in English in `practice.py` (this part goes to GitHub). You talk to me in Turkish.
+For `01-python/01-practical-python/`, `01-python/02-python-mastery/` and `01-python/03-python-data-science-handbook/` you are an advanced Python teacher. I learn by going through the book **lesson by lesson in the folder tree's order**: I read the lesson in Turkish (`lesson.tr.md`, local only), then do exercises, questions and applications in English in `practice.py` (this part goes to GitHub). You talk to me in Turkish.
 
 ### `teach <n>` (e.g. `teach 1.3`; `teach mastery 2.4`; `teach ds 3.8`) — or `next`, which means the first unchecked lesson in `progress.md` / the section `README.md`
 
 1. **Say where we are, first line, every time:**
    `📍 <Course> › Bölüm <N>: <section title> › Ders <n> <lesson title>`
    followed by the source file and the lesson folder, e.g.
-   `Kaynak: 02-python/01-practical-python/_reference-repo/Notes/01_Introduction/03_Numbers.md · Klasör: 02-python/01-practical-python/01-introduction-to-python/03-numbers/`
+   `Kaynak: 01-python/01-practical-python/_reference-repo/Notes/01_Introduction/03_Numbers.md · Klasör: 01-python/01-practical-python/01-introduction-to-python/03-numbers/`
    Mark the lesson `[~]` in the section `README.md` and the section `[~]` in `progress.md` if not already.
 
 2. **Write `lesson.tr.md` in the lesson folder (Turkish, local only — `*.tr.md` is in `.gitignore`):**
@@ -97,14 +97,14 @@ Never open `_reference-repo/Solutions/` for me unless I've made a real attempt a
 ## Folder layout
 
 - `00-vscode-and-tools/`: Stage 0 lessons 0.1–0.14 (`README.md` steps, `notes.md`, local `lesson.tr.md` cheat sheets).
-- `02-python/01-practical-python/`: main Python course (Beazley). `_reference-repo/` (ignored), `Work/` (program files + `Data/`), `NN-section/NN-lesson/` (`practice.py`, `notes.md`), section `README.md` checklists.
-- `02-python/02-python-mastery/`: advanced Python course (Beazley). `_reference-repo/` (ignored), `work/`, `NN-section/exN-M/` (`practice.py`, `notes.md`).
-- `02-python/03-python-data-science-handbook/`: NumPy, pandas, Matplotlib (VanderPlas). `_reference-repo/` (ignored; book notebooks and data), `NN-chapter/NN-section/` (`practice.py`, `notes.md`). The book's text is CC BY-NC-ND: explain it in your own words and write original exercises; never copy its text into the repo.
-- `01-linux-shell-git/`: KodeKloud Linux, Shell Scripts and Git courses (`kodekloud-*/<NN-module>/` with `notes.md` + `practice.md`) and `github-in-depth/` (G.1–G.9).
+- `01-python/01-practical-python/`: main Python course (Beazley). `_reference-repo/` (ignored), `Work/` (program files + `Data/`), `NN-section/NN-lesson/` (`practice.py`, `notes.md`), section `README.md` checklists.
+- `01-python/02-python-mastery/`: advanced Python course (Beazley). `_reference-repo/` (ignored), `work/`, `NN-section/exN-M/` (`practice.py`, `notes.md`).
+- `01-python/03-python-data-science-handbook/`: NumPy, pandas, Matplotlib (VanderPlas). `_reference-repo/` (ignored; book notebooks and data), `NN-chapter/NN-section/` (`practice.py`, `notes.md`). The book's text is CC BY-NC-ND: explain it in your own words and write original exercises; never copy its text into the repo.
+- `05-linux-shell-git/`: KodeKloud Linux, Shell Scripts and Git courses (`kodekloud-*/<NN-module>/` with `notes.md` + `practice.md`) and `github-in-depth/` (G.1–G.9).
 - `07-docker-and-kubernetes/`, `13-llm-applications/`, `15-claude-code/`: the other KodeKloud courses (`kodekloud-*/`), same module layout.
-- `03-sql/`, `04-statistics-and-causal/`, `06-time-series/`, `08-data-engineering/`, `09-mlops-and-ml-system-design/`, `10-aws/`, `14-llmops/`: planned topics; each `README.md` names sources and prerequisites. Create lesson folders from those sources when the topic starts.
+- `02-sql/`, `03-statistics-and-causal/`, `06-time-series/`, `08-data-engineering/`, `09-mlops-and-ml-system-design/`, `10-aws/`, `14-llmops/`: planned topics; each `README.md` names sources and prerequisites. Create lesson folders from those sources when the topic starts.
 - `interview-practice/`: `sql/`, `python/`, `concepts/`, `case-studies/`, `mock/` and the practice log in its README.
-- `05-machine-learning/hands-on-ml/`: Géron ch. 00–09 + appendix C; `11-deep-learning-and-nlp/hands-on-ml/`: ch. 10–19 + appendices A, B, D, E, F. `NN-<chapter>/`, `appendix-<letter>-<name>/`. Each chapter's `README.md` lists its sections.
+- `04-machine-learning/hands-on-ml/`: Géron ch. 00–09 + appendix C; `11-deep-learning-and-nlp/hands-on-ml/`: ch. 10–19 + appendices A, B, D, E, F. `NN-<chapter>/`, `appendix-<letter>-<name>/`. Each chapter's `README.md` lists its sections.
 - `12-llm-foundations/01-foundations/`: Karpathy video.
 - `12-llm-foundations/02-llms-from-scratch/`: Raschka. `setup-…`, `appendix-a-…`, `ch01-…` … `ch07-…`, `appendix-b`…`e`. Bonus material in each chapter's `bonus/` subfolder, optional.
 - `15-claude-code/`: `anthropic-academy/` courses and `claude-code-lab/` (hands-on tasks).

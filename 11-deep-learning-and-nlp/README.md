@@ -2,7 +2,7 @@
 
 The foundations LLMs need: backpropagation, losses, optimization, regularization, embeddings, sequences, attention.
 
-Status: Not started · Prerequisites: 05 Machine learning
+Status: Not started · Prerequisites: 04 Machine learning
 
 ## Sources
 

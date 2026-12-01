@@ -1,0 +1,2 @@
+-- 02.2 Aggregation and joins — practice
+-- Queries are added during `teach 02.2`. Run with DuckDB.

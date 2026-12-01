@@ -1,9 +1,9 @@
-# Example session: SQL window functions (topic 03 SQL, lesson 4.1)
+# Example session: SQL window functions (topic 02 SQL, lesson 4.1)
 
 Shows the shape every lesson follows. "C" = Claude Code, "Ben" = me.
 
 1. **Start of session** — C reads `progress.md`, asks 3 recall questions (one about `GROUP BY`, one about `LEFT JOIN` NULLs, one shortcut). Ben answers.
-2. **Location** — C: `📍 03 SQL › DuckDB ileri SQL › Ders 4.1 Window functions` + folder `03-sql/04-advanced-analytics/01-window-functions/`.
+2. **Location** — C: `📍 02 SQL › DuckDB ileri SQL › Ders 4.1 Window functions` + folder `02-sql/04-advanced-analytics/01-window-functions/`.
 3. **Real world (TR + EN)** — C: "Bir veri bilimcisi bunu her müşterinin son siparişini bulmak, churn modeli için 'son 30 gündeki kaçıncı alışveriş' özelliği üretmek ve her bölgenin en çok satan 10 ürününü çıkarmak için kullanır." Then the same in English.
 4. **Simple picture** — C: "Okulda her sınıfın yoklama listesi düşün. Sıra numarası her sınıfta 1'den yeniden başlar. `PARTITION BY` sınıfı seçer, `ORDER BY` sıranın neye göre verileceğini, `ROW_NUMBER()` da numarayı."
 5. **Hands-on** — C: "[SQL file] `practice.sql` dosyasına önce sadece `SELECT customer_id, order_purchase_timestamp FROM orders LIMIT 5` yaz, çalıştır, ne gördüğünü söyle." Ben runs it, pastes output. C waits each step, then adds `ROW_NUMBER() OVER (...)` piece by piece.

@@ -1,0 +1,2 @@
+-- 02.1 Basic queries — practice
+-- Queries are added during `teach 02.1`. Run with DuckDB.

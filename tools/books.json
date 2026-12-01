@@ -2,7 +2,7 @@
  "tlcl": {
   "title": "The Linux Command Line (Shotts), 25.12A",
   "type": "pdf",
-  "path": "01-linux-shell-git/_books/TLCL-25.12A.pdf",
+  "path": "05-linux-shell-git/_books/TLCL-25.12A.pdf",
   "pages": 597,
   "chapter_level": 1,
   "outline": [
@@ -1727,7 +1727,7 @@
  "progit": {
   "title": "Pro Git 2e",
   "type": "pdf",
-  "path": "01-linux-shell-git/_books/progit.pdf",
+  "path": "05-linux-shell-git/_books/progit.pdf",
   "pages": 501,
   "chapter_level": 0,
   "outline": [
@@ -2474,7 +2474,7 @@
  "islp": {
   "title": "An Introduction to Statistical Learning with Python",
   "type": "pdf",
-  "path": "05-machine-learning/_books/ISLP.pdf",
+  "path": "04-machine-learning/_books/ISLP.pdf",
   "pages": 613,
   "chapter_level": 0,
   "outline": [
@@ -5483,17 +5483,17 @@
  "thinkstats": {
   "title": "Think Stats 3e (Downey) — notebooks",
   "type": "notebooks",
-  "glob": "04-statistics-and-causal/_books/think-stats-3e/nb/chap*.ipynb"
+  "glob": "03-statistics-and-causal/_books/think-stats-3e/nb/chap*.ipynb"
  },
  "facure": {
   "title": "Causal Inference for the Brave and True (Facure) — notebooks",
   "type": "notebooks",
-  "glob": "04-statistics-and-causal/_books/causal-inference-brave-and-true/causal-inference-for-the-brave-and-true/[0-9]*.ipynb"
+  "glob": "03-statistics-and-causal/_books/causal-inference-brave-and-true/causal-inference-for-the-brave-and-true/[0-9]*.ipynb"
  },
  "islp-labs": {
   "title": "ISLP labs — notebooks",
   "type": "notebooks",
-  "glob": "05-machine-learning/_books/islp-labs/Ch*.ipynb"
+  "glob": "04-machine-learning/_books/islp-labs/Ch*.ipynb"
  },
  "pyspark": {
   "title": "Introduction to pyspark (Faria) — Quarto chapters",
@@ -5503,16 +5503,16 @@
  "practical-python": {
   "title": "Practical Python Programming (Beazley) — lesson notes",
   "type": "text",
-  "glob": "02-python/01-practical-python/_reference-repo/Notes/*/*.md"
+  "glob": "01-python/01-practical-python/_reference-repo/Notes/*/*.md"
  },
  "python-mastery": {
   "title": "Python Mastery (Beazley) — exercises",
   "type": "text",
-  "glob": "02-python/02-python-mastery/_reference-repo/Exercises/*.md"
+  "glob": "01-python/02-python-mastery/_reference-repo/Exercises/*.md"
  },
  "pdsh": {
   "title": "Python Data Science Handbook (VanderPlas) — notebooks",
   "type": "notebooks",
-  "glob": "02-python/03-python-data-science-handbook/_reference-repo/notebooks/*.ipynb"
+  "glob": "01-python/03-python-data-science-handbook/_reference-repo/notebooks/*.ipynb"
  }
 }

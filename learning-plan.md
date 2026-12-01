@@ -9,11 +9,11 @@ The plan is split by topic, not by week. The order is a suggestion; tracking liv
 ```
 ai-engineering-roadmap/
 ├── 00-vscode-and-tools/            Stage 0 · 14 hands-on lessons (VS Code, terminal, Python, Git, GitHub, Copilot, Claude Code)
-├── 01-linux-shell-git/             KodeKloud Linux · Shell Scripts · Git · github-in-depth (G.1–G.9)
-├── 02-python/                      Practical Python · Python Mastery · Python Data Science Handbook
-├── 03-sql/                         SQL + DuckDB on public data
-├── 04-statistics-and-causal/       Think Stats · Causal Inference for the Brave and True
-├── 05-machine-learning/            ISLP · Géron ch. 1–9 (hands-on-ml/)
+├── 05-linux-shell-git/             KodeKloud Linux · Shell Scripts · Git · github-in-depth (G.1–G.9)
+├── 01-python/                      Practical Python · Python Mastery · Python Data Science Handbook
+├── 02-sql/                         SQL + DuckDB on public data
+├── 03-statistics-and-causal/       Think Stats · Causal Inference for the Brave and True
+├── 04-machine-learning/            ISLP · Géron ch. 1–9 (hands-on-ml/)
 ├── 06-time-series/                 Forecasting: Principles and Practice
 ├── 07-docker-and-kubernetes/       Docker Deep Dive · KodeKloud Docker, Kubernetes
 ├── 08-data-engineering/            Practical Data Engineering · Learning Spark · DE handbook
@@ -51,7 +51,7 @@ In the Beazley Python courses each lesson folder has `practice.py` (tasks and te
 - **Advanced Python Mastery later:** metaprogramming, descriptors and coroutines are not prerequisites for ML/LLMs, so it can start any time after Stage 2.
 - **Géron 1–13 before Raschka:** Raschka assumes PyTorch and neural networks. Géron Chapter 10 teaches PyTorch, so Raschka's Appendix A becomes a review.
 - **Géron 14–17 after Raschka:** writing a transformer from scratch first (Raschka) and then using it with Hugging Face (Géron 14–15) sticks better.
-- **KodeKloud by topic:** each KodeKloud course sits in the topic it belongs to (`kodekloud-*/` folders in 01, 07, 13 and 15). Only the beginner course of each DevOps topic is included; the full Linux, Docker and Kubernetes paths are built for DevOps roles.
+- **KodeKloud by topic:** each KodeKloud course sits in the topic it belongs to (`kodekloud-*/` folders in 05, 07, 13 and 15). Only the beginner course of each DevOps topic is included; the full Linux, Docker and Kubernetes paths are built for DevOps roles.
 - **Docker at the end of Stage 2, Kubernetes optional in Stage 6:** Docker is how ML models and LLM apps get packaged, so you use it right away on the EDA project. For Kubernetes, knowing the concepts (pod, deployment, service) is enough for this role.
 - **Claude Code from day one:** in each stage you learn one feature and use it in that stage's work, so Claude Code becomes your working tool rather than a separate course.
 

@@ -12,13 +12,13 @@ Lesson-level detail lives in each folder's `README.md`. Mark items here at cours
 Strong core first, then the rest. `/teach next` follows this order; I say "bu bölümü geçelim" for anything I already know and it is skipped (`[-]`).
 
 **Phase 1 — core muscles (Python, SQL, statistics, ML) + StrataScratch**
-1. 02 Python — Practical Python → Python Data Science Handbook (NumPy, pandas, Matplotlib). StrataScratch Python/pandas questions after each group (target: 40+).
-2. 03 SQL — basics to window functions and the warehouse project. StrataScratch SQL after each group (target: 100+).
-3. 04 Statistics and causal inference — taught through Python: simulate and compute every idea in `practice.py` before the formula. StrataScratch statistics questions.
-4. 05 Machine learning — taught through Python (scikit-learn, NumPy from scratch). Interview ML coding + concept questions.
-Capstone 1 (warehouse + automation) and the topic projects of 02–05.
+1. 01 Python — Practical Python → Python Data Science Handbook (NumPy, pandas, Matplotlib). StrataScratch Python/pandas questions after each group (target: 40+).
+2. 02 SQL — basics to window functions and the warehouse project. StrataScratch SQL after each group (target: 100+).
+3. 03 Statistics and causal inference — taught through Python: simulate and compute every idea in `practice.py` before the formula. StrataScratch statistics questions.
+4. 04 Machine learning — taught through Python (scikit-learn, NumPy from scratch). Interview ML coding + concept questions.
+Topic projects of 01–04. Capstone 1 (warehouse + automation) after 05.4 shell scripting, at the start of Phase 2.
 
-**Phase 2 — engineering:** 01 Linux, shell, Git (incl. GitHub in depth) → 06 Time series → 07 Docker → 08 Data engineering → 09 MLOps → 10 AWS.
+**Phase 2 — engineering:** 05 Linux, shell, Git (incl. GitHub in depth) → 06 Time series → 07 Docker → 08 Data engineering → 09 MLOps → 10 AWS.
 
 **Phase 3 — deep learning and LLMs:** 11 → 12 → 13 → 14 → 15, then capstones 3–4.
 
@@ -41,9 +41,9 @@ Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
 - [x] `13-claude-code/` — 0.13 Claude Code inside VS Code (6 steps)
 - [~] `14-course-workflow/` — 0.14 How a course lesson works (5 steps) — done live in the next Practical Python lesson (`teach 1.1`)
 
-## Stage 1: Topic 02 Python (Phase 1). Topic 01 Linux, shell and Git is listed here but done in Phase 2
+## Stage 1: Topic 01 Python (Phase 1). Topic 05 Linux, shell and Git is listed here but done in Phase 2
 
-### Topic 02 Python: Practical Python, David Beazley (`02-python/01-practical-python/`)
+### Topic 01 Python: Practical Python, David Beazley (`01-python/01-practical-python/`)
 
 Taught by Claude Code: `teach <lesson>` → exercises in `practice.py` and `Work/` → `check` → `done`. Lesson-level checklist in each section's `README.md`.
 
@@ -57,23 +57,23 @@ Taught by Claude Code: `teach <lesson>` → exercises in `practice.py` and `Work
 - [ ] 8. Testing, Logging, and Debugging — 3 lessons, 4 exercises · `08-testing-logging-and-debugging/`
 - [ ] 9. Packages — 3 lessons, 5 exercises · `09-packages/`
 
-Earlier work (before switching to Practical Python): `02-python/01-practical-python/Work/early-practice/`.
+Earlier work (before switching to Practical Python): `01-python/01-practical-python/Work/early-practice/`.
 
-### Topic 01 Linux, shell and Git (`01-linux-shell-git/`) — Phase 2
+### Topic 05 Linux, shell and Git (`05-linux-shell-git/`) — Phase 2
 
 The Linux Command Line (Shotts) + Pro Git; KodeKloud labs as extra practice after each group.
 
-- [ ] 01.1 Learning the shell — TLCL ch. 1–10 · `01-learning-the-shell/` (lab: KodeKloud Linux Basics)
-- [ ] 01.2 Configuration and environment — TLCL ch. 11–13 · `02-configuration-and-environment/`
-- [ ] 01.3 Common tasks and tools — TLCL ch. 14, 16–21 · `03-common-tasks-and-tools/`
-- [ ] 01.4 Writing shell scripts — TLCL ch. 24–35 · `04-writing-shell-scripts/` (lab: KodeKloud Shell Scripts)
-- [ ] 01.5 Git in depth — Pro Git ch. 1–3, 6 · `05-pro-git/` (lab: KodeKloud GIT for Beginners)
+- [ ] 05.1 Learning the shell — TLCL ch. 1–10 · `01-learning-the-shell/` (lab: KodeKloud Linux Basics)
+- [ ] 05.2 Configuration and environment — TLCL ch. 11–13 · `02-configuration-and-environment/`
+- [ ] 05.3 Common tasks and tools — TLCL ch. 14, 16–21 · `03-common-tasks-and-tools/`
+- [ ] 05.4 Writing shell scripts — TLCL ch. 24–35 · `04-writing-shell-scripts/` (lab: KodeKloud Shell Scripts)
+- [ ] 05.5 Git in depth — Pro Git ch. 1–3, 6 · `05-pro-git/` (lab: KodeKloud GIT for Beginners)
 
 ### Side lane
 
 - [ ] Claude 101 — Anthropic Academy · `15-claude-code/anthropic-academy/01-claude-101/`
 
-### GitHub in depth (`01-linux-shell-git/github-in-depth/`) — after 01.5 (lane B)
+### GitHub in depth (`05-linux-shell-git/github-in-depth/`) — after 05.5 (lane B)
 
 Theory + practice, `teach G.1` … Each lesson uses your real repo plus a GitHub Skills exercise (private, delete after).
 
@@ -89,10 +89,10 @@ Theory + practice, `teach G.1` … Each lesson uses your real repo plus a GitHub
 
 ## Stage 2: Python for data (NumPy, pandas, Matplotlib) + Claude Code basics + Docker
 
-- [ ] Python Data Science Handbook — 2. NumPy (9 sections) · `02-python/03-python-data-science-handbook/02-numpy/`
-- [ ] Python Data Science Handbook — 3. Pandas (12 sections) · `02-python/03-python-data-science-handbook/03-pandas/`
-- [ ] Python Data Science Handbook — 4. Matplotlib and Seaborn (13 sections) · `02-python/03-python-data-science-handbook/04-matplotlib-and-seaborn/`
-- [ ] Python Data Science Handbook — 1. Jupyter and IPython (optional; 1.6–1.7 recommended) · `02-python/03-python-data-science-handbook/01-jupyter-and-ipython/`
+- [ ] Python Data Science Handbook — 2. NumPy (9 sections) · `01-python/03-python-data-science-handbook/02-numpy/`
+- [ ] Python Data Science Handbook — 3. Pandas (12 sections) · `01-python/03-python-data-science-handbook/03-pandas/`
+- [ ] Python Data Science Handbook — 4. Matplotlib and Seaborn (13 sections) · `01-python/03-python-data-science-handbook/04-matplotlib-and-seaborn/`
+- [ ] Python Data Science Handbook — 1. Jupyter and IPython (optional; 1.6–1.7 recommended) · `01-python/03-python-data-science-handbook/01-jupyter-and-ipython/`
 - [ ] Claude Code 101 — Anthropic Academy · `15-claude-code/anthropic-academy/02-claude-code-101/`
 - [ ] Claude Code For Beginners: Introduction → Working with Claude Code (modules 1–3) — KodeKloud · `15-claude-code/kodekloud-claude-code/`
 - [ ] Lab: CLAUDE.md and permission modes · `15-claude-code/claude-code-lab/01-claude-md/`, `02-permissions-and-plan-mode/`
@@ -102,7 +102,7 @@ Theory + practice, `teach G.1` … Each lesson uses your real repo plus a GitHub
 
 ## Stage 3: Classical ML (Géron Chapters 1–9) + skills and subagents
 
-Book: `05-machine-learning/hands-on-ml/`
+Book: `04-machine-learning/hands-on-ml/`
 - [ ] Prerequisites (NumPy, Matplotlib, Pandas, linear algebra, calculus) — as needed · `00-prerequisites/`
 - [ ] Chapter 1: The Machine Learning Landscape
 - [ ] Chapter 2: End-to-End Machine Learning Project
@@ -116,7 +116,7 @@ Book: `05-machine-learning/hands-on-ml/`
 - [ ] Chapter 8: Unsupervised Learning Techniques
 - [ ] Appendix C: Support Vector Machines (can also follow Chapter 5)
 - [ ] Chapter 9: Introduction to Artificial Neural Networks
-- [ ] Python Data Science Handbook — 5. Machine Learning (optional second view on Géron 1–9) · `02-python/03-python-data-science-handbook/05-machine-learning-with-scikit-learn/`
+- [ ] Python Data Science Handbook — 5. Machine Learning (optional second view on Géron 1–9) · `01-python/03-python-data-science-handbook/05-machine-learning-with-scikit-learn/`
 
 ## Stage 4: Deep learning and PyTorch (Géron 10–13) + LLM foundations + hooks
 
@@ -167,7 +167,7 @@ Book: `12-llm-foundations/02-llms-from-scratch/`
 - [ ] Chapter 19: Reinforcement Learning
 - [ ] Appendix E (Géron): State-Space Models · Appendix F: Other Popular NN Architectures
 
-## Stage 7: Advanced Python Mastery — David Beazley (`02-python/02-python-mastery/`)
+## Stage 7: Advanced Python Mastery — David Beazley (`01-python/02-python-mastery/`)
 
 Start any time after Stage 2; it deepens how Python itself works (objects, descriptors, decorators, metaclasses, generators, coroutines, packages). Same teacher loop.
 
@@ -196,11 +196,11 @@ Planned topics get lesson folders when they start. Status: ⚪ planned · 🟡 i
 | # | Topic | Folder | Status |
 |---|---|---|---|
 | 00 | VS Code and tools | `00-vscode-and-tools/` | 🟡 |
-| 01 | Linux, shell, Git, GitHub | `01-linux-shell-git/` | ⚪ (Phase 2) |
-| 02 | Python | `02-python/` | 🟡 |
-| 03 | SQL | `03-sql/` | ⚪ |
-| 04 | Statistics and causal inference | `04-statistics-and-causal/` | ⚪ |
-| 05 | Classical ML | `05-machine-learning/` | ⚪ |
+| 01 | Python | `01-python/` | 🟡 |
+| 02 | SQL | `02-sql/` | ⚪ |
+| 03 | Statistics and causal inference | `03-statistics-and-causal/` | ⚪ |
+| 04 | Classical ML | `04-machine-learning/` | ⚪ |
+| 05 | Linux, shell, Git, GitHub | `05-linux-shell-git/` | ⚪ (Phase 2) |
 | 06 | Time series | `06-time-series/` | ⚪ |
 | 07 | Docker and Kubernetes | `07-docker-and-kubernetes/` | ⚪ |
 | 08 | Data engineering | `08-data-engineering/` | ⚪ |

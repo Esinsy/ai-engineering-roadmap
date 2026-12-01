@@ -5,7 +5,7 @@
 | Project | What you build | Unlocks after |
 |---|---|---|
 | Document assistant (RAG) | Q&A with citations over a public document set, plus a 50-question eval set | group 04 |
-| Text-to-SQL agent | Natural-language questions over the 03 warehouse, read-only, tool-using | group 05 |
+| Text-to-SQL agent | Natural-language questions over the 02 warehouse, read-only, tool-using | group 05 |
 | Your own MCP server | Expose the warehouse or an API to Claude | group 05 |
 
 ## Extra (Kaggle and more)

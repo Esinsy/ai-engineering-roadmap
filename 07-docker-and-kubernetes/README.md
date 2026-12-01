@@ -2,7 +2,7 @@
 
 Understand what happens under each Docker command; package models and services as small, secure images.
 
-Status: Not started · Prerequisites: 01 Linux and shell
+Status: Not started · Prerequisites: 05 Linux and shell
 
 ## Sources
 
@@ -12,7 +12,7 @@ Book PDFs go in `_books/` inside this folder. It is git-ignored: books are never
 
 ## Environment
 
-Docker Desktop on the Mac + VS Code Container Tools; KodeKloud Docker labs after each group. Topic 01 (Linux) must be done first.
+Docker Desktop on the Mac + VS Code Container Tools; KodeKloud Docker labs after each group. Topic 05 (Linux) must be done first.
 
 ## Lesson groups
 

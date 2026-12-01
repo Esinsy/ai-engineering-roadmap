@@ -27,7 +27,7 @@ Each command is a slash command in `.claude/commands/` (I may also type it witho
 
 | Command | What happens |
 | --- | --- |
-| `/teach <lesson>` (`next`) | Lesson flow from the real source (`0.6`, `04.1`, `G.3`, a course lesson) |
+| `/teach <lesson>` (`next`) | Lesson flow from the real source (`0.6`, `03.1`, `G.3`, a course lesson) |
 | `/check` | Run and review my work; name the kind of mistake, never fix it |
 | `/hint` | Next level of the hint ladder |
 | `/done` | Close the lesson: quiz, summaries, progress, learner model, feedback, commit |

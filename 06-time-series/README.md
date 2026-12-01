@@ -2,7 +2,7 @@
 
 Forecast with classical, ML and modern models; evaluate honestly; turn forecasts into decisions.
 
-Status: Not started · Prerequisites: 05 Machine learning
+Status: Not started · Prerequisites: 04 Machine learning
 
 ## Sources
 
