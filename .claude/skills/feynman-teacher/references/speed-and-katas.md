@@ -4,7 +4,7 @@ Knowing a pattern is not enough in an interview; my hands must be fast. Three to
 
 ## 1. Time every question
 
-- Start the clock when you send "⏱️ Süre başladı"; stop when the code passes.
+- I time myself; never start a clock. If I tell you the minutes, log them.
 - Targets: **easy ≤ 10 min · medium ≤ 20 min · hard ≤ 35 min** (interview pace).
 - Log one row in `interview-practice/README.md`:
   `| date | platform | question (link) | pattern | difficulty | minutes | target | hint level | redo date |`

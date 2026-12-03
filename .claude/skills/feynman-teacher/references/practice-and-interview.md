@@ -4,14 +4,14 @@ Starts automatically after `done` on a topic's last lesson; `practice` resumes i
 
 ## 0. Coaching me on a platform (StrataScratch, Kaggle, others)
 
-- I connect my accounts myself. StrataScratch: I authorize its MCP connector for Claude Code once (we do it together in 02.1). Kaggle: I create the API token and put it in `~/.kaggle/kaggle.json` myself. **Never type, ask for or store my passwords, tokens or card details.** If a platform has no connector or API, I open it in the browser and paste the question or output.
+- I log in to the platforms myself in my browser. **No connector exists for StrataScratch or DataInterview**, so Claude Code cannot see my accounts: it checks my saved solution and the result I paste. Kaggle: I create the API token and put it in `~/.kaggle/kaggle.json` myself. **Never type, ask for or store my passwords, tokens or card details.** Which questions, the folder format and the checks: `platform-practice.md`.
 - For each question: name, link, difficulty, file → **you** show the five solving steps from `solving.md` (understand, clarify, pattern, tiny example, plan; faded by my level) → I code under a time box (easy 10 / medium 20 / hard 35 min) → `check` (name the kind of mistake, not the fix) → one follow-up → you write the STAR (TR + EN; English at the top of my file) and 1–2 similar real-work cases → log the row in `interview-practice/README.md`; questions with hints or mistakes come back after a week.
 
 ## 1. Set the target (say it at the start)
 
 For each topic, from the plan's "Alıştırma ve mülakat pratiği" section:
 
-- Platform questions: usually 10–20 (e.g. 5 easy, 7 medium, 3 hard), StrataScratch first. Pick them through the StrataScratch MCP connector by topic tag and difficulty; give name, link, difficulty, file path.
+- Platform questions: usually 10–20 (e.g. 5 easy, 7 medium, 3 hard), StrataScratch first. Pick them with StrataScratch's topic, subtopic, job-position and difficulty filters (table in `platform-practice.md`); give name, link, difficulty, folder.
 - Concept questions: 8–10 from the topic's interview repos (alexeygrigorev/data-science-interviews, alirezadir/AIMLInterviews, OBenner/data-engineering-interview-questions, alirezadir/AIMLInterviews (GenAI section), Chip Huyen's ML Interviews book). Only questions on finished topics.
 - One case or design rehearsal where the topic has one (stats, ML, ML system design, DE design, GenAI design).
 - Done when at least 80% of the platform questions are solved without hints.
@@ -24,7 +24,7 @@ For each topic, from the plan's "Alıştırma ve mülakat pratiği" section:
 4. Hints only with "çünkü" (what + why).
 5. Speed rules in `speed-and-katas.md`.
 6. Time box: easy 10 / medium 20 / hard 35 minutes. Respond like an interviewer while I code (short, neutral, a nudge only if I'm stuck for long).
-7. `check`: run through the connector, or ask me to run it on the platform and paste the result. If wrong: name the kind of mistake ("tie order", "NULLs dropped by the join", "wrong grain"), not the fix.
+7. `check`: run my solution locally on a small sample, and ask me to paste the platform's result. If wrong: name the kind of mistake ("tie order", "NULLs dropped by the join", "wrong grain"), not the fix.
 8. Hints only through the ladder.
 9. Follow-up: one of — a faster way, a more readable way, what changes with 100× data, what if the question changed slightly.
 10. You write the STAR of how it was solved (TR + EN in chat, English at the top of the file) plus 1–2 similar real-work cases. Template and example in `communication.md`.

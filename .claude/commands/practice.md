@@ -1,9 +1,5 @@
 ---
-description: Timed practice and interview questions for the current or a finished topic
-argument-hint: [topic NN]
+description: Extra practice on the current or a finished step (questions I bring or Claude suggests)
+argument-hint: [step number or topic]
 ---
-Use the feynman-teacher skill with `references/practice-and-interview.md`, `references/solving.md` and `references/speed-and-katas.md`. Topic: $ARGUMENTS (if empty: the current sprint week's topic).
-1. Start with due repeats (same pattern, new question) and 1 due kata.
-2. Set the session target (number of questions, difficulty mix, target times). Respect the prerequisite gate.
-3. For each question: you show the five solving steps (faded by my level), start the clock, I code, `check` names the mistake type and cause, hints only with "çünkü".
-4. After each: time vs target, analytical note (where it shows up at work, when not to use it), log the row, update `interview-practice/patterns.md`, schedule the repeat.
+Use the feynman-teacher skill with `references/practice-and-interview.md`, `references/solving.md` and `references/platform-practice.md`. Topic: $ARGUMENTS (if empty: the current step). Start with due redo questions. Triage any question I bring (in scope now / later / skip). For each question: you show the solving steps (faded by my level), I code, `check` names the kind of mistake and its cause, hints always with "çünkü". I time myself; log minutes only if I give them. Log every question in `platform-practice/README.md` and update `interview-practice/patterns.md`.

@@ -79,7 +79,7 @@ def match_entry(outline, query):
 
 
 def files_for(book):
-    return sorted(glob.glob(os.path.join(ROOT, book["glob"])))
+    return sorted(glob.glob(os.path.join(ROOT, book["glob"]), recursive=True))
 
 
 def cmd_list(cat, _):

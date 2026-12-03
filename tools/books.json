@@ -5529,5 +5529,80 @@
   "title": "Géron, Hands-On ML with Scikit-Learn and PyTorch — official notebooks (ageron/handson-mlp)",
   "type": "notebooks",
   "glob": "04-machine-learning/_books/handson-mlp/[0-9]*.ipynb"
+ },
+ "pydata": {
+  "title": "Python for Data Analysis 3e (McKinney) — notebooks",
+  "type": "notebooks",
+  "glob": "01-python/_books/pydata-book/*.ipynb"
+ },
+ "molnar": {
+  "title": "Interpretable Machine Learning (Molnar) — manuscript",
+  "type": "text",
+  "glob": "04-machine-learning/_books/interpretable-ml-book/manuscript/*.qmd"
+ },
+ "docker-curriculum": {
+  "title": "docker-curriculum",
+  "type": "text",
+  "glob": "07-docker-and-kubernetes/_books/docker-curriculum/starlight/src/content/docs/*/*.md"
+ },
+ "de-patterns": {
+  "title": "Data Engineering Design Patterns (Konieczny) — code",
+  "type": "text",
+  "glob": "08-data-engineering/_books/data-engineering-design-patterns-book/chapter-*/*/README.md"
+ },
+ "jaffle-shop": {
+  "title": "dbt jaffle-shop",
+  "type": "text",
+  "glob": "08-data-engineering/_books/jaffle-shop/models/**/*.sql"
+ },
+ "bedrock": {
+  "title": "Amazon Bedrock workshop",
+  "type": "notebooks",
+  "glob": "10-aws/_books/amazon-bedrock-workshop/*/*.ipynb"
+ },
+ "raschka": {
+  "title": "Build a LLM from Scratch (Raschka) — code and bonus",
+  "type": "notebooks",
+  "glob": "12-llm-foundations/_books/LLMs-from-scratch/*/*/*.ipynb"
+ },
+ "anthropic-courses": {
+  "title": "anthropics/courses",
+  "type": "notebooks",
+  "glob": "13-llm-applications/_books/courses/*/*.ipynb"
+ },
+ "cookbooks": {
+  "title": "anthropics/claude-cookbooks",
+  "type": "notebooks",
+  "glob": "13-llm-applications/_books/claude-cookbooks/*/*.ipynb"
+ },
+ "rag": {
+  "title": "RAG_Techniques",
+  "type": "notebooks",
+  "glob": "13-llm-applications/_books/RAG_Techniques/all_rag_techniques/*.ipynb"
+ },
+ "langgraph": {
+  "title": "langchain-academy",
+  "type": "notebooks",
+  "glob": "13-llm-applications/_books/langchain-academy/module-*/*.ipynb"
+ },
+ "evals-skills": {
+  "title": "hamelsmu/evals-skills",
+  "type": "text",
+  "glob": "14-llmops/_books/evals-skills/skills/*/*.md"
+ },
+ "aie-book": {
+  "title": "aie-book (Huyen) notes",
+  "type": "text",
+  "glob": "14-llmops/_books/aie-book/*.md"
+ },
+ "aiml-interviews": {
+  "title": "AIMLInterviews",
+  "type": "text",
+  "glob": "interview-practice/_books/AIMLInterviews/src/**/*.md"
+ },
+ "de-interviews": {
+  "title": "Data engineering interview questions",
+  "type": "text",
+  "glob": "interview-practice/_books/data-engineering-interview-questions/content/*.md"
  }
 }

@@ -1,79 +1,150 @@
 # Progress
 
-Tracking is by topic, not by week. The next topic is the first unchecked item in the list.
-If you do a topic out of order or skip it via a quiz, still mark it and add a note.
+Tracking follows the **Study sequence** below: the next step is the first one not marked `[x]` or `[-]`. Every chapter of every source is listed in `notes/checklists/`.
 
 Marks: `[ ]` not started · `[~]` in progress · `[x]` done · `[-]` skipped (passed the quiz or not needed)
 
-Lesson-level detail lives in each folder's `README.md`. Mark items here at course/path/chapter level.
+Lesson-level detail lives in each folder's `README.md` and in `notes/checklists/`.
 
-## Order (chosen)
+## Study sequence (current plan)
 
-The 16-week sprint below sets the order now; the phases are the long-term map. Strong core first, then the rest. `/teach next` follows this order; I say "bu bölümü geçelim" for anything I already know and it is skipped (`[-]`).
+Goal: AI Engineer / AI Data Engineer (+ FDE) with a strong Python, SQL, analytics and ML core. ~6 h/day, 7 days a week, about 9 months. No dates: when something slips, the order stays the same.
 
-**Phase 1 — core muscles (Python, SQL, statistics, ML) + StrataScratch**
-1. 01 Python — Practical Python → Python Data Science Handbook (NumPy, pandas, Matplotlib). StrataScratch Python/pandas questions after each group (target: 40+).
-2. 02 SQL — basics to window functions and the warehouse project. StrataScratch SQL after each group (target: 100+).
-3. 03 Statistics and causal inference — taught through Python: simulate and compute every idea in `practice.py` before the formula. StrataScratch statistics questions.
-4. 04 Machine learning — taught through Python (scikit-learn, NumPy from scratch). Interview ML coding + concept questions.
-Topic projects of 01–04. Capstone 1 (warehouse + automation) after 05.4 shell scripting, at the start of Phase 2.
+**How it works**
+- One ordered list. `/plan` shows the next step; `/teach next` opens it. I set my own time and may say "bunu sonra yapalım" to move a step later.
+- **Nothing is skipped.** Every chapter, lesson, notebook and bonus folder of every study source is in a checklist in [`notes/checklists/`](notes/checklists/) (generated from the real sources by `tools/make_checklists.py`). A step lists which checklist items it covers; Claude ticks them.
+- **Prerequisite check before every step:** Claude confirms that everything the chapter uses has been taught. A small gap gets a 10–15 minute bridge; a big gap moves the needed step forward.
+- **A step is done when:** I wrote the key code from scratch, solved the source's exercises, and passed the platform check (`/gate`, ≥ 80 % of the suggested questions solved without hints).
+- **Business case** in every SQL, Python, statistics and ML step: stakeholder question → my code and chart → Claude's interpretation and business summary (`business-case.md` in the lesson folder).
+- **Platform practice** after each step: StrataScratch, DataInterview, Kaggle suggestions; solutions go to [`platform-practice/`](platform-practice/). Weekly report in `platform-practice/weekly-reports/`.
 
-**Phase 2 — engineering:** 05 Linux, shell, Git (incl. GitHub in depth) → 06 Time series → 07 Docker → 08 Data engineering → 09 MLOps → 10 AWS.
+Marks: `[ ]` not started · `[~]` in progress · `[x]` done (gate passed) · `[-]` moved/skipped on my request
 
-**Phase 3 — deep learning and LLMs:** 11 → 12 → 13 → 14 → 15, then capstones 3–4.
+### A. Claude and LLMs first
 
-## 16-week sprint (current plan)
+- [ ] **1. Claude Code workflow** — `15-claude-code/claude-code-lab/` 01–04 + checklist `claude-cookbooks`: *coding*, *skills*
+- [ ] **2. Claude API fundamentals** — checklist `anthropic-courses`: *Anthropic api fundamentals* · `13-llm-applications/02-claude-api/`
+- [~] **3. Practical Python ch. 1** (1.1 done) — checklist `practical-python`: *Introduction* · `01-python/01-practical-python/`
+- [ ] **4. Prompt engineering tutorial, ch. 0–5** — checklist `anthropic-courses`: *Prompt engineering interactive tutorial* (first half) · `13-llm-applications/01-prompt-engineering/`
+- [ ] **5. SQL S1 — basics, aggregation, joins** + business case — Software Carpentry SQL (02.1–02.2) · `02-sql/01-basic-queries/`, `02-sql/02-joins-and-aggregation/` · StrataScratch: Filtering & Sorting, Grouping & Aggregation, Joins & Merging
+- [ ] **6. Prompt engineering tutorial, ch. 6–9 + appendices** — checklist `anthropic-courses` (second half)
+- [ ] **7. Practical Python ch. 2** — checklist `practical-python`: *Working with data*
+- [ ] **8. Real World Prompting** — checklist `anthropic-courses`: *Real world prompting*
+- [ ] **9. Linux, TLCL ch. 1–5** — checklist `tlcl` · `05-linux-shell-git/01-learning-the-shell/`
+- [ ] **10. Prompt Evaluations** — checklist `anthropic-courses`: *Prompt evaluations*
+- [ ] **11. SQL S2 — subqueries and CTEs** + business case · `02-sql/04-advanced-analytical-sql/` · StrataScratch: CTEs & Subqueries
+- [ ] **12. Tool Use** — checklist `anthropic-courses`: *Tool use*
+- [ ] **13. Orientation: my old work, rebuilt with Claude** — `13-llm-applications/00-orientation/`
+- [ ] **14. Huyen ch. 1–2** — checklist `huyen` · `14-llmops/01-foundation-models/`
+- [ ] **15. Huyen ch. 5 (Prompt Engineering)** — checklist `huyen` · `14-llmops/03-prompts-and-context/`
 
-Goal: a strong technical core and a GitHub portfolio for AI Data Scientist / AI Data Engineer / AI-ML Engineer roles, while applying for jobs. ~20–25 h/week. **ML before data engineering.** `/plan` shows where I am; `/pause` and `/resume` handle interviews (dates shift). How Claude runs it: `.claude/skills/feynman-teacher/references/plan-and-books.md`.
+### B. Python, SQL, statistics, visualization — to the end
 
-Status: active
+- [ ] **16. Practical Python ch. 3** — *Program organization*
+- [ ] **17. Linux, TLCL ch. 6–10** — checklist `tlcl`
+- [ ] **18. SQL S3 — window functions** + business case · StrataScratch: Window Functions & Ranking
+- [ ] **19. Practical Python ch. 4** — *Classes and objects*
+- [ ] **20. Git, Pro Git ch. 1–3** — checklist `progit` · `05-linux-shell-git/05-pro-git/`
+- [ ] **21. Practical Python ch. 5–7** — *Inner workings, generators, advanced topics*
+- [ ] **22. SQL S4 — dates and strings** + business case · StrataScratch: Date & Time, Strings
+- [ ] **23. Practical Python ch. 8–9** — *Testing, logging, debugging; packages* → **Practical Python complete**
+- [ ] **24. SQL from Python** — `02-sql/03-python-and-sql/`
+- [ ] **25. AWS 1 — IAM, S3, CLI, boto3** — `10-aws/01-cloud-fundamentals/`, `10-aws/02-aws-from-code/`
+- [ ] **26. McKinney ch. 1–4** + checklist `numpy-100` (1–50) — `01-python/05-python-for-data-analysis/`
+- [ ] **27. SQL S5 — advanced patterns** (pivots, ratios, gaps-and-islands, cohorts, funnels, retention) + business case · StrataScratch: Conditional Logic & Pivots, Percentages & Ratios, Hard
+- [ ] **28. Production Python** — FastAPI, Pydantic, pytest · `01-python/04-production-python/`
+- [ ] **29. Docker** — checklist `docker-curriculum` (all) · `07-docker-and-kubernetes/01–04` · awesome-compose as reference
+- [ ] **30. McKinney ch. 5–7** + checklist `pandas-exercises` (first third) + `numpy-100` (51–100) + business case · StrataScratch (Python): Data Cleaning & Missing Values
+- [ ] **31. Think Stats ch. 0–5** — checklist `think-stats` · `03-statistics-and-causal/01-distributions/`
+- [ ] **32. Claude cookbooks: tool use and capabilities** — checklist `claude-cookbooks`: *tool_use*, *capabilities* · `13-llm-applications/03-recipes/`
+- [ ] **33. McKinney ch. 8** + `pandas-exercises` (second third) + business case
+- [ ] **34. McKinney ch. 9 + Storytelling with Data ch. 1–5** — checklists `mckinney`, `storytelling-with-data` · `01-python/06-visualization-and-storytelling/` · StrataScratch: Visualization
+- [ ] **35. Think Stats ch. 6–10** — `03-statistics-and-causal/02-relationships-and-inference/` · StrataScratch: Stats Coding
+- [ ] **36. McKinney ch. 10** + `pandas-exercises` (last third) + business case (report with chart)
+- [ ] **37. Storytelling with Data ch. 6–10**
+- [ ] **38. SQL S6 — data modeling: warehouse project (Olist)** · `02-sql/05-warehouse-project/` · StrataScratch: job filter Data Engineer → **SQL complete**
+- [ ] **39. McKinney ch. 11–13 + appendices A–B** → **McKinney complete**
+- [ ] **40. Think Stats ch. 11–14** (its time-series chapter builds on McKinney ch. 11) — `03-statistics-and-causal/03-regression/` → **Think Stats complete**
+- [ ] **41. Pro Git, remaining chapters** → **Pro Git complete**
+- [ ] **42. AIMLInterviews: general coding chapter** — checklist `aiml-interviews`: *lc-coding* (ML coding comes in step 95, after ML)
 
-| Week | Dates | Focus | Sources | Done when |
-|---|---|---|---|---|
-| 1 | Nov 30 – Dec 6 | Python core: Practical Python ch. 1–2 | practical-python | ch. 1–2 exercises; first katas (CSV, dict counting) |
-| 2 | Dec 7 – 13 | Python: ch. 3 (functions, modules), ch. 6.1–6.2 (generators), ch. 8.1 (pytest); pandas start | practical-python, PDSH ch. 3, pandas_exercises 01–02 | `report.py` works with tests; 10 pandas exercises |
-| 3 | Dec 14 – 20 | NumPy + pandas in depth (groupby, merge, pivot, time series basics); SQL basics → joins | PDSH ch. 2–3, numpy-100 (1–40), pandas_exercises 03–09; topic 02 | 15 StrataScratch pandas (easy/medium) |
-| 4 | Dec 21 – 27 | SQL: CTEs, window functions, date logic; statistics through simulation (distributions, CLT, CI, A/B test) | topic 02, Think Stats 3e | 25 StrataScratch SQL; bootstrap + A/B test katas |
-| 5 | Dec 28 – Jan 3 | ML: Géron ch. 1–2, end-to-end project, scikit-learn `Pipeline` | handson-mlp 01–02 (+ book) | pipeline on a new dataset from scratch |
-| 6 | Jan 4 – 10 | ML: ch. 3 classification metrics, ch. 4 training models (GD, regularization from scratch) | handson-mlp 03–04 | NumPy GD + Ridge from scratch; metrics kata |
-| 7 | Jan 11 – 17 | ML: ch. 5–6 trees and ensembles, ch. 7 dimensionality reduction (light); Practical Python ch. 9 packages | handson-mlp 05–07, practical-python | Géron ch. 2–7 mastery check |
-| 8 | Jan 18 – 24 | **Project 1:** ML service — training pipeline, MLflow tracking, FastAPI endpoint, tests, Docker, README | Made-With-ML (reference) | repo public, README with results and business summary |
-| 9 | Jan 25 – 31 | DE: Docker, Postgres, data modelling (star schema) | Practical Data Engineering, DE zoomcamp | ingestion into Postgres in Docker |
-| 10 | Feb 1 – 7 | DE: dbt (models, tests, docs) | Practical DE, dbt docs | dbt project with tests |
-| 11 | Feb 8 – 14 | DE: Airflow 3 + data quality; **Project 2** start. LLM: Claude API basics | Practical DE, Airflow docs, claude-cookbooks | DAG runs end to end |
-| 12 | Feb 15 – 21 | **Project 2** finish (ingest → dbt → orchestrate → quality → dashboard); embeddings | DE zoomcamp, claude-cookbooks | repo public with architecture diagram |
-| 13 | Feb 22 – 28 | RAG: chunking, embeddings, pgvector, retrieval quality | RAG_Techniques, llm-course | retrieval eval (recall@k) on my own data |
-| 14 | Mar 1 – 7 | Tool use, MCP, evals | claude-cookbooks, Anthropic Academy | eval set + score report |
-| 15 | Mar 8 – 14 | **Project 3:** RAG/agent app with evals; AWS basics (S3, IAM, ECR, Lambda) | — | repo public, deployed or deployable |
-| 16 | Mar 15 – 21 | PySpark / Databricks Free Edition week; portfolio polish (pins, READMEs, profile) | introduction-to-pyspark, Spark docs | Spark notebook project; profile updated |
+### C. Machine learning, deep learning, LLM internals, RAG
 
-Cases (business/analytics/system design) start gradually after Project 1 (≈ week 8), 1–2 a month, when I choose.
+- [ ] **43. Géron ch. 1–2** (+ math/tools notebooks as needed) + business case — checklist `geron` · `04-machine-learning/hands-on-ml/`
+- [ ] **44. Claude cookbooks: multimodal, extended thinking** — checklist `claude-cookbooks`
+- [ ] **45. Géron ch. 3** + business case (reading classification metrics)
+- [ ] **46. Huyen ch. 6 (RAG and Agents)** — `14-llmops/03-prompts-and-context/`
+- [ ] **47. Géron ch. 4**
+- [ ] **48. RAG techniques, part 1 (foundations)** (embeddings come from Huyen ch. 6 and the cookbooks' embedding notebooks; Raschka ch. 2 deepens them later) — checklist `rag-techniques` (first third) + `claude-cookbooks`: *third_party* (vector stores) · `13-llm-applications/04-rag-and-vector-search/`
+- [ ] **49. Géron ch. 5–6**
+- [ ] **50. Evals and observability** — Huyen ch. 3–4 + checklist `evals-skills` (all) + `claude-cookbooks`: *evals*, *observability*, *tool_evaluation* · `14-llmops/02-evaluation/` → **Project 1 starts**
+- [ ] **51. Géron ch. 7–8**
+- [ ] **52. RAG techniques, part 2** — `rag-techniques` (second third)
+- [ ] **53. Molnar, Interpretable ML: intro + interpretable models** — checklist `molnar` · `04-machine-learning/10-interpretable-ml/`
+- [ ] **54. Géron ch. 9 + Appendix C (SVM)**
+- [ ] **55. Guardrails and prompt injection** — `13-llm-applications/06-production/` → **Project 1 delivered**
+- [ ] **56. Géron ch. 10 (PyTorch) + Appendix A (autodiff)** — `11-deep-learning-and-nlp/hands-on-ml/`
+- [ ] **57. Raschka ch. 1 + Appendix A** — checklist `raschka` · `12-llm-foundations/02-llms-from-scratch/`
+- [ ] **58. Molnar: local and global model-agnostic methods** (ICE, LIME, SHAP, PDP, ALE, feature importance) + business case
+- [ ] **59. Géron ch. 11**
+- [ ] **60. Raschka ch. 2 + all bonus folders**
+- [ ] **61. AWS 2 — Bedrock: inference APIs, knowledge bases and RAG** — checklist `bedrock-workshop` (01–02) · `10-aws/06-generative-ai/`
+- [ ] **62. Géron ch. 12**
+- [ ] **63. RAG techniques, part 3** — `rag-techniques` (last third + evaluation)
+- [ ] **64. Raschka ch. 3 + bonus folders**
+- [ ] **65. Géron ch. 13–14**
+- [ ] **66. Molnar: neural-network interpretation + beyond the methods + appendices** → **Molnar complete**
+- [ ] **67. Raschka ch. 4 + bonus folders**
+- [ ] **68. Géron ch. 15 + Appendix D**
+- [ ] **69. Linux, TLCL remaining middle chapters** (configuration, common tasks) · `05-linux-shell-git/02–03`
 
-Pause log:
-- (none yet)
+### D. Agents, data engineering, AWS
 
-### Purchases
+- [ ] **70. LangGraph, modules 0–3** — checklist `langchain-academy` · `13-llm-applications/05-agents/`
+- [ ] **71. DDIA ch. 1–5** — checklist `ddia` · `08-data-engineering/`
+- [ ] **72. LangGraph modules 4–6 + Claude agent patterns** — `claude-cookbooks`: *patterns*, *claude_agent_sdk*, *managed_agents*
+- [ ] **73. MCP** — official MCP docs + `modelcontextprotocol/python-sdk` examples · `13-llm-applications/05-agents/` → **Project 2 starts**
+- [ ] **74. Raschka ch. 5 + Appendix D + bonus folders**
+- [ ] **75. AWS Bedrock: agents** — `bedrock-workshop` (04)
+- [ ] **76. AWS 3 — Lambda, ECR, ECS Fargate, CloudWatch, Secrets Manager + GitHub Actions** — `10-aws/05-model-serving/` → **Project 2 delivered**
+- [ ] **77. Géron ch. 16–17 + Appendix B**
+- [ ] **78. dbt (jaffle-shop)** — `08-data-engineering/02-modeling-and-dbt/`
+- [ ] **79. Airflow** — `08-data-engineering/03-orchestration/`
+- [ ] **80. Linux, TLCL shell-scripting chapters** → **TLCL complete** · `05-linux-shell-git/04-writing-shell-scripts/`
+- [ ] **81. Spark: Introduction to PySpark + Learning Spark code + Databricks Free Edition** — checklist `pyspark` · `08-data-engineering/06-big-data-with-spark/`
+- [ ] **82. Konieczny ch. 1–5 + pattern code** (includes a short Kafka bridge: some patterns use Kafka) — checklist `konieczny` · `08-data-engineering/01-ingestion-and-loading/`
+- [ ] **83. AWS 4 — S3 data lake, Glue, Athena** — `10-aws/03-data-in-the-cloud/`
+- [ ] **84. Raschka ch. 6 + Appendix E (LoRA) + bonus folders**
+- [ ] **85. Konieczny ch. 6–10 + pattern code** → **Konieczny complete** · `08-data-engineering/04-reliability/`
+- [ ] **86. DDIA ch. 6–10**
+- [ ] **87. Géron ch. 18–19 + Appendix E** → **Géron complete**
+- [ ] **88. Huyen ch. 7–8 + `claude-cookbooks`: *finetuning* + `bedrock-workshop` (03 model customization)** — `14-llmops/04-finetuning-and-data/`
+- [ ] **89. Raschka ch. 7 + bonus folders + Appendices B–C** → **Raschka complete**
+- [ ] **90. Huyen ch. 9–10 + `claude-cookbooks`: *cost_optimization*, *latency_optimization*, *misc* + aie-book notes** → **Huyen and cookbooks complete** · `14-llmops/05–06`
+- [ ] **91. DDIA ch. 11–14 + glossary** → **DDIA complete**
+- [ ] **92. Documents → vectors pipeline (docling, chunk, embed, pgvector) on Databricks** — `08-data-engineering/07-pipeline-project/` → **Project 3 delivered**
+- [ ] **93. AWS 5 — SageMaker** — `10-aws/04-ml-in-the-cloud/`
 
-| Book | Buy by | Reminder |
+### E. Interview
+
+- [ ] **94. DE interview questions** — checklist `de-interview-questions` (all)
+- [ ] **95. AIMLInterviews: ML coding, ML fundamentals, ML depth, system design, GenAI, behavioral, v3** — checklist `aiml-interviews` (rest) → **complete**
+- [ ] **96. System design practice** — `interview-practice/system-design/`
+- [ ] **97. Decomposition cases, client simulation, STAR stories** — `interview-practice/behavioral/` (Claude drafts, I confirm)
+- [ ] **98. Mock interviews** (DataInterview) — `interview-practice/mock/`
+
+### Projects
+
+| Project | Opens after | What |
 |---|---|---|
-| Géron, Hands-On ML with Scikit-Learn and PyTorch (2025) — DRM e-book or O'Reilly subscription | week 5 | week 4 |
-| Practical Data Engineering (Leanpub, DRM-free PDF → `08-data-engineering/_books/`) | week 9 | week 8 |
+| P1 — Measured RAG assistant | 50 | Hybrid search, eval report, Langfuse, FastAPI · delivered at 55 |
+| P2 — Agent with an MCP server | 73 | Docker, deployed on AWS · delivered at 76 |
+| P3 — Documents → vectors pipeline | 81 | dbt, Airflow, Databricks, feeds P1 · delivered at 92 |
 
-### Book mastery
+### Not in this plan (parked, hidden in VS Code, nothing deleted)
 
-A chapter is done when: key code written from scratch · end-of-chapter exercises solved · one interview question answered · its common snippet is a kata.
+Python Mastery · Python Data Science Handbook · ISLP lesson groups · causal inference · time series · 09 MLOps book · Understanding Deep Learning (11 groups 01–07) · Karpathy video · Kubernetes · KodeKloud courses · GitHub in depth. These are separate courses, not chapters of the chosen sources.
 
-| Book / repo | Chapters done | % | Mastery check |
-|---|---|---|---|
-| Practical Python | 0 / 9 | 0% | — |
-| Python Data Science Handbook (ch. 2–4) | 0 / 3 | 0% | — |
-| Think Stats 3e (selected) | 0 / 6 | 0% | — |
-| Géron, Hands-On ML (ch. 1–7) | 0 / 7 | 0% | — |
-| Practical Data Engineering | 0 / — | 0% | — |
-
-### Park list (after the sprint, or when a job needs it)
-
-Python Mastery · ISLP · causal inference (Facure) · the full Linux book (TLCL beyond the basics) · Kubernetes · deep learning (UDL, Géron ch. 9+) and LLMs from Scratch (Raschka) · time series · AWS certification. These folders are hidden in VS Code by `.vscode/settings.json` (focus view); nothing is deleted.
 
 ## Stage 0: VS Code and tools (`00-vscode-and-tools/`)
 
@@ -93,146 +164,6 @@ Taught hands-on by Claude Code (`teach 0.1` …). Do this first.
 - [x] `12-github-copilot/` — 0.12 GitHub Copilot (6 steps)
 - [x] `13-claude-code/` — 0.13 Claude Code inside VS Code (6 steps)
 - [~] `14-course-workflow/` — 0.14 How a course lesson works (5 steps) — done live in the next Practical Python lesson (`teach 1.1`)
-
-## Stage 1: Topic 01 Python (Phase 1). Topic 05 Linux, shell and Git is listed here but done in Phase 2
-
-### Topic 01 Python: Practical Python, David Beazley (`01-python/01-practical-python/`)
-
-Taught by Claude Code: `teach <lesson>` → exercises in `practice.py` and `Work/` → `check` → `done`. Lesson-level checklist in each section's `README.md`.
-
-- [~] 1. Introduction to Python — 7 lessons, 33 exercises · `01-introduction-to-python/`
-- [ ] 2. Working with Data — 7 lessons, 26 exercises · `02-working-with-data/`
-- [ ] 3. Program Organization — 6 lessons, 18 exercises · `03-program-organization/`
-- [ ] 4. Classes and Objects — 4 lessons, 11 exercises · `04-classes-and-objects/`
-- [ ] 5. The Inner Workings of Python Objects — 2 lessons, 8 exercises · `05-the-inner-workings-of-python-objects/`
-- [ ] 6. Generators — 4 lessons, 15 exercises · `06-generators/`
-- [ ] 7. A Few Advanced Topics — 5 lessons, 11 exercises · `07-a-few-advanced-topics/`
-- [ ] 8. Testing, Logging, and Debugging — 3 lessons, 4 exercises · `08-testing-logging-and-debugging/`
-- [ ] 9. Packages — 3 lessons, 5 exercises · `09-packages/`
-
-Earlier work (before switching to Practical Python): `01-python/01-practical-python/Work/early-practice/`.
-
-### Topic 05 Linux, shell and Git (`05-linux-shell-git/`) — Phase 2
-
-The Linux Command Line (Shotts) + Pro Git; KodeKloud labs as extra practice after each group.
-
-- [ ] 05.1 Learning the shell — TLCL ch. 1–10 · `01-learning-the-shell/` (lab: KodeKloud Linux Basics)
-- [ ] 05.2 Configuration and environment — TLCL ch. 11–13 · `02-configuration-and-environment/`
-- [ ] 05.3 Common tasks and tools — TLCL ch. 14, 16–21 · `03-common-tasks-and-tools/`
-- [ ] 05.4 Writing shell scripts — TLCL ch. 24–35 · `04-writing-shell-scripts/` (lab: KodeKloud Shell Scripts)
-- [ ] 05.5 Git in depth — Pro Git ch. 1–3, 6 · `05-pro-git/` (lab: KodeKloud GIT for Beginners)
-
-### Side lane
-
-- [ ] Claude 101 — Anthropic Academy · `15-claude-code/anthropic-academy/01-claude-101/`
-
-### GitHub in depth (`05-linux-shell-git/github-in-depth/`) — after 05.5 (lane B)
-
-Theory + practice, `teach G.1` … Each lesson uses your real repo plus a GitHub Skills exercise (private, delete after).
-
-- [ ] G.1 How Git talks to GitHub: remotes and sign-in · `01-remotes-and-authentication/`
-- [ ] G.2 Markdown and a README that sells the work · `02-markdown-and-readme/`
-- [ ] G.3 Branches and pull requests · `03-branches-and-pull-requests/`
-- [ ] G.4 Reviewing pull requests · `04-reviewing-pull-requests/`
-- [ ] G.5 Merge conflicts · `05-merge-conflicts/`
-- [ ] G.6 Fixing mistakes and leaked secrets · `06-fixing-history-and-secrets/`
-- [ ] G.7 Issues, milestones and Projects · `07-issues-and-projects/`
-- [ ] G.8 GitHub Actions CI — **only after Practical Python ch. 8 (testing)** · `08-github-actions-ci/`
-- [ ] G.9 Releases, Pages and a professional profile · `09-releases-pages-and-profile/`
-
-## Stage 2: Python for data (NumPy, pandas, Matplotlib) + Claude Code basics + Docker
-
-- [ ] Python Data Science Handbook — 2. NumPy (9 sections) · `01-python/03-python-data-science-handbook/02-numpy/`
-- [ ] Python Data Science Handbook — 3. Pandas (12 sections) · `01-python/03-python-data-science-handbook/03-pandas/`
-- [ ] Python Data Science Handbook — 4. Matplotlib and Seaborn (13 sections) · `01-python/03-python-data-science-handbook/04-matplotlib-and-seaborn/`
-- [ ] Python Data Science Handbook — 1. Jupyter and IPython (optional; 1.6–1.7 recommended) · `01-python/03-python-data-science-handbook/01-jupyter-and-ipython/`
-- [ ] Claude Code 101 — Anthropic Academy · `15-claude-code/anthropic-academy/02-claude-code-101/`
-- [ ] Claude Code For Beginners: Introduction → Working with Claude Code (modules 1–3) — KodeKloud · `15-claude-code/kodekloud-claude-code/`
-- [ ] Lab: CLAUDE.md and permission modes · `15-claude-code/claude-code-lab/01-claude-md/`, `02-permissions-and-plan-mode/`
-- [ ] Claude Code For Beginners: Code Review (module 4) — KodeKloud · `15-claude-code/kodekloud-claude-code/`
-- [ ] Docker Training Course for the Absolute Beginner — KodeKloud · `07-docker-and-kubernetes/kodekloud-docker/`
-- [ ] Mini project: end-to-end EDA (with a `Dockerfile`) · `16-portfolio-projects/01-eda-project/`
-
-## Stage 3: Classical ML (Géron Chapters 1–9) + skills and subagents
-
-Book: `04-machine-learning/hands-on-ml/`
-- [ ] Prerequisites (NumPy, Matplotlib, Pandas, linear algebra, calculus) — as needed · `00-prerequisites/`
-- [ ] Chapter 1: The Machine Learning Landscape
-- [ ] Chapter 2: End-to-End Machine Learning Project
-- [ ] Chapter 3: Classification
-- [ ] Introduction to agent skills — Anthropic Academy + Lab `03-skills/`
-- [ ] Chapter 4: Training Models
-- [ ] Chapter 5: Decision Trees
-- [ ] Chapter 6: Ensemble Learning and Random Forests
-- [ ] Introduction to subagents — Anthropic Academy + Lab `04-subagents/`
-- [ ] Chapter 7: Dimensionality Reduction
-- [ ] Chapter 8: Unsupervised Learning Techniques
-- [ ] Appendix C: Support Vector Machines (can also follow Chapter 5)
-- [ ] Chapter 9: Introduction to Artificial Neural Networks
-- [ ] Python Data Science Handbook — 5. Machine Learning (optional second view on Géron 1–9) · `01-python/03-python-data-science-handbook/05-machine-learning-with-scikit-learn/`
-
-## Stage 4: Deep learning and PyTorch (Géron 10–13) + LLM foundations + hooks
-
-- [ ] Chapter 10: Building Neural Networks with PyTorch
-- [ ] Appendix A: Autodiff
-- [ ] Chapter 11: Training Deep Neural Networks
-- [ ] Karpathy — Intro to Large Language Models · `12-llm-foundations/01-foundations/01-karpathy-intro-to-llms/`
-- [ ] Prompt Engineering 101 — KodeKloud · `13-llm-applications/kodekloud-prompt-engineering/`
-- [ ] Chapter 12: Deep Computer Vision Using CNNs
-- [ ] Chapter 13: Processing Sequences Using RNNs and CNNs
-- [ ] Claude Code For Beginners: Security Auditing + Advanced Features (modules 5–6) — KodeKloud · `15-claude-code/kodekloud-claude-code/`
-- [ ] Loop Engineering — KodeKloud · `15-claude-code/kodekloud-loop-engineering/`
-- [ ] Lab: hooks · `15-claude-code/claude-code-lab/05-hooks/`
-- [ ] Claude Code in Action — Anthropic Academy · `15-claude-code/anthropic-academy/05-claude-code-in-action/`
-
-## Stage 5: Building an LLM from scratch (Raschka) + Claude API + MCP
-
-Book: `12-llm-foundations/02-llms-from-scratch/`
-- [ ] Setup
-- [ ] Appendix A: Introduction to PyTorch (go fast after Géron Chapter 10)
-- [ ] Chapter 1: Understanding Large Language Models
-- [ ] Chapter 2: Working with Text Data
-- [ ] Chapter 3: Coding Attention Mechanisms
-- [ ] Building with the Claude API — Anthropic Academy · `15-claude-code/anthropic-academy/06-building-with-the-claude-api/`
-- [ ] Chapter 4: Implementing a GPT Model from Scratch
-- [ ] Introduction to Model Context Protocol — Anthropic Academy · `15-claude-code/anthropic-academy/07-introduction-to-model-context-protocol/`
-- [ ] MCP For Beginners — KodeKloud · `13-llm-applications/kodekloud-mcp/` + Lab `06-mcp/`
-- [ ] Chapter 5: Pretraining on Unlabeled Data
-- [ ] Appendix D: Adding Bells and Whistles to the Training Loop
-- [ ] Chapter 6: Finetuning for Text Classification
-- [ ] Chapter 7: Finetuning to Follow Instructions
-- [ ] Appendix E: Parameter-efficient Finetuning with LoRA
-- [ ] Appendix B: References and Further Reading (reading list)
-
-## Stage 6: Advanced deep learning (Géron 14–19) + agents + portfolio
-
-- [ ] Chapter 14: NLP with RNNs and Attention
-- [ ] Chapter 15: Transformers for NLP and Chatbots
-- [ ] Appendix D (Géron): Relative Positional Encoding
-- [ ] Chapter 16: Vision and Multimodal Transformers
-- [ ] Chapter 17: Speeding Up Transformers
-- [ ] Appendix B (Géron): Mixed Precision and Quantization
-- [ ] AI Agents Fundamentals — KodeKloud · `13-llm-applications/kodekloud-ai-agents/`
-- [ ] Lab: plugins and headless · `15-claude-code/claude-code-lab/07-plugins/`, `08-headless-and-automation/`
-- [ ] Kubernetes for the Absolute Beginners — KodeKloud (optional) · `07-docker-and-kubernetes/kodekloud-kubernetes/`
-- [ ] Portfolio project (with evals) · `16-portfolio-projects/02-portfolio-llm-assistant/`
-- [ ] Chapter 18: Autoencoders, GANs, and Diffusion Models
-- [ ] Chapter 19: Reinforcement Learning
-- [ ] Appendix E (Géron): State-Space Models · Appendix F: Other Popular NN Architectures
-
-## Stage 7: Advanced Python Mastery — David Beazley (`01-python/02-python-mastery/`)
-
-Start any time after Stage 2; it deepens how Python itself works (objects, descriptors, decorators, metaclasses, generators, coroutines, packages). Same teacher loop.
-
-- [ ] 1. Python Review — 6 exercises · `02-python-review/` (optional if Practical Python is done)
-- [ ] 2. Idiomatic Data Handling — 6 exercises · `02-idiomatic-data-handling/`
-- [ ] 3. Classes and Objects — 8 exercises · `03-classes-and-objects/`
-- [ ] 4. Inside Python Objects — 4 exercises · `04-inside-python-objects/`
-- [ ] 5. Functions, Errors, and Testing — 6 exercises · `05-functions-errors-and-testing/`
-- [ ] 6. Working with Code — 5 exercises · `06-working-with-code/`
-- [ ] 7. Metaprogramming — 6 exercises · `07-metaprogramming/`
-- [ ] 8. Iterators, Generators, and Coroutines — 6 exercises · `08-iterators-generators-and-coroutines/`
-- [ ] 9. Modules and Packages — 4 exercises · `09-modules-and-packages/`
 
 ## Where I got stuck
 

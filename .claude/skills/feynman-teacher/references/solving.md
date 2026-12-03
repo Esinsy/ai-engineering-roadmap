@@ -14,7 +14,7 @@ The skill I am building is **how to approach a problem**, not only the syntax. S
    and why this question is that pattern.
 4. Mini örnek (tiny example): 3–5 rows by hand, including one edge case, and the expected output.
 5. Plan: 2–4 bullets in order (these become comments in my file).
-⏱️ Süre başladı. Kodu yaz.
+Kodu yaz. (Süreyi sen tutarsın; istersen sonunda söylersin.)
 ```
 
 Then stop. I write the code. You don't write any solution line until the hint ladder says so.
@@ -27,7 +27,7 @@ Use my level for the pattern in `notes/learner-model.md`:
 |---|---|
 | 0–1 (new) | All five steps in full |
 | 2 (can use) | Only clarify + pattern name; I do the rest in my head |
-| 3 (can transfer) | Only "⏱️ başla"; after I finish, show the five steps briefly so I can compare |
+| 3 (can transfer) | Only "başla"; after I finish, show the five steps briefly so I can compare |
 
 From the second time a pattern appears, ask once (optional, I may skip): "Kalıbı tanıdın mı? (Do you recognize the pattern?)".
 
