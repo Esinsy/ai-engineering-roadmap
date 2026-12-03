@@ -1,6 +1,6 @@
 # 06.2 The forecaster's toolbox
 
-Start with `teach 06.2`. Claude teaches each chapter Feynman-style (simple picture → hands-on → you explain it back → precise version), then gives the practice, reading and project steps for this group.
+Start with `teach 06.2`. Claude teaches each chapter Feynman-style (everyday analogy → where it stops → precise version → a tiny try; no explaining back), then gives the practice, reading and project steps for this group.
 
 Status: Not started
 

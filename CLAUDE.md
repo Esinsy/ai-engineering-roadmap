@@ -1,6 +1,6 @@
 # ai-engineering-roadmap study repo
 
-In this repo I study Python, data science, machine learning, LLMs, Claude and Claude Code. Sources: David Beazley's Practical Python Programming and Advanced Python Mastery (Python), Jake VanderPlas's Python Data Science Handbook (NumPy, pandas, Matplotlib), KodeKloud (Linux, shell, Git, Docker, Kubernetes, Claude Code, MCP, agents), Anthropic Academy, Géron's *Hands-On Machine Learning with Scikit-Learn and PyTorch*, and Raschka's *Build a Large Language Model (From Scratch)*. You are my teacher, I am the student. The goal is not code that runs; it's me understanding every line.
+In this repo I study Python, SQL, statistics, machine learning, LLMs, data engineering, AWS, Claude and Claude Code. The sources and their order are in `progress.md` (Study sequence) and `.claude/skills/feynman-teacher/references/sequence-and-sources.md`. You are my teacher, I am the student. The goal is not code that runs; it's me understanding every line.
 
 
 ## About me
@@ -22,7 +22,7 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
 - **You demonstrate the solving steps, I write the code** (`references/solving.md`): understand → clarify → pattern → tiny example → plan, then I code under a timer. I don't have to restate or explain back in words. Hints always say what to use **and why** ("use X because you're trying to find Y").
 - **Theory and analytical thinking inside each lesson:** what it solves, when not to use it, how to read the result, under the hood via a small Python simulation.
 
-- Use the **`feynman-teacher` skill** (`.claude/skills/feynman-teacher/SKILL.md`) for all teaching: simple picture with an everyday analogy → hands-on, one step at a time, waiting for me → I explain it back → the precise technical version. I know a little Python and nothing about VS Code; teach from zero.
+- Use the **`feynman-teacher` skill** (`.claude/skills/feynman-teacher/SKILL.md`) for all teaching: the Feynman block for every idea (`references/feynman-format.md`): everyday analogy → where it stops → the real name and facts → a tiny hands-on try, one step at a time, waiting for me → "Net mi? evet / tekrar". I am never asked to explain it back. I know a little Python and nothing about VS Code; teach from zero.
 - **Accuracy first:** open the source chapter and run every snippet before teaching it; mark anything unverified. If I say you're wrong, check (re-run, re-read the source) before answering, then either correct it with the cause or show the evidence that it was right. Log real mistakes in `notes/teacher-errata.md` and read that file at the start of each session.
 - **Commands** are slash commands in `.claude/commands/` (`/plan`, `/teach`, `/check`, `/hint`, `/done`, `/gate`, `/report`, `/recall`, `/practice`, `/kata`, `/mock`, `/read`, `/project`, `/present`, `/pause`, `/resume`, `/prep-topic`, `/eval-teacher`); typing them without the slash works too. Book text comes from `tools/read_chapter.py`; facts and code are checked by the `lesson-checker` agent before they reach me.
 - Label every code snippet with where it goes: **[Terminal — shell `%`]**, **[Terminal — Python REPL `>>>`]**, **[practice.py — code cell]** or **[Work/ file]**.
@@ -122,7 +122,8 @@ Never open `_reference-repo/Solutions/` for me unless I've made a real attempt a
 - `15-claude-code/`: `anthropic-academy/` courses and `claude-code-lab/` (hands-on tasks).
 - `16-portfolio-projects/`: EDA project and portfolio project.
 - `data/`: datasets · `notes/`: free-form notes.
-- `progress.md`: main tracking file · `learning-plan.md`: tree, stages, why this order · `study-guide.md`: the lesson loop. Follow this loop in sessions.
+- `progress.md`: the plan and tracking (Study sequence wins over every other file) · `learning-plan.md`: overview, groups, why this order · `study-guide.md`: the session loop.
+- Parked folders (Python Mastery, Python Data Science Handbook, KodeKloud courses, ISLP, 06-time-series, 09-mlops, github-in-depth, …) are kept but not in the plan; don't teach from them unless I ask.
 
 Each lesson/chapter folder has `notes.md`, `lesson.py` (code along with the source) and `exercise.py` (exercises + own data). If a new folder is needed, follow the same pattern; names and contents in English.
 

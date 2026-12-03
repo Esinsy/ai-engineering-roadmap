@@ -1,69 +1,64 @@
-# Learning plan: Python → ML → LLMs → Claude and Claude Code
+# Learning plan: overview
 
-Goal: for the invent.ai Data Scientist–PM role, strengthen Python, learn ML hands-on, understand LLMs from the inside, and use Claude and Claude Code in depth.
+Goal: a strong technical foundation and portfolio for **AI Engineer / AI Data Engineer (+ Forward Deployed Engineer)** roles in Germany, the UK, Ireland and the Netherlands, with a rock-solid Python, SQL, analytics and ML core.
 
-The plan is split by topic, not by week. The order is a suggestion; tracking lives in `progress.md`. Each source's lesson list is in its folder's `README.md`, in the source's current order.
+The ordered plan itself (98 steps, ~9 months at ~6 h/day, no dates) lives in [`progress.md`](progress.md) → *Study sequence*. This file only explains its shape. If the two ever disagree, `progress.md` wins.
 
-## Folder tree
+## The five groups
 
-```
-ai-engineering-roadmap/
-├── 00-vscode-and-tools/            Stage 0 · 14 hands-on lessons (VS Code, terminal, Python, Git, GitHub, Copilot, Claude Code)
-├── 05-linux-shell-git/             KodeKloud Linux · Shell Scripts · Git · github-in-depth (G.1–G.9)
-├── 01-python/                      Practical Python · Python Mastery · Python Data Science Handbook
-├── 02-sql/                         SQL + DuckDB on public data
-├── 03-statistics-and-causal/       Think Stats · Causal Inference for the Brave and True
-├── 04-machine-learning/            ISLP · Géron ch. 1–9 (hands-on-ml/)
-├── 06-time-series/                 Forecasting: Principles and Practice
-├── 07-docker-and-kubernetes/       Docker Deep Dive · KodeKloud Docker, Kubernetes
-├── 08-data-engineering/            Practical Data Engineering · Learning Spark · DE handbook
-├── 09-mlops-and-ml-system-design/  MLSysBook · Made With ML · Designing ML Systems
-├── 10-aws/                         AWS Workshops · ML Engineer Associate
-├── 11-deep-learning-and-nlp/       Understanding Deep Learning · Géron ch. 10–19 · HF course
-├── 12-llm-foundations/             Karpathy intro · Raschka LLMs from Scratch
-├── 13-llm-applications/            Claude API · KodeKloud Prompt Eng., MCP, AI Agents
-├── 14-llmops/                      Huyen AI Engineering · evals, tracing, cost
-├── 15-claude-code/                 Anthropic Academy · KodeKloud Claude Code, Loop Eng. · claude-code-lab
-├── 16-portfolio-projects/          capstone projects
-├── interview-practice/             sql · python · concepts · case-studies · mock
-├── data/  notes/  tools/
-└── progress.md · learning-plan.md · study-guide.md · CLAUDE.md
-```
-
-In the Beazley Python courses each lesson folder has `practice.py` (tasks and tests your teacher writes, your solutions) and `notes.md`; the programs the course builds live in `Work/` / `work/`. Elsewhere, each lesson/chapter folder has `lesson.py` (code along with the source), `exercise.py` (exercises + your own data) and `notes.md`. KodeKloud modules have `practice.md` (terminal commands) instead of `.py` files. The `.py` files are split into `# %%` cells and run cell by cell in VS Code's Interactive Window (see `study-guide.md`). Chapter `README.md` files list the sections.
-
-## Stages
-
-| Stage | Main lane | Side lane (Claude/tools) | Outcome |
-|---|---|---|---|
-| 0. VS Code and tools | `00-vscode-and-tools/`, taught hands-on by Claude Code | — | Comfortable in VS Code, terminal and Claude Code |
-| 1. Python fundamentals | Practical Python (Beazley), taught by Claude Code | Claude 101, Linux Basics, Shell Scripts, Git | Comfortable Python, terminal and git |
-| 2. Python for data | Python Data Science Handbook: NumPy, pandas, Matplotlib (taught by Claude Code) | Claude Code 101, KodeKloud CC for Beginners (1–4), lab 01–02, KodeKloud Docker | EDA project on GitHub, in a container |
-| 3. Classical ML | Géron Chapters 1–9 (+ prerequisites, Appendix C) | Agent Skills, Subagents, lab 03–04 | Your own skill and subagent |
-| 4. Deep learning | Géron Chapters 10–13 (+ Appendix A) | Karpathy, prompt engineering, KodeKloud CC (5–6), Loop Engineering, lab 05, Claude Code in Action | Comfortable with PyTorch |
-| 5. LLM from scratch | Raschka: setup, Appendix A, Chapters 1–7, Appendices D, E, B | Academy Claude API, Academy MCP, KodeKloud MCP, lab 06 | Your own GPT; first tool with the Claude API |
-| 6. Advanced DL + agents | Géron Chapters 14–19 (+ Appendices B, D, E, F) | AI Agents Fundamentals, lab 07–08, Kubernetes (optional) | Portfolio project with evals |
-| 7. Advanced Python | Advanced Python Mastery (Beazley) | — | Deep understanding of the language |
+| Group | Steps | What it builds |
+|---|---|---|
+| A. Claude and LLMs first | 1–15 | Claude Code, Claude API, prompting, evals, tool use, first Python/SQL/Linux steps, Huyen ch. 1–2 and 5 |
+| B. Python, SQL, statistics, visualization | 16–42 | Practical Python, McKinney, NumPy/pandas drills, SQL S1–S6 with business cases, Think Stats, Storytelling with Data, Git, Docker, AWS 1, production Python |
+| C. ML, DL, LLM internals, RAG | 43–69 | Géron, Molnar (interpretation), Raschka, RAG techniques, evals, guardrails, Bedrock → Project 1 |
+| D. Agents, data engineering, AWS | 70–93 | LangGraph, Claude Agent SDK, MCP, DDIA, Konieczny, dbt, Airflow, Spark/Databricks, AWS data and serving → Projects 2 and 3 |
+| E. Interview | 94–98 | DE and AI/ML interview question banks, system design, cases and STAR stories, mocks |
 
 ## Why this order
 
-- **Python first, by doing:** the books and the Claude API code assume Python. Beazley's Practical Python is ~130 exercises built around real data files (portfolios, prices), so you write code from the first hour instead of watching videos; Claude Code teaches each lesson in depth before the exercises.
-- **Advanced Python Mastery later:** metaprogramming, descriptors and coroutines are not prerequisites for ML/LLMs, so it can start any time after Stage 2.
-- **Géron 1–13 before Raschka:** Raschka assumes PyTorch and neural networks. Géron Chapter 10 teaches PyTorch, so Raschka's Appendix A becomes a review.
-- **Géron 14–17 after Raschka:** writing a transformer from scratch first (Raschka) and then using it with Hugging Face (Géron 14–15) sticks better.
-- **KodeKloud by topic:** each KodeKloud course sits in the topic it belongs to (`kodekloud-*/` folders in 05, 07, 13 and 15). Only the beginner course of each DevOps topic is included; the full Linux, Docker and Kubernetes paths are built for DevOps roles.
-- **Docker at the end of Stage 2, Kubernetes optional in Stage 6:** Docker is how ML models and LLM apps get packaged, so you use it right away on the EDA project. For Kubernetes, knowing the concepts (pod, deployment, service) is enough for this role.
-- **Claude Code from day one:** in each stage you learn one feature and use it in that stage's work, so Claude Code becomes your working tool rather than a separate course.
+- **Claude and LLMs first:** the target roles are AI roles, so I first see how Claude does the work I used to do by hand, then build the foundations underneath.
+- **Core skills to the end, mixed in:** Python, SQL and statistics steps alternate with other topics, so a dry stretch never lasts long, but every source is finished completely.
+- **Prerequisites before every step:** McKinney before the statistics chapters that use it, Géron's PyTorch chapter before Raschka, Huyen's RAG chapter before RAG techniques. Claude checks this before each step.
+- **Nothing is skipped:** every chapter, lesson, notebook and bonus folder of every chosen source is in [`notes/checklists/`](notes/checklists/).
+- **Practice closes a step:** StrataScratch, DataInterview and Kaggle questions after each step (`/gate`), logged in [`platform-practice/`](platform-practice/).
+
+## Projects
+
+| Project | Opens after | Delivered at |
+|---|---|---|
+| P1 — Measured RAG assistant | step 50 | step 55 |
+| P2 — Agent with an MCP server, deployed on AWS | step 73 | step 76 |
+| P3 — Documents → vectors pipeline (dbt, Airflow, Databricks), feeds P1 | step 81 | step 92 |
 
 ## Sources
 
-| Source | Link |
-|---|---|
-| Practical Python Programming (Beazley) | https://github.com/dabeaz-course/practical-python |
-| Advanced Python Mastery (Beazley) | https://github.com/dabeaz-course/python-mastery |
-| Python Data Science Handbook (VanderPlas) | https://github.com/jakevdp/PythonDataScienceHandbook |
-| KodeKloud | https://learn.kodekloud.com |
-| Géron, Hands-On Machine Learning with Scikit-Learn and PyTorch | https://github.com/ageron/handson-mlp |
-| Raschka, Build a Large Language Model (From Scratch) | https://github.com/rasbt/LLMs-from-scratch |
-| Anthropic Academy | https://anthropic.skilljar.com |
-| Claude Code docs | https://code.claude.com/docs |
+One source per topic, no overlaps, books and GitHub repos only. The full table is in `.claude/skills/feynman-teacher/references/sequence-and-sources.md`; the short version:
+
+Practical Python · McKinney, *Python for Data Analysis* 3e · numpy-100, pandas_exercises · *Storytelling with Data* · Think Stats 3e · Géron, *Hands-On ML* (Scikit-Learn & PyTorch) · Molnar, *Interpretable ML* · Raschka, *Build a LLM from Scratch* · Huyen, *AI Engineering* · Anthropic courses, Claude cookbooks, Claude docs · RAG_Techniques, evals-skills, LangChain Academy · DDIA 2e · Konieczny, *Data Engineering Design Patterns* · TLCL, Pro Git · docker-curriculum · AWS docs and Bedrock workshop · AIMLInterviews, DE interview questions.
+
+Parked (kept, hidden in VS Code, not in this plan): Python Mastery, Python Data Science Handbook, ISLP, causal inference, time series, the MLOps book, Understanding Deep Learning, Karpathy video, Kubernetes, KodeKloud courses, GitHub in depth.
+
+## Folder tree (active folders)
+
+```
+ai-engineering-roadmap/
+├── 00-vscode-and-tools/      Stage 0 (done)
+├── 01-python/                Practical Python · production Python · McKinney · visualization and storytelling
+├── 02-sql/                   SQL S1–S6, SQL from Python, warehouse project
+├── 03-statistics-and-causal/ Think Stats
+├── 04-machine-learning/      Géron ch. 1–9 · Molnar
+├── 05-linux-shell-git/       TLCL · Pro Git
+├── 07-docker-and-kubernetes/ Docker
+├── 08-data-engineering/      DDIA · Konieczny · dbt · Airflow · Spark · pipeline project
+├── 10-aws/                   IAM/S3 → Bedrock → serving → data lake → SageMaker
+├── 11-deep-learning-and-nlp/ Géron ch. 10–19
+├── 12-llm-foundations/       Raschka
+├── 13-llm-applications/      orientation · prompting · Claude API · recipes · RAG · agents and MCP · production
+├── 14-llmops/                Huyen · evals · fine-tuning · cost
+├── 15-claude-code/           claude-code-lab
+├── 16-portfolio-projects/    P1–P3
+├── interview-practice/       sql · python · system-design · behavioral · mock
+├── platform-practice/        StrataScratch, DataInterview, Kaggle solutions + weekly reports
+├── notes/                    checklists · commands · glossary · teacher errata
+└── progress.md · learning-plan.md · study-guide.md · CLAUDE.md
+```

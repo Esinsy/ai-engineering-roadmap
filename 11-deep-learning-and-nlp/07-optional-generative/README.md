@@ -1,6 +1,6 @@
 # 11.7 Optional: generative models
 
-Start with `teach 11.7`. Claude teaches each chapter Feynman-style (simple picture → hands-on → you explain it back → precise version), then gives the practice, reading and project steps for this group.
+Start with `teach 11.7`. Claude teaches each chapter Feynman-style (everyday analogy → where it stops → precise version → a tiny try; no explaining back), then gives the practice, reading and project steps for this group.
 
 Status: Not started
 

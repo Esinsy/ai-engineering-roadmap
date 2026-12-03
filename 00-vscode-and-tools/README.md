@@ -1,6 +1,6 @@
 # Stage 0: VS Code and tools
 
-Learn VS Code like your own desk before using the tools on it: every part of the window, files, tabs, editing, navigation, settings, the terminal, the four ways to run Python, the Python extension, Git, GitHub, GitHub Copilot and Claude Code. 99 small hands-on steps in 14 lessons, taught by Claude Code with the Feynman technique (simple picture → do it → explain it back → precise version).
+Learn VS Code like your own desk before using the tools on it: every part of the window, files, tabs, editing, navigation, settings, the terminal, the four ways to run Python, the Python extension, Git, GitHub, GitHub Copilot and Claude Code. 99 small hands-on steps in 14 lessons, taught by Claude Code with the Feynman technique (everyday analogy → where it stops → precise version → do it).
 
 Start with `teach 0.1` in Claude Code. Each lesson's steps are in its `README.md`.
 
