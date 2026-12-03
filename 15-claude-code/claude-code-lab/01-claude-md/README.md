@@ -9,4 +9,4 @@ Improve this repo's CLAUDE.md yourself; add a rule and test whether Claude follo
 - Claude Code docs: code.claude.com/docs
 - Example setups: https://github.com/anthropics/claude-code-playground
 
-Status: Not started
+Status: Done (2026-12-03)

@@ -52,7 +52,7 @@ German keyboard: `\` = Option+Shift+7 · `|` = Option+7 · `[ ]` = Option+5 / 6 
 | Shortcut | What it does |
 |---|---|
 | `Cmd+Shift+P` | Command Palette: run any command by name |
-| `Cmd+P` | Quick Open: jump to a file by typing part of its name |
+| `Cmd+P` | Quick Open: jump to a file by typing part of its name (skips git-ignored files such as `CLAUDE.local.md`: open those from the Explorer, `Cmd+Shift+E`) |
 | `Cmd+,` | Settings |
 | `Cmd+B` | Show / hide the sidebar |
 | `Cmd+J` | Show / hide the bottom panel |

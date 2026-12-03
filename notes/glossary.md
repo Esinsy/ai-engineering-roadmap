@@ -11,3 +11,11 @@ New terms from each lesson, added by Claude at `/done`. Use it before interviews
 | kâr | profit | "profit equals sale price minus purchase price, times shares" | `(711.25 - 235.14) * 75` |
 | fark | difference | "the difference between b and a" | `b - a` |
 | oran | ratio | "the ratio of b to a" | `b / a` |
+| bağlam | context | "it's added to the context" | CLAUDE.md is read into the context at session start |
+| kapsam | scope | "the local scope" | `CLAUDE.local.md` = local scope, only me |
+| birleştirilmiş (ezilmeden) | concatenated (not overridden) | "the files are concatenated, not overridden" | user + project CLAUDE.md are both in context |
+| ihtiyaç olunca yüklenen | loaded on demand | "it loads on demand" | `01-python/CLAUDE.md` loads when Claude touches a file there |
+| içe aktarma | import | "an at-import" | `@docs/style.md` inside CLAUDE.md |
+| otomatik hafıza | auto memory | "Claude's auto memory" | `MEMORY.md` index, first 200 lines loaded |
+| zorlama | enforcement | "CLAUDE.md is not enforcement" | a deny rule or a hook enforces; CLAUDE.md steers |
+| uyum | adherence | "longer files reduce adherence" | keep CLAUDE.md under 200 lines |

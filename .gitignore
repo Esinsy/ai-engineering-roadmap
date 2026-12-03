@@ -73,3 +73,6 @@ htmlcov/
 dbt_packages/
 target/
 logs/
+
+# Personal Claude Code instructions (local only)
+CLAUDE.local.md
