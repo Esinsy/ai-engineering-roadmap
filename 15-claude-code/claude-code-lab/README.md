@@ -2,11 +2,11 @@
 
 Apply every Claude Code feature you learn in the courses to your own project here.
 
-Status: Not started
+Status: In progress
 
 ## Contents (in order)
 
-- [ ] `01-claude-md/` — CLAUDE.md and project memory
+- [~] `01-claude-md/` — CLAUDE.md and project memory
 - [ ] `02-permissions-and-plan-mode/` — Permission modes and plan mode
 - [ ] `03-skills/` — Your first skill
 - [ ] `04-subagents/` — Your first subagent

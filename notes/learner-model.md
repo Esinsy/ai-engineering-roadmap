@@ -6,6 +6,7 @@ Mastery per concept and spaced-review dates. Updated by Claude at `/done` and `/
 
 - Keyboard first; screen parts shown on my own screenshot.
 - Claude writes summaries, STAR, interpretations and business summaries (TR + EN).
+- Feynman strictly: one everyday analogy per idea, plain Turkish, few tables, one idea per message; check the picture is clear before any quiz (2026-12-03).
 
 ## Concepts
 

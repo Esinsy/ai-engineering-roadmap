@@ -22,7 +22,7 @@ Marks: `[ ]` not started · `[~]` in progress · `[x]` done (gate passed) · `[-
 
 ### A. Claude and LLMs first
 
-- [ ] **1. Claude Code workflow** — `15-claude-code/claude-code-lab/` 01–04 + checklist `claude-cookbooks`: *coding*, *skills*
+- [~] **1. Claude Code workflow** — `15-claude-code/claude-code-lab/` 01–04 + checklist `claude-cookbooks`: *coding*, *skills*
 - [ ] **2. Claude API fundamentals** — checklist `anthropic-courses`: *Anthropic api fundamentals* · `13-llm-applications/02-claude-api/`
 - [~] **3. Practical Python ch. 1** (1.1 done) — checklist `practical-python`: *Introduction* · `01-python/01-practical-python/`
 - [ ] **4. Prompt engineering tutorial, ch. 0–5** — checklist `anthropic-courses`: *Prompt engineering interactive tutorial* (first half) · `13-llm-applications/01-prompt-engineering/`
