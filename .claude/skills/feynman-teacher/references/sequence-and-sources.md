@@ -40,6 +40,7 @@ Before teaching a chapter, list what it uses (functions, libraries, concepts) an
 | ML and deep learning | Géron, *Hands-On ML* (all 19 chapters + appendices) | `handson-mlp` |
 | Model interpretation | Molnar, *Interpretable ML* | `interpretable-ml-book` |
 | LLM internals | Raschka, *Build a LLM from Scratch* (all + bonus) | `LLMs-from-scratch` |
+| Claude Code, Agent SDK, Claude API | official web docs, page by page: `notes/checklists/claude-docs.md` (each page mapped to a step; open the live page before teaching) | `claude-code-lab`, `anthropics/courses`, `claude-cookbooks` |
 | AI engineering | Huyen, *AI Engineering* | `anthropics/courses`, `claude-cookbooks`, `RAG_Techniques`, `evals-skills`, `langchain-academy` |
 | Data engineering | DDIA 2e + Konieczny, *DE Design Patterns* | `data-engineering-design-patterns-book`, `jaffle-shop`, PySpark repos, Databricks Free Edition |
 | Linux, Git | TLCL, Pro Git | daily use |

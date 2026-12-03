@@ -12,7 +12,7 @@ Goal: AI Engineer / AI Data Engineer (+ FDE) with a strong Python, SQL, analytic
 
 **How it works**
 - One ordered list. `/plan` shows the next step; `/teach next` opens it. I set my own time and may say "bunu sonra yapalım" to move a step later.
-- **Nothing is skipped.** Every chapter, lesson, notebook and bonus folder of every study source is in a checklist in [`notes/checklists/`](notes/checklists/) (generated from the real sources by `tools/make_checklists.py`). A step lists which checklist items it covers; Claude ticks them.
+- **Nothing is skipped.** Every chapter, lesson, notebook and bonus folder of every study source is in a checklist in [`notes/checklists/`](notes/checklists/) (generated from the real sources by `tools/make_checklists.py`). The Claude Code, Agent SDK and Claude API web docs are in [`notes/checklists/claude-docs.md`](notes/checklists/claude-docs.md), each page mapped to its step. A step lists which checklist items it covers; Claude ticks them.
 - **Prerequisite check before every step:** Claude confirms that everything the chapter uses has been taught. A small gap gets a 10–15 minute bridge; a big gap moves the needed step forward.
 - **A step is done when:** I wrote the key code from scratch, solved the source's exercises, and passed the platform check (`/gate`, ≥ 80 % of the suggested questions solved without hints).
 - **Business case** in every SQL, Python, statistics and ML step: stakeholder question → my code and chart → Claude's interpretation and business summary (`business-case.md` in the lesson folder).
