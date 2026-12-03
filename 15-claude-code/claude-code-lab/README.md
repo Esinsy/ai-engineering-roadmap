@@ -7,7 +7,7 @@ Status: In progress
 ## Contents (in order)
 
 - [x] `01-claude-md/` — CLAUDE.md and project memory
-- [ ] `02-permissions-and-plan-mode/` — Permission modes and plan mode
+- [x] `02-permissions-and-plan-mode/` — Permission modes and plan mode
 - [ ] `03-skills/` — Your first skill
 - [ ] `04-subagents/` — Your first subagent
 - [ ] `05-hooks/` — Your first hook

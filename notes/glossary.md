@@ -19,3 +19,9 @@ New terms from each lesson, added by Claude at `/done`. Use it before interviews
 | otomatik hafıza | auto memory | "Claude's auto memory" | `MEMORY.md` index, first 200 lines loaded |
 | zorlama | enforcement | "CLAUDE.md is not enforcement" | a deny rule or a hook enforces; CLAUDE.md steers |
 | uyum | adherence | "longer files reduce adherence" | keep CLAUDE.md under 200 lines |
+| izin modu | permission mode | "switch to plan mode" | Manual, Accept edits, Plan, Auto |
+| plan modu | plan mode | "Claude plans before it edits" | `claude --permission-mode plan` |
+| izin kuralı | permission rule | "a deny rule" | `"deny": ["Read(./.env)"]` |
+| yasakla / sor / izin ver | deny / ask / allow | "deny, then ask, then allow" | first match wins |
+| ayar dosyası | settings file | "the local settings file" | `.claude/settings.local.json` |
+| sınıflandırıcı | classifier | "the auto-mode classifier blocks risky actions" | Auto mode |

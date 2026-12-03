@@ -188,6 +188,11 @@ Restart the kernel and clear variables: the **Restart** button in the Interactiv
 | `/init` | Generate a `CLAUDE.md` for a new project |
 | `/memory` | Edit `CLAUDE.md` memory files |
 | `/help` | List all commands |
+| Mode indicator (bottom of the prompt box) | Switch permission mode: Manual / Accept edits / Plan / Auto |
+| `claude --permission-mode plan` (terminal) | Start a terminal session in plan mode |
+| `Shift+Tab` (terminal `claude` session) | Cycle permission modes |
+| `/permissions` (terminal `claude` session) | List rules per tab (`←/→` switch tab, `Esc` close) |
+| `Ctrl+G` (plan approval screen) | Open the plan in VS Code to edit it |
 
 Prompts that fit this repo's workflow are in `study-guide.md` (section 4).
 

@@ -1,4 +1,5 @@
 def apply_discount(price, rate):
+    """Return the price after applying a discount rate (e.g. 0.1 = 10%)."""
     return price * (1 - rate)
 
 

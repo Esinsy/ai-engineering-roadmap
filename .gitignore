@@ -76,3 +76,5 @@ logs/
 
 # Personal Claude Code instructions (local only)
 CLAUDE.local.md
+# Personal Claude Code permission rules (local only)
+.claude/settings.local.json
