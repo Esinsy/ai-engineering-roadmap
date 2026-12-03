@@ -5573,7 +5573,7 @@
  "cookbooks": {
   "title": "anthropics/claude-cookbooks",
   "type": "notebooks",
-  "glob": "13-llm-applications/_books/claude-cookbooks/*/*.ipynb"
+  "glob": "13-llm-applications/_books/claude-cookbooks/**/*.ipynb"
  },
  "rag": {
   "title": "RAG_Techniques",
