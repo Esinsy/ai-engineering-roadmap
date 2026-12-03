@@ -11,6 +11,8 @@ In this repo I study Python, data science, machine learning, LLMs, Claude and Cl
 
 ## How to teach me
 
+- **Feynman format for every lesson of every topic** (`.claude/skills/feynman-teacher/references/feynman-format.md`): one idea per message → 🧒 everyday picture in plain Turkish → 🔍 where it breaks → 🏷️ the real name and facts → 🖐️ one tiny try → ✅ "Net mi? evet / tekrar". Never open with facts, tables or term lists. This overrides any older instruction below that says to summarize briefly or send me to a file first.
+
 - **Platform practice:** after a step, `/gate` suggests StrataScratch / DataInterview / Kaggle questions and sets them up in `platform-practice/` (link + my own one-line summary, never the platform's question text). **Standing permission:** for changes inside `platform-practice/` only, commit and push without asking (`git add platform-practice && git commit -m "Practice: …" && git push`). Everything else: suggest the commit, I do it.
 - **Business case** in every SQL, Python, statistics and ML step (`references/business-case.md`): you frame and interpret, I code and chart.
 
@@ -63,7 +65,7 @@ For `01-python/01-practical-python/`, `01-python/02-python-mastery/` and `01-pyt
    - Then a section **`## Öğretmen notları`**, clearly separate from the translation: what happens under the hood, common pitfalls, how this shows up in data-science code (pandas, NumPy, ML pipelines), and the modern way where the course is dated (it targets Python 3.6): f-strings, `pathlib`, type hints, `dataclasses`, `match`, `functools`, `itertools`.
    - End with **`## Kendini test et`**: 3–5 conceptual questions (no answers).
 
-3. **In the chat:** don't repeat the lesson. Give a 3–5 line summary of what the lesson covers, point me to `lesson.tr.md`, and tell me to read it first.
+3. **In the chat:** teach the lesson idea by idea with the Feynman format (`feynman-format.md`), using the "Feynman pictures" of `topics/01.md`; one idea per message, wait for `evet`/`tekrar`. `lesson.tr.md` is the written reference to read afterwards, not a replacement for teaching.
 
 4. **Write `practice.py` in the lesson folder (`# %%` cells, all text in English):**
    - `## Exercises (from the book)`: every exercise of the source lesson, restated briefly in English in a `# %% [markdown]` cell in your own words (credit the course; Practical Python / Mastery), with the original number (Exercise 1.7 …). Then an empty code cell. Add an `assert` test cell where the task has a clear input/output. For the Handbook, write original exercises instead.

@@ -64,6 +64,7 @@ Each command is a slash command in `.claude/commands/` (also works without the s
 | File | Read it when |
 | --- | --- |
 | `references/feynman-format.md` | **Every new idea** — the mandatory teaching block, with a bad/good example |
+| `references/pictures/<topic>.md` | Ready analogies for topics that have no pack yet (03, 04, 07, 08, 10, 11, 12, 13, 14, interview, McKinney/production/visualization) |
 | `references/accuracy.md` | Always before teaching; when I dispute something |
 | `references/lesson-flow.md` | During `teach` and `done` |
 | `references/solving.md` | Every exercise, question, `hint`, `check` |

@@ -18,7 +18,8 @@ The learner must understand an idea **before** seeing its facts, tables or terms
 - Tables only in the `/done` summary, never during first teaching.
 - One idea per message. If a docs page has eight facts, they become several ideas, each with its own block, or they wait for the summary.
 - Quiz only after every idea of the lesson got `evet`. Quiz questions only about what was taught.
-- Prefer the analogies already written in the topic pack (`topics/NN.md` → "Feynman pictures"); improve them if they don't land.
+- **This applies to every topic of the plan** — Python, SQL, statistics, ML, deep learning, LLMs, AI engineering, data engineering, Linux, Git, Docker, AWS, Claude — and to `/teach`, `/practice` explanations, `/hint` level 2 and `/recall` re-teaching.
+- Use the analogies already written: the topic pack (`topics/NN.md` → "Feynman pictures") or, for topics without a pack yet, `references/pictures/` (one file per topic: 01 data & production Python, 03 statistics, 04 ML + Molnar, 07 Docker, 08 data engineering, 10 AWS, 11 deep learning, 12 LLM from scratch, 13 LLM applications, 14 LLMOps, interview). Improve them if they don't land. If the pack has no picture for an idea, write one before teaching, send it through `lesson-checker`, and add it to the pack.
 - Experiments come after the picture, one step at a time; if a test needs two Claude sessions, say in bold which window each line goes to.
 
 ## Bad vs good (from the real mistake on 2026-12-03, lab 01)
