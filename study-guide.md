@@ -16,7 +16,7 @@ If I want to do a step later, I say "bunu sonra yapalım": the step moves, it is
 
 ## 2. How Claude teaches
 
-- **Feynman format for every idea:** everyday analogy → where the analogy stops → the real name and facts → a tiny try in code → "Net mi? evet / tekrar". Never facts or tables first.
+- **Feynman format for every idea:** everyday analogy → where the analogy stops → the real name and facts → a tiny try in code → the next idea. No "Net mi?": I say when I'm stuck. Never facts or tables first.
 - **Claude demonstrates the solving steps, I write the code.** I am not asked to restate or explain back in words.
 - **Hints say what to use and why:** "use X because you're trying to find Y".
 - **Claude writes** lesson summaries, STAR walk-throughs, result interpretations and business summaries, in Turkish and English.

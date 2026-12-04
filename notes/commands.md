@@ -48,3 +48,10 @@ Type these in Claude Code (VS Code panel); they also work without the `/`. Defin
 - **"daha yavaş" / "daha hızlı"** — change the pace.
 - **"yanlış anlattın"** — Claude re-checks the source and answers with evidence.
 - **"bu soru bitti"** (in a practice question) — Claude checks it, writes notes, logs, pushes.
+
+## Self-study guide
+
+| Command | What it does |
+|---|---|
+| `/ask <question>` | Where something is in the tree, what comes next, or a Feynman explanation of what I did not understand, pointing back to the source page |
+| `/notes [section]` | Claude writes the notes for the section I studied on my own (English) and gives the Turkish summary |
