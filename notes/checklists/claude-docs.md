@@ -18,7 +18,7 @@ Every page below is taught in the step shown (`→ step N`). Claude opens the li
 
 ## Claude Code — use it well (→ step 1)
 
-- [ ] Memory (CLAUDE.md)  ·  `https://code.claude.com/docs/en/memory`
+- [x] Memory (CLAUDE.md)  ·  `https://code.claude.com/docs/en/memory`
 - [ ] Sessions  ·  `https://code.claude.com/docs/en/sessions`
 - [ ] Common workflows  ·  `https://code.claude.com/docs/en/common-workflows`
 - [ ] Prompt library  ·  `https://code.claude.com/docs/en/prompt-library`
@@ -29,8 +29,8 @@ Every page below is taught in the step shown (`→ step N`). Claude opens the li
 
 ## Claude Code — permissions, settings, model (→ step 1)
 
-- [ ] Permissions  ·  `https://code.claude.com/docs/en/permissions`
-- [ ] Permission modes  ·  `https://code.claude.com/docs/en/permission-modes`
+- [x] Permissions  ·  `https://code.claude.com/docs/en/permissions`
+- [x] Permission modes  ·  `https://code.claude.com/docs/en/permission-modes`
 - [ ] Sandboxing  ·  `https://code.claude.com/docs/en/sandboxing`
 - [ ] Settings  ·  `https://code.claude.com/docs/en/settings`
 - [ ] Settings reference  ·  `https://code.claude.com/docs/en/settings-reference`
@@ -41,7 +41,7 @@ Every page below is taught in the step shown (`→ step N`). Claude opens the li
 
 ## Claude Code — skills and agents (→ step 1)
 
-- [ ] Skills  ·  `https://code.claude.com/docs/en/skills`
+- [~] Skills  ·  `https://code.claude.com/docs/en/skills`
 - [ ] Agents  ·  `https://code.claude.com/docs/en/agents`
 - [ ] Subagents  ·  `https://code.claude.com/docs/en/sub-agents`
 - [ ] Worktrees (parallel work)  ·  `https://code.claude.com/docs/en/worktrees`

@@ -38,6 +38,7 @@ Often I open the book, notebook or course myself and study it; you are the guide
   checklist in `notes/checklists/`. You must know which step, folder, source file and page any
   question belongs to, and what comes before and after it. Never change the order of the plan or
   delete folders; the Study sequence in `progress.md` stays as it is.
+- **`STUDY-ORDER.md`** is the plan with every link (folder, source online, checklist, exact files and Claude docs pages), generated from `progress.md` by `.venv/bin/python tools/make_study_order.py`. Re-run it after you tick items or change a checklist, so the ✅ / 🔄 marks stay right. Never reorder it by hand.
 - **When I ask "where / what next / which source":** answer with the 📍 line (step, folder, source,
   chapter/pages or notebook cells) and one line on why it comes now.
 - **When I ask about something I don't understand:** open the exact place in the source first, then
